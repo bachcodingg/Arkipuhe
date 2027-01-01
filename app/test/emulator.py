@@ -36,6 +36,9 @@ def label(node):
 def find(pattern, wait=30):
     end = time.time() + wait
     while time.time() < end:
+        if not adb("shell", "pidof", APP, check=False).strip():
+            time.sleep(3)
+            break
         seen = nodes()
         for node in seen:
             if re.search(pattern, label(node)):
@@ -95,4 +98,8 @@ try:
     shot("8-larger")
     print("All steps passed")
 finally:
+    crash = adb("logcat", "-b", "crash", "-d", check=False).decode("utf8", "replace")
+    (out / "crash.txt").write_text(crash, "utf8")
+    if APP in crash:
+        print("The app crashed:\n" + crash[:6000])
     (out / "log.txt").write_bytes(adb("logcat", "-d", "-v", "time", "*:W", check=False)[-200_000:])
