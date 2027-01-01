@@ -10,7 +10,8 @@
     "typecheck": "tsc",
     "test": "node --test \"tests/*.test.ts\"",
     "compare": "node src/eval/compare.ts",
-    "gates": "node src/gates/report.ts"
+    "gates": "node src/gates/report.ts",
+    "tokens": "node src/design/build.ts"
   },
   "devDependencies": {
     "@types/node": "^24.19.5",

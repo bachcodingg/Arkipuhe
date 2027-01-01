@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arkipuhe visual system</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Noto+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; max-width: 1040px; padding: var(--space-4) var(--space-2); font: var(--text-body)/1.45 var(--font); color: var(--ink); background: var(--white); }
+  h1 { font-size: var(--text-title); } h2 { font-size: var(--text-heading); margin: var(--space-5) 0 var(--space-2); }
+  p { margin: 0 0 var(--space-1); max-width: 65ch; }
+  .quiet { color: var(--quiet); font-size: var(--text-small); }
+  .grid { display: grid; gap: var(--space-2); grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .wide { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .swatch { height: 64px; border-radius: var(--radius-control); border: 1px solid var(--divider); margin-bottom: var(--space-1); }
+  .caption { background: var(--lake); color: var(--white); padding: var(--space-3); border-radius: var(--radius-card); }
+  .caption.dark { background: var(--lake-dark); }
+  .older { color: var(--older); margin-bottom: var(--space-2); }
+  .words { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-2); font-size: var(--size, var(--text-caption)); font-weight: 700; line-height: 1.2; }
+  .pair { display: inline-flex; flex-direction: column; align-items: flex-start; }
+  .std { background: var(--cloudberry); color: var(--ink); font-size: .6em; padding: 2px 8px; border-radius: 6px; margin-top: 4px; }
+  .unsure { border-bottom: 3px dotted currentColor; }
+  button { font: 700 var(--text-body) var(--font); min-height: var(--touch-min); padding: 0 var(--space-2); border-radius: var(--radius-control); border: 1px solid var(--outline); background: var(--white); color: var(--ink); width: 100%; }
+  button.main { background: var(--lake); border-color: var(--lake); color: var(--white); min-height: var(--touch-main); }
+  button.pressed { background: var(--lake-dark); } button.off { background: var(--mist); border-color: var(--mist); color: var(--quiet); }
+  button.right { border: 2px solid var(--right); color: var(--right); } button.wrong { border: 2px solid var(--wrong); color: var(--wrong); }
+  .card { background: var(--mist); border-radius: var(--radius-card); padding: var(--space-3); }
+  .error { color: var(--wrong); }
+  .scroll { overflow-x: auto; } table { border-collapse: collapse; width: 100%; font-size: var(--text-small); } th, td { text-align: left; vertical-align: top; padding: var(--space-1); border-bottom: 1px solid var(--divider); }
+</style>
+</head>
+<body>
+<h1>Visual system</h1>
+<p>Can someone understand the sentence in a two-second glance? Every value here comes from <code>src/design/tokens.ts</code>, and a test checks the contrast of each colour pair.</p>
+
+<h2>Colour</h2>
+<div class="grid">
+  <div><div class="swatch" style="background:var(--lake)"></div><b>Lake</b><p class="quiet">Main colour, captions</p></div>
+  <div><div class="swatch" style="background:var(--lake-dark)"></div><b>Lake dark</b><p class="quiet">Captions, dark theme</p></div>
+  <div><div class="swatch" style="background:var(--cloudberry)"></div><b>Cloudberry</b><p class="quiet">Changed words only, during captions</p></div>
+  <div><div class="swatch" style="background:var(--ink)"></div><b>Ink</b><p class="quiet">Text</p></div>
+  <div><div class="swatch" style="background:var(--quiet)"></div><b>Quiet</b><p class="quiet">Second-line text</p></div>
+  <div><div class="swatch" style="background:var(--mist)"></div><b>Mist</b><p class="quiet">Cards</p></div>
+  <div><div class="swatch" style="background:var(--right)"></div><b>Right</b><p class="quiet">With a tick</p></div>
+  <div><div class="swatch" style="background:var(--wrong)"></div><b>Wrong</b><p class="quiet">With a cross</p></div>
+</div>
+
+<h2>Caption</h2>
+<div class="grid wide">
+  <div class="caption"><div class="older"><b>Moi, istu alas.</b><br>Hi, sit down.</div>
+    <div class="words"><span class="pair">Tuuksä<span class="std">tuletko sinä</span></span><span class="pair">huomen<span class="std">huomenna</span></span><span class="pair"><span class="unsure">kaheksalt?</span><span class="std">kahdeksalta</span></span></div>
+    <p style="margin-top:16px">Are you coming tomorrow at eight?</p></div>
+  <div class="caption dark"><div class="older"><b>Moi, istu alas.</b><br>Hi, sit down.</div>
+    <div class="words"><span class="pair">Tuuksä<span class="std">tuletko sinä</span></span><span class="pair">huomen<span class="std">huomenna</span></span><span class="pair"><span class="unsure">kaheksalt?</span><span class="std">kahdeksalta</span></span></div>
+    <p style="margin-top:16px">Are you coming tomorrow at eight?</p></div>
+</div>
+<p class="quiet" style="margin-top:8px">Light and dark theme, 30 sp. Orange marks a changed word. Dots mean the app is not sure.</p>
+<div class="grid wide">
+  <div class="caption"><div class="words" style="--size:var(--text-caption-min)"><span class="pair">Mä<span class="std">minä</span></span><span class="pair">tuun<span class="std">tulen</span></span></div></div>
+  <div class="caption"><div class="words" style="--size:var(--text-caption-max)"><span class="pair">Mä<span class="std">minä</span></span><span class="pair">tuun<span class="std">tulen</span></span></div></div>
+</div>
+<p class="quiet" style="margin-top:8px">The smallest and largest caption, 24 and 44 sp.</p>
+
+<h2>Buttons and answers</h2>
+<div class="grid">
+  <button class="main">Normal</button><button class="main pressed">Pressed</button><button class="main off">Off</button><button class="main">Loading…</button>
+  <button>Second choice</button><button class="right">torstaina ✓</button><button class="wrong">torstain ✕</button>
+</div>
+
+<h2>Spacing and shape</h2>
+<p>Steps of 8. Corners are 14 on controls and 20 on cards. Anything you can tap is at least 48 high, and main actions are 64 and sit at the bottom. A new sentence slides up in 200 ms, or appears at once when the phone asks for reduced motion.</p>
+
+<h2>Ten components, five states</h2>
+<div class="scroll"><table>
+<tr><th>Component</th><th>Normal</th><th>Pressed</th><th>Off</th><th>Loading</th><th>Error</th></tr>
+<tr><td>Word pair</td><td>Spoken word, standard form below if changed</td><td>White outline, opens word help</td><td>Unchanged word, no mark</td><td>Spoken word alone</td><td>Dotted line: not sure</td></tr>
+<tr><td>Caption line</td><td>Newest fills the screen</td><td>Shows the translation</td><td>Older, smaller and faded</td><td>“Listening for Finnish”</td><td>“Hard to hear. Move the phone closer.”</td></tr>
+<tr><td>Detail card</td><td>Time, price or date, large</td><td>Darker</td><td>Hidden when there is no detail</td><td>“Checking the time”</td><td>“Not sure about the time. Ask again.”</td></tr>
+<tr><td>Event card</td><td>Event, one sentence, Prepare</td><td>Darker</td><td>“Add your next event”</td><td>“Getting your sentences”</td><td>“Could not get the sentences. Try again.”</td></tr>
+<tr><td>Review card</td><td>Play button and sentence</td><td>Plays the sound</td><td>“Done for today”</td><td>Empty lines</td><td>“No Finnish voice on this phone”, with settings</td></tr>
+<tr><td>Answer option</td><td>Outlined</td><td>Mist background</td><td>Quiet after answering</td><td>Not used</td><td>Red with a cross; the right one turns green with a tick</td></tr>
+<tr><td>Level switch</td><td>Current level filled</td><td>Darker</td><td>“Coming later”</td><td>“Changing level”</td><td>“Could not change. You are still on A2.”</td></tr>
+<tr><td>Privacy badge</td><td>“On this phone only”</td><td>Explains what is sent</td><td>“Server help is on”</td><td>“Asking the server”</td><td>“No connection. Using this phone.”</td></tr>
+<tr><td>Bottom sheet</td><td>Word, parts, one rule</td><td>Drag to close</td><td>Closed</td><td>Word shown, rule on its way</td><td>“No explanation yet. Here is the translation.”</td></tr>
+<tr><td>Progress bar</td><td>Filled part and “3 of 8”</td><td>Cannot be tapped</td><td>Empty</td><td>Moves slowly; still under reduced motion</td><td>Stops, with the reason in text</td></tr>
+</table></div>
+</body>
+</html>
