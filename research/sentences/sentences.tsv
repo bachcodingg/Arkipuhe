@@ -1,0 +1,101 @@
+id	level	situation	split	spoken	standard	english	source	checked_by
+S001	A1	greetings	dev	Moi, mitä sulle kuuluu?	Moi, mitä sinulle kuuluu?	Hi, how are you?	drafted	
+S002	A1	greetings	dev	Mä oon Anna, kuka sä oot?	Minä olen Anna, kuka sinä olet?	I'm Anna, who are you?	drafted	
+S003	A1	greetings	dev	Mistä sä oot kotosin?	Mistä sinä olet kotoisin?	Where are you from?	drafted	
+S004	A1	shop	test	Onks sul kassi?	Onko sinulla kassi?	Do you have a bag?	drafted	
+S005	A1	shop	test	Tuleeks muuta?	Tuleeko muuta?	Anything else?	drafted	
+S006	A1	shop	dev	Se tekis viis euroo.	Se tekisi viisi euroa.	That would be five euros.	drafted	
+S007	A1	shop	dev	Maksaks sä kortilla?	Maksatko sinä kortilla?	Are you paying by card?	drafted	
+S008	A1	weather	dev	Tääl on tosi kylmä.	Täällä on tosi kylmä.	It's really cold here.	drafted	
+S009	A1	bus	test	Meeks tää bussi keskustaan?	Meneekö tämä bussi keskustaan?	Does this bus go to the centre?	drafted	
+S010	A1	language	test	Mä en puhu viel hyvin suomee.	Minä en puhu vielä hyvin suomea.	I don't speak Finnish well yet.	drafted	
+S011	A1	greetings	dev	Kiitti, moikka!	Kiitos, moikka!	Thanks, bye!	drafted	
+S012	A1	shop	dev	Paljon tää maksaa?	Paljonko tämä maksaa?	How much is this?	drafted	
+S013	A1	bus	dev	Seuraava pysäkki on Hakaniemi.	Seuraava pysäkki on Hakaniemi.	The next stop is Hakaniemi.	drafted	
+S014	A1	home	test	Mä asun Espoossa.	Minä asun Espoossa.	I live in Espoo.	drafted	
+S015	A1	numbers	test	Kello on kakskyt yli kaheksan.	Kello on kaksikymmentä yli kahdeksan.	It's twenty past eight.	drafted	
+S016	A1	café	dev	Haluuksä kahvia vai teetä?	Haluatko sinä kahvia vai teetä?	Do you want coffee or tea?	drafted	
+S017	A1	café	dev	Missä täällä on vessa?	Missä täällä on vessa?	Where is the toilet here?	drafted	
+S018	A1	greetings	dev	Toi on mun kaveri.	Tuo on minun kaverini.	That's my friend.	drafted	
+S019	A1	shop	test	Kauppa menee kiinni yheksält.	Kauppa menee kiinni yhdeksältä.	The shop closes at nine.	drafted	
+S020	A1	bus	test	Mä tuun bussilla.	Minä tulen bussilla.	I'm coming by bus.	drafted	
+S021	A1	language	dev	Anteeks, mä en ymmärrä.	Anteeksi, minä en ymmärrä.	Sorry, I don't understand.	drafted	
+S022	A1	greetings	dev	Ootko sä väsyny?	Oletko sinä väsynyt?	Are you tired?	drafted	
+S023	A1	shop	dev	Otatsä kuitin?	Otatko sinä kuitin?	Will you take the receipt?	drafted	
+S024	A1	family	test	Mulla on kaks lasta.	Minulla on kaksi lasta.	I have two children.	drafted	
+S025	A1	plans	test	Mennäänks me jo?	Menemmekö me jo?	Are we going already?	drafted	
+S026	A2	appointment	dev	Tuuksä huomen kaheksalt?	Tuletko sinä huomenna kahdeksalta?	Are you coming tomorrow at eight?	drafted	
+S027	A2	appointment	dev	Voiksä tulla torstaina?	Voitko sinä tulla torstaina?	Can you come on Thursday?	drafted	
+S028	A2	work shift	dev	Mun vuoro alkaa seittemältä.	Minun vuoroni alkaa seitsemältä.	My shift starts at seven.	drafted	
+S029	A2	health	test	Mä oon tänään kipee.	Minä olen tänään kipeä.	I'm ill today.	drafted	
+S030	A2	health	test	Sattuuks tähän?	Sattuuko tähän?	Does it hurt here?	drafted	
+S031	A2	appointment	dev	Mulla on aika lääkärille puol kolme.	Minulla on aika lääkärille puoli kolme.	I have a doctor's appointment at half past two.	drafted	
+S032	A2	messages	dev	Voitko sä soittaa mulle huomenna?	Voitko sinä soittaa minulle huomenna?	Can you call me tomorrow?	drafted	
+S033	A2	plans	dev	Me nähään sit kuudelta.	Me näemme sitten kuudelta.	We'll see each other at six, then.	drafted	
+S034	A2	appointment	test	Sä voit istuu tohon.	Sinä voit istua tuohon.	You can sit there.	drafted	
+S035	A2	messages	test	Mä laitan sulle viestin illalla.	Minä laitan sinulle viestin illalla.	I'll send you a message in the evening.	drafted	
+S036	A2	work shift	dev	Mihin aikaan sä pääset töistä?	Mihin aikaan sinä pääset töistä?	What time do you get off work?	drafted	
+S037	A2	appointment	dev	Pitääks mun ottaa passi mukaan?	Pitääkö minun ottaa passi mukaan?	Do I need to bring my passport?	drafted	
+S038	A2	messages	dev	Mä en pääse tänään tulee.	Minä en pääse tänään tulemaan.	I can't make it today.	drafted	
+S039	A2	work shift	test	Tauko on kaheltatoista.	Tauko on kahdeltatoista.	The break is at twelve.	drafted	
+S040	A2	appointment	test	Ooksä käyny täällä ennen?	Oletko sinä käynyt täällä ennen?	Have you been here before?	drafted	
+S041	A2	health	dev	Ota tää lääke kaks kertaa päivässä.	Ota tämä lääke kaksi kertaa päivässä.	Take this medicine twice a day.	drafted	
+S042	A2	messages	dev	Mä oon vähän myöhässä, oota hetki.	Minä olen vähän myöhässä, odota hetki.	I'm a bit late, wait a moment.	drafted	
+S043	A2	work shift	dev	Kenen vuoro on huomisaamuna?	Kenen vuoro on huomisaamuna?	Whose shift is it tomorrow morning?	drafted	
+S044	A2	work shift	test	Voidaanks me vaihtaa vuoroo?	Voimmeko me vaihtaa vuoroa?	Can we swap shifts?	drafted	
+S045	A2	health	test	Mä tarviin todistuksen lääkäriltä.	Minä tarvitsen todistuksen lääkäriltä.	I need a certificate from the doctor.	drafted	
+S046	A2	plans	dev	Mitä sä teet viikonloppuna?	Mitä sinä teet viikonloppuna?	What are you doing at the weekend?	drafted	
+S047	A2	messages	dev	Ne soittaa sulle takas.	Ne soittavat sinulle takaisin.	They'll call you back.	drafted	
+S048	A2	health	dev	Avaaksä suun?	Avaatko sinä suun?	Will you open your mouth?	drafted	
+S049	A2	work shift	test	Mä meen nyt syömään.	Minä menen nyt syömään.	I'm going to eat now.	drafted	
+S050	A2	appointment	test	Onks teillä vapaita aikoja ens viikolla?	Onko teillä vapaita aikoja ensi viikolla?	Do you have free appointments next week?	drafted	
+S051	B1	health	dev	Mulla on ollu kuumetta jo kolme päivää.	Minulla on ollut kuumetta jo kolme päivää.	I've had a fever for three days now.	drafted	
+S052	B1	services	dev	Sun pitäis täyttää tää lomake ensin.	Sinun pitäisi täyttää tämä lomake ensin.	You should fill in this form first.	drafted	
+S053	B1	housing	dev	Vuokra pitää maksaa viimestään viides päivä.	Vuokra pitää maksaa viimeistään viides päivä.	The rent must be paid by the fifth.	drafted	
+S054	B1	work	test	Mä en tiiä, kuka siitä vastaa.	Minä en tiedä, kuka siitä vastaa.	I don't know who is responsible for that.	drafted	
+S055	B1	housing	test	Meiän hissi on taas rikki.	Meidän hissimme on taas rikki.	Our lift is broken again.	drafted	
+S056	B1	health	dev	Jos se ei mee ohi, ni soita uudestaan.	Jos se ei mene ohi, niin soita uudestaan.	If it doesn't pass, call again.	drafted	
+S057	B1	work	dev	Oisko sulla hetki aikaa?	Olisiko sinulla hetki aikaa?	Would you have a moment?	drafted	
+S058	B1	housing	dev	Mä haluisin muuttaa isompaan kämppään.	Minä haluaisin muuttaa isompaan asuntoon.	I'd like to move to a bigger flat.	drafted	
+S059	B1	work	test	Toi kone pitää sammuttaa, ennen ku lähet.	Tuo kone pitää sammuttaa, ennen kuin lähdet.	That machine must be switched off before you leave.	drafted	
+S060	B1	health	test	Mun selkä on ollu kipee viime viikosta asti.	Minun selkäni on ollut kipeä viime viikosta asti.	My back has hurt since last week.	drafted	
+S061	B1	housing	dev	Vesi pitää katkasta remontin ajaks.	Vesi pitää katkaista remontin ajaksi.	The water must be cut off during the renovation.	drafted	
+S062	B1	services	dev	Me ollaan oltu täällä kaks vuotta.	Me olemme olleet täällä kaksi vuotta.	We've been here for two years.	drafted	
+S063	B1	services	dev	Kannattais kysyy Kelasta.	Kannattaisi kysyä Kelasta.	It would be worth asking Kela.	drafted	
+S064	B1	services	test	Hakemus käsitellään kahden viikon kuluessa.	Hakemus käsitellään kahden viikon kuluessa.	The application is processed within two weeks.	drafted	
+S065	B1	services	test	Mä jouduin oottaa melkein tunnin.	Minä jouduin odottamaan melkein tunnin.	I had to wait almost an hour.	drafted	
+S066	B1	services	dev	Sä voit varata ajan netistä tai soittaa meille.	Sinä voit varata ajan netistä tai soittaa meille.	You can book online or call us.	drafted	
+S067	B1	housing	dev	Ei täällä saa polttaa tupakkaa.	Ei täällä saa polttaa tupakkaa.	You can't smoke here.	drafted	
+S068	B1	work	dev	Se sano, et se tulee myöhemmin.	Se sanoi, että se tulee myöhemmin.	They said they'd come later.	drafted	
+S069	B1	work	test	Voisiks sä näyttää, miten tää toimii?	Voisitko sinä näyttää, miten tämä toimii?	Could you show me how this works?	drafted	
+S070	B1	housing	test	Ne lupas korjata sen perjantaiks.	Ne lupasivat korjata sen perjantaiksi.	They promised to fix it by Friday.	drafted	
+S071	B1	services	dev	Mä oon yrittäny soittaa teille monta kertaa.	Minä olen yrittänyt soittaa teille monta kertaa.	I've tried to call you many times.	drafted	
+S072	B1	housing	dev	Pitäskö meidän tilata uus avain?	Pitäisikö meidän tilata uusi avain?	Should we order a new key?	drafted	
+S073	B1	housing	dev	Täs talossa on aika hiljasta.	Tässä talossa on aika hiljaista.	It's quite quiet in this building.	drafted	
+S074	B1	work	test	Mulle sanottiin, et palkka tulee viidestoista päivä.	Minulle sanottiin, että palkka tulee viidestoista päivä.	I was told the pay comes on the fifteenth.	drafted	
+S075	B1	work	test	Kato, että ovi menee lukkoon.	Katso, että ovi menee lukkoon.	Make sure the door locks.	drafted	
+S076	B2	meeting	dev	Mun mielestä me voitais siirtää tää kokous.	Minun mielestäni me voisimme siirtää tämän kokouksen.	I think we could move this meeting.	drafted	
+S077	B2	opinion	dev	Emmä nyt ihan usko tota.	En minä nyt ihan usko tuota.	I don't quite believe that.	drafted	
+S078	B2	meeting	dev	Niinku mä sanoin, tää vie enemmän aikaa.	Niin kuin minä sanoin, tämä vie enemmän aikaa.	As I said, this takes more time.	drafted	
+S079	B2	opinion	test	Siin ei oo mitään järkee.	Siinä ei ole mitään järkeä.	That makes no sense.	drafted	
+S080	B2	meeting	test	Ei me olla vielä päätetty mitään.	Emme me ole vielä päättäneet mitään.	We haven't decided anything yet.	drafted	
+S081	B2	opinion	dev	Se on kyllä tosi vaikee sanoo.	Se on kyllä tosi vaikea sanoa.	It's really hard to say.	drafted	
+S082	B2	meeting	dev	Pitäiskö meiän ottaa toi asia esille?	Pitäisikö meidän ottaa tuo asia esille?	Should we bring that up?	drafted	
+S083	B2	news	dev	Hallitus esittää muutoksia lakiin.	Hallitus esittää muutoksia lakiin.	The government proposes changes to the law.	drafted	
+S084	B2	opinion	test	Mä oisin odottanu vähän parempaa tulosta.	Minä olisin odottanut vähän parempaa tulosta.	I would have expected a slightly better result.	drafted	
+S085	B2	work	test	Tulipa kiire, ku kaikki jätettiin viime tippaan.	Tulipa kiire, kun kaikki jätettiin viime tippaan.	It got busy because everything was left to the last minute.	drafted	
+S086	B2	opinion	dev	Ei kai siinä muu auta ku yrittää uudestaan.	Ei kai siinä muu auta kuin yrittää uudestaan.	I guess there's nothing to do but try again.	drafted	
+S087	B2	opinion	dev	Se nyt vaan on semmonen tyyppi.	Se nyt vain on sellainen tyyppi.	That's just the kind of person they are.	drafted	
+S088	B2	meeting	dev	Mitä mieltä te ootte tosta ehdotuksesta?	Mitä mieltä te olette tuosta ehdotuksesta?	What do you think of that proposal?	drafted	
+S089	B2	meeting	test	Me ei ehditä tekee tätä ennen perjantaita.	Me emme ehdi tehdä tätä ennen perjantaita.	We won't have time to do this before Friday.	drafted	
+S090	B2	opinion	test	Musta tuntuu, et tää ei toimi.	Minusta tuntuu, että tämä ei toimi.	I feel like this isn't working.	drafted	
+S091	B2	meeting	dev	Voisko joku muu hoitaa ton?	Voisiko joku muu hoitaa tuon?	Could someone else handle that?	drafted	
+S092	B2	work	dev	Se juttu meni ihan pieleen.	Se juttu meni ihan pieleen.	That thing went completely wrong.	drafted	
+S093	B2	meeting	dev	Mä en oo ihan varma, mut mä voin tarkistaa.	Minä en ole ihan varma, mutta minä voin tarkistaa.	I'm not quite sure, but I can check.	drafted	
+S094	B2	news	test	Kuulitsä, mitä ne päätti?	Kuulitko sinä, mitä ne päättivät?	Did you hear what they decided?	drafted	
+S095	B2	news	test	Hinnat on noussu tosi paljon.	Hinnat ovat nousseet tosi paljon.	Prices have gone up a lot.	drafted	
+S096	B2	meeting	dev	Joo, mut eihän me tiedetä sitä vielä.	Joo, mutta emmehän me tiedä sitä vielä.	Yeah, but we don't know that yet.	drafted	
+S097	B2	meeting	dev	Sit jos ei onnistu, ni mietitään uudestaan.	Sitten jos ei onnistu, niin mietitään uudestaan.	Then if it doesn't work, let's think again.	drafted	
+S098	B2	meeting	dev	Mitä jos kysyttäis ensin asiakkaalta?	Mitä jos kysyttäisiin ensin asiakkaalta?	What if we asked the customer first?	drafted	
+S099	B2	opinion	test	Mä oon samaa mieltä sun kanssa.	Minä olen samaa mieltä sinun kanssasi.	I agree with you.	drafted	
+S100	B2	meeting	test	Tästä pitäis puhuu vielä erikseen.	Tästä pitäisi puhua vielä erikseen.	This should be discussed separately.	drafted	
