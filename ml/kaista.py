@@ -18,7 +18,7 @@ segments = []
 for phone, server in zip(read("aalto-base-int8"), read("aalto-large"), strict=True):
     assert (phone["file"], phone["start"]) == (server["file"], server["start"])
     segments.append({
-        "place": phone["file"][6:], "seconds": round(phone["end"] - phone["start"], 2), "words": len(phone["spoken"]), "sure": phone["sure"],
+        "place": phone["file"].split("_")[1], "seconds": round(phone["end"] - phone["start"], 2), "words": len(phone["spoken"]), "sure": phone["sure"],
         "phoneErrors": errors(plain(phone["heard"]), phone["spoken"], phone["standard"]),
         "serverErrors": errors(plain(server["heard"]), server["spoken"], server["standard"])})
 out = Path(__file__).parent.parent / "research" / "kaista"

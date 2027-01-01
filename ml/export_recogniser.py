@@ -26,6 +26,6 @@ if __name__ == "__main__":
     torch.onnx.export(Logits(model), torch.randn(1, 32_000), str(full), input_names=["sound"], output_names=["logits"],
                       dynamic_axes={"sound": {1: "samples"}, "logits": {1: "frames"}}, opset_version=17, dynamo=False)
     # Only the large matrix products shrink. Quantised convolutions are slow on phones and hurt accuracy.
-    quantize_dynamic(full, folder / "int8.onnx", weight_type=QuantType.QInt8, op_types_to_quantize=["MatMul"])
+    quantize_dynamic(full, folder / "int8.onnx", weight_type=QuantType.QInt8, per_channel=True, op_types_to_quantize=["MatMul"])
     full.unlink()
     print("int8.onnx", (folder / "int8.onnx").stat().st_size // 1_000_000, "MB")

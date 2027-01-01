@@ -10,6 +10,13 @@ def load_letters(folder: Path) -> list[str]:
     return [c for c, _ in sorted(vocabulary.items(), key=lambda item: item[1])]
 
 
+def prepare(folder: Path):
+    """Aalto's large model was trained on sound with equal loudness, the small one was not. Mixing this up costs accuracy."""
+    if json.loads((folder / "preprocessor_config.json").read_text())["do_normalize"]:
+        return lambda sound: (sound - sound.mean()) / np.sqrt(sound.var() + 1e-7)
+    return lambda sound: sound
+
+
 def ctc_words(logits: np.ndarray, letters: list[str]) -> list[tuple[str, float]]:
     """Best path. A word is as sure as the average of its letters. src/listen/ctc.ts does the same on the phone."""
     shifted = np.exp(logits - logits.max(-1, keepdims=True))
@@ -34,12 +41,12 @@ class AaltoTorch:
         import torch
         from transformers import Wav2Vec2ForCTC
         torch.set_num_threads(threads)
-        self.torch, self.letters = torch, load_letters(folder)
+        self.torch, self.letters, self.prepare = torch, load_letters(folder), prepare(folder)
         self.model = Wav2Vec2ForCTC.from_pretrained(folder).eval()
 
     def __call__(self, sound: np.ndarray):
         with self.torch.inference_mode():
-            return ctc_words(self.model(self.torch.from_numpy(sound[None])).logits[0].numpy(), self.letters)
+            return ctc_words(self.model(self.torch.from_numpy(self.prepare(sound)[None])).logits[0].numpy(), self.letters)
 
 
 class AaltoOnnx:

@@ -1,0 +1,81 @@
+# Checks the code, builds the Android app with both models inside, and tries it on an emulator.
+name: App
+on:
+  push:
+    branches: [main]
+    paths: [app/**, src/**, tests/**, ml/normaliser/**, .github/workflows/app.yml]
+  workflow_dispatch:
+
+permissions: { contents: read }
+concurrency: { group: app, cancel-in-progress: true }
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: "**/package-lock.json" }
+      - run: npm ci && npm run typecheck && npm test
+      - run: cd app && npm ci && npm run typecheck
+
+  build:
+    runs-on: ubuntu-latest
+    env: { PYTHONUTF8: "1", EXPO_NO_TELEMETRY: "1" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: app/package-lock.json }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/cache@v4
+        id: model
+        with: { path: recogniser, key: "recogniser-${{ hashFiles('ml/export_recogniser.py', 'ml/models.py') }}" }
+      - if: steps.model.outputs.cache-hit != 'true'
+        run: |
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch transformers onnx onnxruntime
+          cd ml && python models.py models aalto-base && python export_recogniser.py models/aalto-base
+          mkdir ../recogniser && mv models/aalto-base/int8.onnx ../recogniser/recogniser.onnx
+      - uses: actions/cache@v4
+        id: corpus
+        with: { path: ml/data, key: "skn-${{ hashFiles('ml/corpus.py') }}" }
+      - if: steps.corpus.outputs.cache-hit != 'true'
+        run: pip install -q numpy scipy && cd ml && python corpus.py data --audio
+      - name: Put the models into the app
+        run: |
+          assets=app/modules/speech/android/src/main/assets
+          mkdir -p $assets && cp recogniser/recogniser.onnx ml/normaliser/normaliser.onnx $assets/
+      - run: cd app && npm ci && npx expo prebuild --platform android --no-install
+      - uses: gradle/actions/setup-gradle@v4
+      - run: cd app/android && ./gradlew --no-daemon :app:assembleRelease -PreactNativeArchitectures=arm64-v8a,x86_64
+      - name: A minute of speech for the emulator
+        run: tail -c +45 ml/data/audio/SKN05a_Vihti.wav | head -c 2400000 > test.pcm && cp app/android/app/build/outputs/apk/release/app-release.apk arkipuhe.apk && ls -la *.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: arkipuhe-apk, path: arkipuhe.apk }
+      - uses: actions/upload-artifact@v4
+        with: { name: test-sound, path: test.pcm, retention-days: 5 }
+
+  try:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { merge-multiple: true }
+      - name: Allow the emulator to use the processor directly
+        run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          cores: 4
+          ram-size: 4096M
+          disk-size: 4096M
+          script: python3 app/test/emulator.py arkipuhe.apk test.pcm shots
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: screenshots, path: shots }

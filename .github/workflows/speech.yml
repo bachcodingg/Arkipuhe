@@ -3,6 +3,7 @@ name: Speech experiments
 on:
   workflow_dispatch:
     inputs:
+      train: { description: Also train the normaliser, type: boolean, default: true }
       epochs: { description: Training epochs, default: "10" }
 
 permissions: { contents: read }
@@ -67,6 +68,7 @@ jobs:
         with: { name: recogniser, path: ml/models/aalto-base/int8.onnx }
 
   train:
+    if: inputs.train
     needs: corpus
     runs-on: ubuntu-latest
     steps:
