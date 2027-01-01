@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { parseCsv } from "../src/gates/csv.ts";
-import { interviewGate, prototypeGate, sketchGate } from "../src/gates/gates.ts";
+import { cafeGate, interviewGate, prototypeGate, sketchGate } from "../src/gates/gates.ts";
 
 const levels = ["A1", "A2", "B1", "B2"];
 const people = (n: number, yes: number, column: string) =>
@@ -45,4 +45,11 @@ test("the prototype needs all six tasks from 4 of 5 people", () => {
   rows[1]!.prepare = "no";
   assert.equal(prototypeGate(rows).status, "fail");
   assert.deepEqual(prototypeGate(rows).notes, ["1 did not finish prepare", "1 did not finish review"]);
+});
+
+test("the café test needs 8 of 10 sentences from 4 of 5 people", () => {
+  const people = (scores: string[]) => scores.map((sentences_right, i) => ({ participant: `P${i}`, sentences_right }));
+  assert.equal(cafeGate(people(["8", "9", "10", "8", "2"])).status, "pass");
+  assert.equal(cafeGate(people(["8", "9", "10", "7", "2"])).status, "fail");
+  assert.throws(() => cafeGate(people([""])), /0 to 10/);
 });

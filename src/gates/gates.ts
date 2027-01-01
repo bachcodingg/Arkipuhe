@@ -45,3 +45,13 @@ export function prototypeGate(rows: Row[]): Gate {
   }
   return result;
 }
+
+/** Week 11: in a café, 4 of 5 repeat the meaning of at least 8 in 10 sentences. */
+export function cafeGate(rows: Row[]): Gate {
+  const scored = rows.map((row) => {
+    const right = Number(row.sentences_right);
+    if (!row.sentences_right || !Number.isInteger(right) || right < 0 || right > 10) throw new Error(`Café: ${row.participant} needs 0 to 10 in sentences_right`);
+    return { ...row, understood: right >= 8 ? "yes" : "no" };
+  });
+  return gate("Café", scored, "understood", 5, 4);
+}
