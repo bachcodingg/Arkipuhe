@@ -36,9 +36,12 @@ def label(node):
 def find(pattern, wait=30):
     end = time.time() + wait
     while time.time() < end:
-        for node in nodes():
+        seen = nodes()
+        for node in seen:
             if re.search(pattern, label(node)):
                 return node
+        if any("isn't responding" in label(n) for n in seen) and not any("Arkipuhe isn't" in label(n) for n in seen):
+            tap("^Wait$", 5)
         time.sleep(1)
     shot("failed")
     raise SystemExit(f"Not on the screen after {wait} s: {pattern}\nSeen: {[label(n) for n in nodes() if label(n)]}")
@@ -57,6 +60,9 @@ def shot(name):
 adb("install", "-r", apk)
 adb("shell", "mkdir", "-p", f"/sdcard/Android/data/{APP}/files")
 adb("push", sound, f"/sdcard/Android/data/{APP}/files/test.pcm")
+# The launcher is slow on a fresh emulator, and its "isn't responding" box would cover the app.
+adb("shell", "settings", "put", "global", "hide_error_dialogs", "1")
+adb("shell", "am", "broadcast", "-a", "android.intent.action.CLOSE_SYSTEM_DIALOGS", check=False)
 adb("logcat", "-c")
 try:
     adb("shell", "am", "start", "-W", "-n", f"{APP}/.MainActivity")
