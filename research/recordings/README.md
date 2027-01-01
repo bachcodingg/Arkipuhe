@@ -1,7 +1,7 @@
 # Record 60 minutes of everyday Finnish, weeks 5 to 7
 
 **Not done yet: 0 of 60 minutes.** Until then, the recognisers are compared on
-[60 minutes of published dialect recordings](../recognisers/README.md). Those are
+[published dialect recordings](../recognisers/README.md). Those are
 older speakers from the countryside, interviewed decades ago. The app will hear
 younger people in shops, clinics and offices, so your own recordings matter.
 

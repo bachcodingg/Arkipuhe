@@ -10,7 +10,7 @@ settings, 35 for training. The split was fixed before the first result.
 
 | File | Does |
 | --- | --- |
-| `corpus.py` | Reads the corpus; fetches 60 minutes of test audio |
+| `corpus.py` | Reads the corpus; fetches 60 minutes of test audio, 36 of them scored |
 | `models.py`, `export_recogniser.py` | Download the recognisers; make the int8 file for the phone |
 | `transcribe.py`, `speed.py`, `report_recognisers.py` | Compare the recognisers |
 | `train_normaliser.py`, `report_normaliser.py` | Train and score the normaliser |
