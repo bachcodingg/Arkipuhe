@@ -8,3 +8,16 @@ Arkipuhe combined product plan.docx
 
 # Raw interview notes, consent forms and recordings are personal data.
 private/
+
+# Speech data and models are downloaded, not committed.
+ml/data/
+ml/models/
+ml/heard/
+ml/trained/
+__pycache__/
+*.onnx
+!ml/normaliser/normaliser.onnx
+app/node_modules/
+app/dist/
+app/android/
+app/.expo/

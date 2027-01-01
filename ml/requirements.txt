@@ -1,0 +1,7 @@
+numpy
+onnx
+onnxruntime
+scipy
+sherpa-onnx
+torch
+transformers
