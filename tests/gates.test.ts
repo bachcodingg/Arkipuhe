@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { parseCsv } from "../src/gates/csv.ts";
-import { interviewGate, sketchGate } from "../src/gates/gates.ts";
+import { interviewGate, prototypeGate, sketchGate } from "../src/gates/gates.ts";
 
 const levels = ["A1", "A2", "B1", "B2"];
 const people = (n: number, yes: number, column: string) =>
@@ -35,4 +35,14 @@ test("csv handles quotes, commas and an empty table", () => {
   assert.deepEqual(parseCsv('a,b\r\n1,"x, ""y"""\r\n'), [{ a: "1", b: 'x, "y"' }]);
   assert.deepEqual(parseCsv("a,b\n"), []);
   assert.throws(() => parseCsv("a,b\n1"), /expected 2/);
+});
+
+test("the prototype needs all six tasks from 4 of 5 people", () => {
+  const all = { understand_now: "yes", save_word: "yes", prepare: "yes", ask_back: "yes", review: "yes", first_use: "yes" };
+  const rows = [1, 2, 3, 4, 5].map((n) => ({ participant: `P${n}`, ...all }));
+  rows[0]!.review = "no";
+  assert.equal(prototypeGate(rows).status, "pass");
+  rows[1]!.prepare = "no";
+  assert.equal(prototypeGate(rows).status, "fail");
+  assert.deepEqual(prototypeGate(rows).notes, ["1 did not finish prepare", "1 did not finish review"]);
 });

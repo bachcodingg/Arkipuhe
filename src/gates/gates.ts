@@ -29,3 +29,19 @@ export function interviewGate(rows: Row[]): Gate {
 
 /** Week 3: 4 of 5 find Listen on the paper sketches without help. */
 export const sketchGate = (rows: Row[]): Gate => gate("Paper sketches", rows, "found_listen", 5, 4);
+
+const TASKS = ["understand_now", "save_word", "prepare", "ask_back", "review", "first_use"];
+
+/** Week 4: 4 of 5 finish all six tasks in the prototype. */
+export function prototypeGate(rows: Row[]): Gate {
+  const scored = rows.map((row) => {
+    for (const task of TASKS) if (row[task] !== "yes" && row[task] !== "no") throw new Error(`Prototype: ${row.participant} needs yes or no in ${task}`);
+    return { ...row, all: TASKS.every((task) => row[task] === "yes") ? "yes" : "no" };
+  });
+  const result = gate("Prototype", scored, "all", 5, 4);
+  for (const task of TASKS) {
+    const missed = rows.filter((row) => row[task] === "no").length;
+    if (missed) result.notes.push(`${missed} did not finish ${task}`);
+  }
+  return result;
+}

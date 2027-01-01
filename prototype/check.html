@@ -1,0 +1,21 @@
+<!DOCTYPE html><meta charset="utf-8"><title>checking</title>
+<iframe src="index.html" style="width:420px;height:860px"></iframe><pre id="out"></pre>
+<script>
+// Walks the six tasks by clicking real buttons, and counts taps against docs/flows.md.
+const frame = document.querySelector("iframe"), lines = [];
+frame.onload = () => setTimeout(() => {
+  const w = frame.contentWindow, d = frame.contentDocument;
+  const tap = (go) => { const b = [...d.querySelectorAll("[data-go]")].find((x) => x.dataset.go === go); if (!b) throw new Error("no button " + go + " on " + w.prototype.state().screen); b.click(); };
+  const task = (name, limit, taps, done) => { try { taps.forEach(tap); lines.push((done(w.prototype.state()) && taps.length <= limit ? "ok   " : "FAIL ") + name + ", " + taps.length + " taps"); } catch (e) { lines.push("FAIL " + name + ": " + e.message); } };
+  task("6 first use, skipped", 3, ["level", "microphone", "today"], (s) => s.screen === "today");
+  task("1 understand someone now", 1, ["listen"], (s) => s.screen === "listen");
+  task("2 learn a word", 2, ["word:kaheksalt?", "save:kaheksalt"], (s) => s.saved.length === 1);
+  task("back to listen", 1, ["listen"], (s) => s.screen === "listen");
+  task("4 ask something back", 3, ["talk", "speak", "confirm"], (s) => s.confirmed);
+  task("back to today", 2, ["listen", "today"], (s) => s.screen === "today");
+  task("3 get ready", 1, ["prepare"], (s) => s.screen === "prepare");
+  task("back to today", 1, ["today"], (s) => s.screen === "today");
+  task("5 review", 18, ["review", ...Array(8).fill(["answer:0", "next"]).flat()], (s) => s.card === 8);
+  document.getElementById("out").textContent = lines.join("\n"); document.title = "done";
+}, 500);
+</script>
