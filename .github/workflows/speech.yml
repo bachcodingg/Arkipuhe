@@ -3,6 +3,7 @@ name: Speech experiments
 on:
   workflow_dispatch:
     inputs:
+      recognise: { description: Compare the recognisers, type: boolean, default: true }
       train: { description: Also train the normaliser, type: boolean, default: true }
       epochs: { description: Training epochs, default: "10" }
 
@@ -21,6 +22,7 @@ jobs:
         run: pip install -q numpy scipy && cd ml && python corpus.py data --audio
 
   recognise:
+    if: inputs.recognise
     needs: corpus
     runs-on: ubuntu-latest
     strategy:
@@ -48,6 +50,7 @@ jobs:
         with: { name: "heard-${{ matrix.system }}", path: ml/heard }
 
   speed:
+    if: inputs.recognise
     needs: corpus
     runs-on: ubuntu-latest
     steps:
