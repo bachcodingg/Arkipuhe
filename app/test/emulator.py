@@ -1,0 +1,92 @@
+"""Walks through the app on an emulator with recorded speech and saves screenshots.
+
+    python emulator.py APK TEST.pcm OUT
+
+The app plays TEST.pcm in place of the microphone, at real speed.
+"""
+import re
+import subprocess
+import sys
+import time
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+apk, sound, out = sys.argv[1], sys.argv[2], Path(sys.argv[3])
+out.mkdir(parents=True, exist_ok=True)
+APP = "fi.arkipuhe"
+
+
+def adb(*words, check=True):
+    return subprocess.run(["adb", *words], capture_output=True, check=check, timeout=180).stdout
+
+
+def nodes():
+    for _ in range(5):
+        raw = adb("exec-out", "uiautomator", "dump", "/dev/tty", check=False).decode("utf8", "replace")
+        if "<hierarchy" in raw:
+            return list(ET.fromstring(raw[raw.index("<hierarchy"):raw.rindex("</hierarchy>") + 12]).iter("node"))
+        time.sleep(1)
+    return []
+
+
+def label(node):
+    return node.get("content-desc") or node.get("text") or ""
+
+
+def find(pattern, wait=30):
+    end = time.time() + wait
+    while time.time() < end:
+        for node in nodes():
+            if re.search(pattern, label(node)):
+                return node
+        time.sleep(1)
+    shot("failed")
+    raise SystemExit(f"Not on the screen after {wait} s: {pattern}\nSeen: {[label(n) for n in nodes() if label(n)]}")
+
+
+def tap(pattern, wait=30):
+    x1, y1, x2, y2 = map(int, re.findall(r"\d+", find(pattern, wait).get("bounds")))
+    adb("shell", "input", "tap", str((x1 + x2) // 2), str((y1 + y2) // 2))
+    time.sleep(1.5)
+
+
+def shot(name):
+    (out / f"{name}.png").write_bytes(adb("exec-out", "screencap", "-p"))
+
+
+adb("install", "-r", apk)
+adb("shell", "mkdir", "-p", f"/sdcard/Android/data/{APP}/files")
+adb("push", sound, f"/sdcard/Android/data/{APP}/files/test.pcm")
+adb("logcat", "-c")
+try:
+    adb("shell", "am", "start", "-W", "-n", f"{APP}/.MainActivity")
+    find("Choose your language", 90)
+    shot("1-language")
+    tap("^Continue$")
+    find("needs your microphone")
+    shot("2-microphone")
+    tap("Allow the microphone")
+    tap("(?i)while using the app")
+    started = time.time()
+    find(", standard ", 120)
+    print(f"First caption on the emulator {time.time() - started:.0f} s after the permission, with the models loading")
+    shot("3-listen")
+    tap("^Download$", 10)
+    find("Dotted word|Listening for Finnish|Hard to hear", 5)
+    time.sleep(45)
+    shot("4-translation")
+    tap("^Pause$")
+    shot("5-paused")
+    tap(", standard ")
+    find("You heard")
+    time.sleep(3)
+    shot("6-word")
+    tap("^Save to my words$")
+    find("Saved to your words")
+    shot("7-saved")
+    tap("^Close$")
+    tap("^Text size$")
+    shot("8-larger")
+    print("All steps passed")
+finally:
+    (out / "log.txt").write_bytes(adb("logcat", "-d", "-v", "time", "*:W", check=False)[-200_000:])
