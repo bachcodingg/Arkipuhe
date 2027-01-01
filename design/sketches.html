@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Arkipuhe paper sketches, week 3</title>
+<style>
+  @page { size: A4 landscape; margin: 8mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.35 "Atkinson Hyperlegible", Verdana, sans-serif; color: #222; background: #fff; }
+  .intro { max-width: 60ch; margin: 24px auto; padding: 0 16px; }
+  .sheet { display: flex; flex-wrap: wrap; gap: 9mm; justify-content: center; margin: 6mm 0; }
+  figure { margin: 0; }
+  figcaption { text-align: center; font-size: 12px; color: #666; margin-top: 2mm; }
+  .phone { width: 78mm; height: 168mm; border: 2.5px solid #222; border-radius: 8mm; padding: 7mm 5mm 4mm; display: flex; flex-direction: column; gap: 3mm; overflow: hidden; }
+  h2, p { margin: 0; }
+  h2 { font-size: 22px; line-height: 1.2; }
+  .q { color: #555; }
+  .box { border: 1.5px solid #222; border-radius: 4mm; padding: 3.5mm; display: flex; flex-direction: column; gap: 2mm; }
+  .btn { border: 1.5px solid #222; border-radius: 3mm; min-height: 12mm; padding: 2mm; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: bold; }
+  .main { background: #222; color: #fff; min-height: 16mm; font-size: 18px; }
+  .row { display: flex; gap: 1.5mm; align-items: center; }
+  .row > .grow { flex: 1; }
+  .push { margin-top: auto; }
+  .chip { white-space: nowrap; border: 1.5px solid #222; border-radius: 9mm; padding: 1mm 3mm; font-size: 13px; }
+  .on { background: #222; color: #fff; }
+  .tabs { margin: auto -5mm 0; padding: 3mm 3mm 0; border-top: 1.5px solid #222; display: flex; justify-content: space-around; font-size: 13px; }
+  .tabs b { text-decoration: underline; text-underline-offset: 3px; }
+  .cap { display: flex; flex-wrap: wrap; gap: 2mm 3mm; font-size: 25px; font-weight: bold; line-height: 1.15; }
+  .cap span { display: inline-flex; flex-direction: column; align-items: flex-start; }
+  .cap small { font-size: 15px; background: #ddd; border-radius: 1.5mm; padding: 0.5mm 1.5mm; margin-top: 1mm; }
+  .dots { border-bottom: 3px dotted #222; }
+  .old { color: #777; }
+  .wave { text-align: center; letter-spacing: 3px; }
+  .flip { transform: rotate(180deg); }
+  .line { border-bottom: 1px solid #999; padding-bottom: 2mm; }
+  .bar { height: 3mm; border: 1.5px solid #222; border-radius: 2mm; background: linear-gradient(90deg, #222 37%, #fff 37%); }
+  @media print {
+    .intro { display: none; }
+    .sheet { margin: 0; flex-wrap: nowrap; break-after: page; }
+    .sheet:last-child { break-after: auto; }
+    * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div class="intro">
+  <h1>Paper sketches, week 3</h1>
+  <p>Print on A4, landscape, 100%. This text does not print. The steps are in research/sketch-test/README.md. Names, words and numbers are samples, and no Finnish speaker has checked the sentences yet.</p>
+</div>
+
+<section class="sheet">
+  <figure><div class="phone">
+    <h2>Choose your language</h2>
+    <p class="q">The app uses it for menus and translations.</p>
+    <div class="btn on">English</div><div class="btn">Русский</div><div class="btn">Tiếng Việt</div><div class="btn">العربية</div><div class="btn">Українська</div>
+    <p class="q">7 more. Scroll down</p>
+    <div class="btn main push">Continue</div>
+  </div><figcaption>1</figcaption></figure>
+  <figure><div class="phone">
+    <h2>How much Finnish do you understand?</h2>
+    <p>Answer 20 short questions, about 5 minutes. You get a suggested level. It is an estimate, not a certificate.</p>
+    <div class="btn main">Start the check</div>
+    <p class="q">Or choose yourself. You can change it any time.</p>
+    <div class="btn">A1 &nbsp; A few words</div><div class="btn on">A2 &nbsp; Everyday things</div><div class="btn">B1 &nbsp; Most of daily life</div><div class="btn">B2 &nbsp; Nearly everything</div>
+    <div class="btn push">Skip the check, use A2</div>
+  </div><figcaption>2</figcaption></figure>
+  <figure><div class="phone">
+    <h2>Arkipuhe needs your microphone</h2>
+    <p>It turns the Finnish around you into text.</p>
+    <div class="box"><p><b>Private mode is on</b></p><p>Captions stay on this phone. No sound is saved.</p></div>
+    <div class="box"><p><b>Ask first</b></p><p>Tell the other person before you caption them.</p></div>
+    <div class="btn main push">Allow the microphone</div>
+    <div class="btn">Not now, I will type</div>
+  </div><figcaption>3</figcaption></figure>
+</section>
+
+<section class="sheet">
+  <figure><div class="phone">
+    <p class="q">Tuesday 5 January</p><h2>Dentist at 14:30</h2>
+    <div class="box"><p>Ten sentences you will probably hear</p><h2>Sattuuks tähän?</h2><p class="q">Does it hurt here?</p><div class="btn">▷ Prepare, 3 min</div></div>
+    <div class="btn main" style="min-height:20mm">🎙&#xFE0E; Listen now</div>
+    <div class="box"><div class="row"><div class="grow"><b>Daily review</b><p class="q">8 sentences, 4 min</p></div><div class="btn">Start</div></div></div>
+    <div class="tabs"><b>Today</b><span>Listen</span><span>Words</span><span>Me</span></div>
+  </div><figcaption>4</figcaption></figure>
+  <figure><div class="phone">
+    <div class="row"><span class="chip">A2</span><span class="grow"></span><span class="chip">🔒&#xFE0E; On this phone only</span></div>
+    <div class="old line"><b>Moi, istu alas.</b><p>Hi, sit down.</p></div>
+    <div class="cap"><span>Tuuksä<small>tuletko sinä</small></span><span>huomen<small>huomenna</small></span><span><i class="dots" style="font-style:normal">kaheksalt?</i><small>kahdeksalta</small></span></div>
+    <p style="font-size:19px">Are you coming tomorrow at eight?</p>
+    <p class="wave push">ı|ıl|ıı|lı|ıı</p>
+    <p class="q" style="text-align:center;font-size:13px">Tap any word for help</p>
+    <div class="row"><div class="btn grow main" style="font-size:16px">Pause</div><div class="btn grow">Talk</div><div class="btn">Aa</div></div>
+  </div><figcaption>5</figcaption></figure>
+  <figure><div class="phone">
+    <div class="old cap"><span>Tuuksä</span><span>huomen</span><span>kaheksalt?</span></div>
+    <div class="box push"><p class="q">You heard</p><h2>kaheksalt</h2>
+      <div class="box"><b>kahdeksa + lta</b><p>at eight o’clock</p></div>
+      <p>Two sounds disappear in speech: the <b>d</b> and the last <b>a</b>. The same happens in <b>yheksält</b>, at nine.</p>
+      <div class="row"><div class="btn grow">▷&nbsp;Spoken</div><div class="btn grow">▷&nbsp;Standard</div></div>
+      <div class="btn main">Save to my words</div></div>
+  </div><figcaption>6</figcaption></figure>
+</section>
+
+<section class="sheet">
+  <figure><div class="phone">
+    <p class="q">Dentist at 14:30</p><h2>You will probably hear</h2>
+    <div class="line"><b>▷ Sattuuks tähän?</b><p>Sattuuko tähän?</p><p class="q">Does it hurt here?</p></div>
+    <div class="line"><b>▷ Avaaksä suun?</b><p>Avaatko sinä suun?</p><p class="q">Will you open your mouth?</p></div>
+    <div class="line"><b>▷ Ooksä käyny täällä ennen?</b><p>Oletko sinä käynyt täällä ennen?</p><p class="q">Have you been here before?</p></div>
+    <p class="q">7 more. Scroll down</p>
+    <div class="btn main push">▷ Play all ten</div><div class="btn">Another situation</div>
+  </div><figcaption>7</figcaption></figure>
+  <figure><div class="phone">
+    <div class="flip box" style="flex:1"><p class="q">Suomi</p><h2>Voinko siirtää ajan torstaille kello 15?</h2><div class="btn push">🎙&#xFE0E; Vastaa</div></div>
+    <div class="box on"><div class="row"><div class="grow"><h2>Thu 15:00</h2><p>Both sides see this time</p></div><div class="btn" style="background:#fff;color:#222">✓ Right</div></div></div>
+    <div class="box" style="flex:1"><p class="q">English</p><h2>Can I move the appointment to Thursday at 3 pm?</h2><div class="btn main push">🎙&#xFE0E; Speak</div></div>
+  </div><figcaption>8</figcaption></figure>
+  <figure><div class="phone">
+    <div class="row"><div class="bar grow"></div>3 of 8</div>
+    <div class="box"><p class="q">From your dentist visit</p><div class="row"><div class="btn">▷</div><h2>Voiksä tulla ____?</h2></div></div>
+    <b>Which word did you hear?</b>
+    <div class="btn">torstain</div><div class="btn" style="border-width:3px">torstaina ✓</div><div class="btn">torstaista</div>
+    <p><b>Right.</b> Days take -na when something happens on that day: <b>torstaina</b>.</p>
+    <div class="btn main push">Next</div>
+  </div><figcaption>9</figcaption></figure>
+</section>
+
+<section class="sheet">
+  <figure><div class="phone">
+    <h2>Words</h2>
+    <div class="box"><p>Understood without translation</p><h2>56%</h2><p class="q">up from 27% in week 1</p></div>
+    <div class="row"><span class="chip on">Due 8</span><span class="chip">Work</span><span class="chip">Health</span><span class="chip">All 64</span></div>
+    <div class="line"><b>kaheksalt ▷</b><p class="q">kahdeksalta, at eight</p></div>
+    <div class="line"><b>mä tuun ▷</b><p class="q">minä tulen, I am coming</p></div>
+    <div class="line"><b>sattuuks ▷</b><p class="q">sattuuko, does it hurt</p></div>
+    <div class="tabs"><span>Today</span><span>Listen</span><b>Words</b><span>Me</span></div>
+  </div><figcaption>10</figcaption></figure>
+  <figure><div class="phone">
+    <h2>Me</h2>
+    <div class="line"><b>Level for listening</b><p class="q">A2. Change</p></div>
+    <div class="line"><b>Level for reading</b><p class="q">B1. Change</p></div>
+    <div class="line"><b>My language</b><p class="q">English, checked by a person</p></div>
+    <div class="line"><b>Caption size</b><p class="q">30, between 24 and 44</p></div>
+    <div class="line"><b>Private mode: on</b><p class="q">Captions stay on this phone</p></div>
+    <div class="line"><b>Save a backup file</b><p class="q">Your words and progress</p></div>
+    <div class="tabs"><span>Today</span><span>Listen</span><span>Words</span><b>Me</b></div>
+  </div><figcaption>11</figcaption></figure>
+</section>
+
+<section class="sheet">
+  <figure><div class="phone">
+    <div class="row"><span class="chip">A1</span></div>
+    <h2 style="font-size:25px">Are you coming tomorrow at eight?</h2><div class="line"></div>
+    <div class="cap"><span>huomenna<small>tomorrow</small></span><span>kahdeksalta<small>at eight</small></span></div>
+    <div class="btn push">Hear it slowly</div>
+  </div><figcaption>12</figcaption></figure>
+  <figure><div class="phone">
+    <div class="row"><span class="chip">A2</span></div>
+    <div class="cap"><span>Tuuksä<small>tuletko sinä</small></span><span>huomen<small>huomenna</small></span><span>kaheksalt?<small>kahdeksalta</small></span></div>
+    <p style="font-size:19px">Are you coming tomorrow at eight?</p>
+  </div><figcaption>13</figcaption></figure>
+</section>
+
+<section class="sheet">
+  <figure><div class="phone">
+    <div class="row"><span class="chip">B1</span></div>
+    <div class="cap"><span>Tuuksä<small>tuletko sinä</small></span><span>huomen<small>huomenna</small></span><span>kaheksalt?<small>kahdeksalta</small></span></div>
+    <div class="btn push">Show translation</div>
+  </div><figcaption>14</figcaption></figure>
+  <figure><div class="phone">
+    <div class="row"><span class="chip">B2</span></div>
+    <div class="cap"><span>Tuuksä</span><span>huomen</span><span>kaheksalt?</span></div>
+    <div class="btn push">Show standard Finnish</div><div class="btn">Show translation</div>
+  </div><figcaption>15</figcaption></figure>
+</section>
+</body>
+</html>
