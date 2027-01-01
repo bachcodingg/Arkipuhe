@@ -39,7 +39,7 @@ private const val RATE = 16_000
  */
 class SpeechModule : Module() {
   private val context: Context get() = requireNotNull(appContext.reactContext)
-  private val runtime by lazy { OrtEnvironment.getEnvironment() }
+  private val onnx by lazy { OrtEnvironment.getEnvironment() }
   private val sessions = mutableMapOf<String, OrtSession>()
   private val worker = Executors.newSingleThreadExecutor()
   private val translators = mutableMapOf<String, Translator>()
@@ -75,7 +75,7 @@ class SpeechModule : Module() {
       background(promise) {
         val samples = ByteBuffer.wrap(sound).order(ByteOrder.LITTLE_ENDIAN).asShortBuffer()
         val floats = FloatArray(samples.remaining()) { samples.get(it) / 32768f }
-        OnnxTensor.createTensor(runtime, FloatBuffer.wrap(floats), longArrayOf(1, floats.size.toLong()))
+        OnnxTensor.createTensor(onnx, FloatBuffer.wrap(floats), longArrayOf(1, floats.size.toLong()))
           .use { best("recogniser", "sound", it) }
       }
     }
@@ -83,7 +83,7 @@ class SpeechModule : Module() {
     AsyncFunction("normalise") { letters: List<Int>, promise: Promise ->
       background(promise) {
         val ids = LongArray(letters.size) { letters[it].toLong() }
-        OnnxTensor.createTensor(runtime, LongBuffer.wrap(ids), longArrayOf(1, ids.size.toLong()))
+        OnnxTensor.createTensor(onnx, LongBuffer.wrap(ids), longArrayOf(1, ids.size.toLong()))
           .use { best("normaliser", "chars", it) }
       }
     }
@@ -152,7 +152,7 @@ class SpeechModule : Module() {
       check(partial.renameTo(file)) { "Could not unpack $model" }
     }
     val options = OrtSession.SessionOptions().apply { setIntraOpNumThreads(4) }
-    runtime.createSession(file.path, options)
+    onnx.createSession(file.path, options)
   }
 
   private fun best(model: String, input: String, tensor: OnnxTensor): Map<String, Any> =
