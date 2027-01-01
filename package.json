@@ -11,7 +11,8 @@
     "test": "node --test \"tests/*.test.ts\"",
     "compare": "node src/eval/compare.ts",
     "gates": "node src/gates/report.ts",
-    "tokens": "node src/design/build.ts"
+    "tokens": "node src/design/build.ts",
+    "kaista": "node src/kaista/replay.ts"
   },
   "devDependencies": {
     "@types/node": "^24.19.5",
