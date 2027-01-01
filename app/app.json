@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Arkipuhe",
+    "slug": "arkipuhe",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "platforms": ["android"],
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "fi.arkipuhe",
+      "permissions": ["android.permission.RECORD_AUDIO"],
+      "allowBackup": false,
+      "adaptiveIcon": { "backgroundColor": "#004A9F", "foregroundImage": "./assets/icon.png" }
+    },
+    "plugins": ["expo-font"]
+  }
+}
