@@ -45,7 +45,7 @@ def typescript(rows):
 def score(rows):
     """Rows of (place, words, standard). Returns right words and all words per place for every system."""
     asked, model = [], []
-    with ThreadPoolExecutor(4) as pool:
+    with ThreadPoolExecutor(10) as pool:
         outputs = list(pool.map(learned, [words for _, words, _ in rows]))
     for (_, words, _), (text, best, chance) in zip(rows, outputs):
         model.append(text)

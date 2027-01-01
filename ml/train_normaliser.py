@@ -107,6 +107,10 @@ if __name__ == "__main__":
     for s in read_sentences(data):
         if split_of(s.place) in rows:
             rows[split_of(s.place)] += chunks(s)
+    # People also say plain standard words. Without examples of them, the model "corrects" what is right.
+    for _, targets in random.sample(rows["train"], int(len(rows["train"]) * 0.4)):
+        words = " ".join(targets).split()
+        rows["train"] += [(words[i:i + 12], words[i:i + 12]) for i in range(0, len(words), 12)]
     tagged = {k: [[t for w, g in zip(*r) for t in tag(w, g) + [KEEP]][:-1] for r in v] for k, v in rows.items()}
     names = vocabulary((t for r in tagged["train"] for t in r), 400, [KEEP, UNKNOWN])
     letters = vocabulary((c for w, _ in rows["train"] for c in " ".join(w)), 80, ["<pad>", "<unk>", " "])

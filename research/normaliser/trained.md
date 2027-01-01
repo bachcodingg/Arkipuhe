@@ -11,7 +11,7 @@ Real dialect speech, standard forms made by hand at the Institute for the Langua
 | No change | 61.0% | 54.9% to 66.8% |
 | Rules | 49.8% | 45.2% to 54.2% |
 | Trained model | 17.4% | 14.5% to 20.8% |
-| Rules, then model | 20.2% | 16.9% to 23.6% |
+| Rules, then model | 22.8% | 19.3% to 26.3% |
 
 Rules minus trained model: 32.3 points fewer wrong words, 95% interval 29.7 to 34.8.
 
@@ -22,7 +22,7 @@ Rules minus trained model: 32.3 points fewer wrong words, 95% interval 29.7 to 3
 | No change | 48.7% | 44.5% to 53.8% |
 | Rules | 42.5% | 38.5% to 47.3% |
 | Trained model | 11.6% | 10.8% to 12.9% |
-| Rules, then model | 13.2% | 12.4% to 14.4% |
+| Rules, then model | 15.3% | 14.2% to 16.4% |
 
 ## The 40 drafted everyday sentences
 
@@ -30,6 +30,6 @@ These are modern town speech, not dialect, and nobody has checked them. Fully ri
 
 - Rules: 32 of 40
 - Trained model: 9 of 40
-- Rules, then model: 21 of 40
+- Rules, then model: 26 of 40
 
 The model file is 1.3 MB.
