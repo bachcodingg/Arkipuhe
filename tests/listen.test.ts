@@ -61,3 +61,15 @@ test("a slow phone recognises less often", () => {
 });
 
 test("stop without speech gives nothing", () => assert.equal(new Captioner().stop(), undefined));
+
+test("every job is long enough for the recogniser, whatever is left after a cut", () => {
+  // Speech that stops just after, just before and long after a 12 second cut.
+  for (const length of [11.2, 11.6, 12, 12.1, 12.3, 12.7, 23.9, 24.2]) {
+    const { jobs, captioner } = play([[1, false], [length, true], [2, false]]);
+    for (const job of jobs) assert.ok(job.sound.length >= RATE / 2, `${length} s of speech gave a job of ${job.sound.length} samples`);
+    assert.equal(captioner.isSpeaking, false);
+  }
+  const { captioner } = play([[1, false], [0.2, true]]);
+  const rest = captioner.stop();
+  assert.ok(!rest || rest.sound.length >= RATE / 2);
+});

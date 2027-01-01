@@ -9,6 +9,8 @@ export const settings = {
   lead: 0.3,
   /** Shortest sound worth recognising. */
   first: 0.9,
+  /** The recogniser fails on less than this, so shorter pieces get silence added. */
+  shortest: 0.5,
   /** New sound needed before the same sentence is recognised again. */
   step: 0.8,
   /** Silence that ends a sentence. */
@@ -59,8 +61,8 @@ export class Captioner {
     if (!this.speaking) return undefined;
     const ended = this.quiet >= seconds(settings.pause);
     if (ended || this.length >= seconds(settings.longest)) {
-      const cut = ended ? this.length - this.quiet + seconds(0.2) : this.quietest();
-      const job = { id: this.id, sound: this.sound.slice(0, cut), last: true };
+      const cut = ended ? Math.max(0, Math.min(this.length, this.length - this.quiet + seconds(0.2))) : this.quietest();
+      const job = { id: this.id, sound: this.take(cut), last: true };
       this.drop(cut);
       this.id++;
       this.done = 0;
@@ -84,11 +86,17 @@ export class Captioner {
 
   /** Ends the sentence at once, for Pause. */
   stop(): Job | undefined {
-    const job = this.speaking ? { id: this.id++, sound: this.sound.slice(0, this.length), last: true } : undefined;
+    const job = this.speaking ? { id: this.id++, sound: this.take(this.length), last: true } : undefined;
     this.drop(this.length);
     this.speaking = false;
     this.quiet = this.loudFrames = this.done = 0;
     return job;
+  }
+
+  private take(count: number): Float32Array {
+    const sound = new Float32Array(Math.max(count, seconds(settings.shortest)));
+    sound.set(this.sound.subarray(0, count));
+    return sound;
   }
 
   private loudness(from: number): number {
