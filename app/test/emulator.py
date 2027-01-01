@@ -80,9 +80,22 @@ try:
     find(", standard ", 120)
     print(f"First caption on the emulator {time.time() - started:.0f} s after the permission, with the models loading")
     shot("3-listen")
-    tap("^Download$", 10)
-    find("Dotted word|Listening for Finnish|Hard to hear", 5)
-    time.sleep(45)
+    translated = False
+    for attempt in range(2):
+        tap("^Download$", 10)
+        end = time.time() + 90
+        while time.time() < end:
+            seen = [label(n) for n in nodes()]
+            if seen and not any("Translation is not on this phone" in text for text in seen):
+                translated = True
+                break
+            if any("The download stopped" in text for text in seen):
+                break
+            time.sleep(2)
+        print(f"Translation download, attempt {attempt + 1}: {'done' if translated else 'failed'}")
+        if translated:
+            break
+    time.sleep(15)
     shot("4-translation")
     tap("^Pause$")
     shot("5-paused")
@@ -96,10 +109,13 @@ try:
     tap("^Close$")
     tap("^Text size$")
     shot("8-larger")
+    if not translated:
+        raise SystemExit("Everything else passed, but the translation did not download")
     print("All steps passed")
 finally:
+    print(adb("logcat", "-d", "-s", "Arkipuhe:*", check=False).decode("utf8", "replace")[:4000])
     crash = adb("logcat", "-b", "crash", "-d", check=False).decode("utf8", "replace")
     (out / "crash.txt").write_text(crash, "utf8")
     if APP in crash:
         print("The app crashed:\n" + crash[:6000])
-    (out / "log.txt").write_bytes(adb("logcat", "-d", "-v", "time", "*:W", check=False)[-200_000:])
+    (out / "log.txt").write_bytes(adb("logcat", "-d", "-v", "time", "*:W", check=False)[-2_000_000:])

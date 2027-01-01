@@ -9,6 +9,7 @@ import android.media.AudioFormat
 import android.media.AudioRecord
 import android.media.MediaRecorder
 import android.speech.tts.TextToSpeech
+import android.util.Log
 import com.google.mlkit.common.model.DownloadConditions
 import com.google.mlkit.common.model.RemoteModelManager
 import com.google.mlkit.nl.translate.TranslateLanguage
@@ -109,7 +110,10 @@ class SpeechModule : Module() {
     AsyncFunction("downloadLanguage") { language: String, promise: Promise ->
       translator(language).downloadModelIfNeeded(DownloadConditions.Builder().build())
         .addOnSuccessListener { promise.resolve(null) }
-        .addOnFailureListener { promise.reject(problem("DOWNLOAD", it)) }
+        .addOnFailureListener {
+          Log.w("Arkipuhe", "Translation download failed", it)
+          promise.reject(problem("DOWNLOAD", it))
+        }
     }
 
     AsyncFunction("translate") { text: String, language: String, promise: Promise ->
