@@ -1,0 +1,20 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'fi.arkipuhe.speech'
+version = '0.1.0'
+
+android {
+  namespace "fi.arkipuhe.speech"
+  defaultConfig {
+    versionCode 1
+    versionName "0.1.0"
+  }
+}
+
+dependencies {
+  implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.32.0'
+  implementation 'com.google.mlkit:translate:17.0.3'
+}
