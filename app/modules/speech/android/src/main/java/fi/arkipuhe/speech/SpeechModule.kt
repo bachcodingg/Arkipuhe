@@ -178,10 +178,15 @@ class SpeechModule : Module() {
       mapOf("best" to best, "chance" to chance)
     }
 
-  private fun translator(language: String) = translators.getOrPut(language) {
-    Translation.getClient(
-      TranslatorOptions.Builder().setSourceLanguage(TranslateLanguage.FINNISH).setTargetLanguage(language).build()
-    )
+  private fun translator(language: String) = try {
+    translators.getOrPut(language) {
+      Translation.getClient(
+        TranslatorOptions.Builder().setSourceLanguage(TranslateLanguage.FINNISH).setTargetLanguage(language).build()
+      )
+    }
+  } catch (cause: Throwable) {
+    Log.w("Arkipuhe", "The translator could not start", cause)
+    throw cause
   }
 
   @SuppressLint("MissingPermission") // TypeScript asks first; without it AudioRecord fails below.
