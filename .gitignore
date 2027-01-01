@@ -1,0 +1,10 @@
+node_modules/
+*.log
+.DS_Store
+.env
+
+# The product plan holds budget and pricing. This repo is public, so keep it local.
+Arkipuhe combined product plan.docx
+
+# Raw interview notes, consent forms and recordings are personal data.
+private/
