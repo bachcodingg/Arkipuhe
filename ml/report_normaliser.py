@@ -57,7 +57,8 @@ def score(rows):
             # Recognisers and the corpus disagree on where some words split, so spaces do not count.
             right = sum(x.replace(" ", "") == y.replace(" ", "") for x, y in zip(output, standard))
             places[name][place].append((right, len(words)))
-    return places
+    # One total per place keeps the bootstrap quick.
+    return {name: {p: [(sum(r for r, _ in v), sum(n for _, n in v))] for p, v in groups.items()} for name, groups in places.items()}
 
 
 def wrong(groups):
