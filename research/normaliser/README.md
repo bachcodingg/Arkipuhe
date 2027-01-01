@@ -1,3 +1,36 @@
+# From spoken to standard Finnish
+
+- [Weeks 12 to 14: a small trained model](#the-trained-model-weeks-12-to-14)
+- [Week 2: rules compared with an LLM](#rules-compared-with-an-llm-week-2)
+
+# The trained model, weeks 12 to 14
+
+**It passes: it beats the rules on speakers it never heard.** [Full numbers](trained.md).
+
+| Words wrong | Rules | Model | Both, as in the app |
+| --- | --- | --- | --- |
+| Real dialect speech, 10 unseen places | 49.8% | 17.4% | 22.9% |
+
+| Sentences fully right | Rules | Model | Both, as in the app |
+| --- | --- | --- | --- |
+| 40 drafted everyday sentences | 32 | 9 | 24 |
+
+**The second table is a warning.** The model learned from old countryside dialect, and
+on modern town speech it still "corrects" some words that were right. Those 40
+sentences are drafts nobody has checked, so they cannot settle it. Real recordings can.
+If the rules alone win there too, set `SURE.standard` in `src/listen/pairs.ts` to 1.1,
+which turns the model off.
+
+## How the two work together
+
+The rules go first, because the app can explain a rule. The model changes a word only
+when no sure rule did and it is at least 0.7 confident. That limit was chosen on the
+60 drafted dev sentences and on five places kept apart for choosing settings. The
+rules were written for those 60 sentences, so they flatter it.
+
+The model reads letters and decides what each one becomes. It has 1.3 million
+weights, is 1.3 MB, and was trained in 25 minutes on a free GitHub machine.
+
 # Rules compared with an LLM, week 2
 
 `npm run compare` rebuilds [report.md](report.md) from the dataset, the rules in
