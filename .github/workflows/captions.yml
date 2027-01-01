@@ -7,6 +7,7 @@ permissions: { contents: read }
 jobs:
   captions:
     runs-on: ubuntu-latest
+    strategy: { matrix: { longest: [6, 8, 12] } }
     env: { PYTHONUTF8: "1" }
     steps:
       - uses: actions/checkout@v4
@@ -22,7 +23,7 @@ jobs:
         run: cd ml && python corpus.py data --audio
       - run: cd ml && python models.py models aalto-base && python export_recogniser.py models/aalto-base
       - run: npm install --no-save --no-audit onnxruntime-node
-      - run: node src/listen/latency.ts ml/models/aalto-base/int8.onnx ml/data/audio ml/heard
+      - run: node src/listen/latency.ts ml/models/aalto-base/int8.onnx ml/data/audio ml/heard ${{ matrix.longest }}
       - run: cd ml && python report_captions.py data heard
       - uses: actions/upload-artifact@v4
-        with: { name: captions, path: research/captions }
+        with: { name: "captions-${{ matrix.longest }}", path: research/captions }

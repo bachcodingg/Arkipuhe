@@ -68,8 +68,9 @@ export class Captioner {
       if (ended) this.loudFrames = this.quiet = 0;
       return job;
     }
-    // A slow phone recognises less often, and in the end only once a sentence.
-    const step = Math.max(settings.step, this.lastTook * 1.5);
+    // A slow phone recognises less often, and in the end only once a sentence. Resting twice as long
+    // as the last piece took leaves room for the next sentence to start at once.
+    const step = Math.max(settings.step, this.lastTook * 3);
     const needed = this.done === 0 ? seconds(settings.first) : this.done + seconds(step);
     if (this.length < needed) return undefined;
     this.done = this.length;
