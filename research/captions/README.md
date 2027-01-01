@@ -11,7 +11,8 @@ from each. It starts when the code notices speech. It leaves out the time to dra
 words on the screen.
 
 The loop makes more errors than the [recogniser test](../recognisers/README.md), 40%
-against 32%, because it has to find the sentences itself and also hears the interviewer.
+against 32%. It has to find the sentences itself, and it is scored on more speech,
+including sentences over 15 seconds that the other test leaves out.
 
 Limits of 8 and 12 seconds for the longest sentence were compared. 12 gave fewer
 errors and shorter waits.
