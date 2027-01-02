@@ -1,0 +1,241 @@
+id	level	topic	kind	text	answer	wrong1	wrong2	standard	en	vi	ru	why
+A1-01	A1	greetings	word	moi				moi	hi	xin chào	привет	
+A1-02	A1	greetings	word	huomenta				huomenta	good morning	chào buổi sáng	доброе утро	
+A1-03	A1	greetings	word	hyvää yötä				hyvää yötä	good night	chúc ngủ ngon	спокойной ночи	
+A1-04	A1	greetings	word	kiitti				kiitos	thanks	cảm ơn	спасибо	
+A1-05	A1	greetings	word	oo hyvä				ole hyvä	here you are	của bạn đây	пожалуйста, вот	
+A1-06	A1	greetings	word	anteeks				anteeksi	sorry	xin lỗi	извините	
+A1-07	A1	greetings	word	nähään				nähdään	see you	hẹn gặp lại	увидимся	
+A1-08	A1	greetings	word	mitä kuuluu?				mitä kuuluu?	how are you?	bạn khỏe không?	как дела?	
+A1-09	A1	greetings	word	ihan hyvää				ihan hyvää	quite well	tôi khỏe	вполне хорошо	
+A1-10	A1	greetings	word	mä oon				minä olen	I am	tôi là	я (есть)	
+A1-11	A1	greetings	word	kuka sä oot?				kuka sinä olet?	who are you?	bạn là ai?	кто ты?	
+A1-12	A1	greetings	word	en tiiä				en tiedä	I don't know	tôi không biết	не знаю	
+A1-13	A1	greetings	word	en ymmärrä				en ymmärrä	I don't understand	tôi không hiểu	не понимаю	
+A1-14	A1	greetings	word	puhuksä englantii?				puhutko sinä englantia?	do you speak English?	bạn nói tiếng Anh không?	ты говоришь по-английски?	
+A1-15	A1	greetings	word	tervetuloo				tervetuloa	welcome	chào mừng	добро пожаловать	
+A1-16	A1	shop	word	paljonks?				paljonko?	how much?	bao nhiêu?	сколько?	
+A1-17	A1	shop	word	leipä				leipä	bread	bánh mì	хлеб	
+A1-18	A1	shop	word	maito				maito	milk	sữa	молоко	
+A1-19	A1	shop	word	vesi				vesi	water	nước	вода	
+A1-20	A1	shop	word	omena				omena	apple	quả táo	яблоко	
+A1-21	A1	shop	word	kassi				kassi	bag	túi	пакет	
+A1-22	A1	shop	word	kuitti				kuitti	receipt	hóa đơn	чек	
+A1-23	A1	shop	word	kortti				kortti	card	thẻ	карта	
+A1-24	A1	shop	word	käteinen				käteinen	cash	tiền mặt	наличные	
+A1-25	A1	shop	word	halpa				halpa	cheap	rẻ	дешёвый	
+A1-26	A1	shop	word	kallis				kallis	expensive	đắt	дорогой	
+A1-27	A1	shop	word	auki				auki	open	mở cửa	открыто	
+A1-28	A1	shop	word	kiinni				kiinni	closed	đóng cửa	закрыто	
+A1-29	A1	shop	word	missä on vessa?				missä on vessa?	where is the toilet?	nhà vệ sinh ở đâu?	где туалет?	
+A1-30	A1	shop	word	ei muuta				ei muuta	nothing else	không cần gì nữa	больше ничего	
+A1-31	A1	transport	word	bussi				bussi	bus	xe buýt	автобус	
+A1-32	A1	transport	word	juna				juna	train	tàu hỏa	поезд	
+A1-33	A1	transport	word	pysäkki				pysäkki	bus stop	bến xe buýt	остановка	
+A1-34	A1	transport	word	asema				asema	station	nhà ga	вокзал	
+A1-35	A1	transport	word	lippu				lippu	ticket	vé	билет	
+A1-36	A1	transport	word	oikeelle				oikealle	to the right	rẽ phải	направо	
+A1-37	A1	transport	word	vasemmalle				vasemmalle	to the left	rẽ trái	налево	
+A1-38	A1	transport	word	suoraan				suoraan	straight on	đi thẳng	прямо	
+A1-39	A1	transport	word	lähellä				lähellä	near	gần	близко	
+A1-40	A1	transport	word	kaukana				kaukana	far away	xa	далеко	
+A1-41	A1	transport	word	tänään				tänään	today	hôm nay	сегодня	
+A1-42	A1	transport	word	huomen				huomenna	tomorrow	ngày mai	завтра	
+A1-43	A1	transport	word	eilen				eilen	yesterday	hôm qua	вчера	
+A1-44	A1	transport	word	nyt				nyt	now	bây giờ	сейчас	
+A1-45	A1	transport	word	myöhässä				myöhässä	late	trễ giờ	с опозданием	
+A1-46	A1	numbers	word	yks				yksi	one	một	один	
+A1-47	A1	numbers	word	kaks				kaksi	two	hai	два	
+A1-48	A1	numbers	word	kolme				kolme	three	ba	три	
+A1-49	A1	numbers	word	neljä				neljä	four	bốn	четыре	
+A1-50	A1	numbers	word	viis				viisi	five	năm	пять	
+A1-51	A1	numbers	word	kuus				kuusi	six	sáu	шесть	
+A1-52	A1	numbers	word	seittemän				seitsemän	seven	bảy	семь	
+A1-53	A1	numbers	word	kaheksan				kahdeksan	eight	tám	восемь	
+A1-54	A1	numbers	word	yheksän				yhdeksän	nine	chín	девять	
+A1-55	A1	numbers	word	kymmenen				kymmenen	ten	mười	десять	
+A1-56	A1	numbers	word	kakskyt				kaksikymmentä	twenty	hai mươi	двадцать	
+A1-57	A1	numbers	word	sata				sata	a hundred	một trăm	сто	
+A1-58	A1	numbers	word	puol				puoli	half	một nửa	половина	
+A1-59	A1	numbers	word	maanantai				maanantai	Monday	thứ Hai	понедельник	
+A1-60	A1	numbers	word	perjantai				perjantai	Friday	thứ Sáu	пятница	
+A2-01	A2	appointments	gap	___ tulla torstaina?	Voitsä	Voitte	Voin	Voitko sinä tulla torstaina?	Can you come on Thursday?	Bạn đến vào thứ Năm được không?	Ты можешь прийти в четверг?	question-ksä
+A2-02	A2	appointments	gap	Aika on ___.	kaheksalt	kahdessa	kahdeksas	Aika on kahdeksalta.	The appointment is at eight.	Lịch hẹn lúc tám giờ.	Приём в восемь.	lost-d-number
+A2-03	A2	appointments	gap	Mä ___ huomenna lääkäriin.	meen	meet	menee	Minä menen huomenna lääkäriin.	I am going to the doctor tomorrow.	Ngày mai tôi đi khám bác sĩ.	Завтра я иду к врачу.	word
+A2-04	A2	appointments	gap	___ sulle maanantai?	Sopiiks	Sopivat	Sovit	Sopiiko sinulle maanantai?	Does Monday suit you?	Thứ Hai có tiện cho bạn không?	Тебе подходит понедельник?	question-ks
+A2-05	A2	appointments	gap	Mulla on ___ varattuna.	aika	aikaa	ajan	Minulla on aika varattuna.	I have an appointment.	Tôi có lịch hẹn rồi.	Я записан на приём.	object
+A2-06	A2	appointments	gap	Mä en ___ tulla.	voi	voin	voit	Minä en voi tulla.	I cannot come.	Tôi không đến được.	Я не могу прийти.	negative
+A2-07	A2	appointments	gap	Ooksä ___ täällä ennen?	käyny	käydä	käyt	Oletko sinä käynyt täällä ennen?	Have you been here before?	Bạn đã đến đây bao giờ chưa?	Ты был здесь раньше?	participle-t
+A2-08	A2	appointments	gap	Voiks mä ___ ajan?	siirtää	siirrän	siirsi	Voinko minä siirtää ajan?	Can I move the appointment?	Tôi đổi lịch hẹn được không?	Можно перенести приём?	infinitive
+A2-09	A2	appointments	gap	Kello on puol ___.	kolme	kolmas	kolmella	Kello on puoli kolme.	It is half past two.	Bây giờ là hai giờ rưỡi.	Сейчас половина третьего.	half-hour
+A2-10	A2	appointments	gap	Mun ___ on kipee.	hammas	hampaan	hampaassa	Minun hampaani on kipeä.	My tooth hurts.	Răng tôi bị đau.	У меня болит зуб.	possessive
+A2-11	A2	appointments	gap	Mä ___ koko viikon kotona.	olin	oli	olit	Minä olin koko viikon kotona.	I was at home all week.	Tôi ở nhà cả tuần.	Я всю неделю был дома.	past
+A2-12	A2	appointments	gap	Lääkäri ___ viis minuuttia myöhässä.	on	oon	oot	Lääkäri on viisi minuuttia myöhässä.	The doctor is five minutes late.	Bác sĩ trễ năm phút.	Врач опаздывает на пять минут.	verb-person
+A2-13	A2	appointments	gap	Mä tarviin uuden ___.	reseptin	resepti	reseptiä	Minä tarvitsen uuden reseptin.	I need a new prescription.	Tôi cần đơn thuốc mới.	Мне нужен новый рецепт.	object
+A2-14	A2	appointments	gap	Labra on ___ kerroksessa.	tokassa	kaksi	toinen	Laboratorio on toisessa kerroksessa.	The laboratory is on the second floor.	Phòng xét nghiệm ở tầng hai.	Лаборатория на втором этаже.	in
+A2-15	A2	appointments	gap	Mulla ei oo ___.	kuumetta	kuume	kuumeen	Minulla ei ole kuumetta.	I don't have a fever.	Tôi không bị sốt.	У меня нет температуры.	partitive-negative
+A2-16	A2	appointments	gap	Ota ___ tabletti illalla.	yks	eka	yhen	Ota yksi tabletti illalla.	Take one tablet in the evening.	Uống một viên vào buổi tối.	Прими одну таблетку вечером.	lost-si
+A2-17	A2	appointments	gap	Nähään ___.	perjantaina	perjantaista	perjantain	Nähdään perjantaina.	See you on Friday.	Hẹn gặp thứ Sáu.	Увидимся в пятницу.	day-na
+A2-18	A2	appointments	gap	___ sulla kysyttävää?	Onks	Ooks	Oonks	Onko sinulla kysyttävää?	Do you have any questions?	Bạn có câu hỏi gì không?	У тебя есть вопросы?	question-ks
+A2-19	A2	appointments	gap	Mä ___ sulle huomenna.	soitan	soittaa	soitat	Minä soitan sinulle huomenna.	I will call you tomorrow.	Mai tôi sẽ gọi cho bạn.	Я позвоню тебе завтра.	verb-person
+A2-20	A2	appointments	gap	Tuu kymmenen ___ aikasemmin.	minuuttia	minuutti	minuutin	Tule kymmenen minuuttia aikaisemmin.	Come ten minutes early.	Hãy đến sớm mười phút.	Приходи на десять минут раньше.	partitive-number
+A2-21	A2	work	gap	Mun vuoro alkaa ___.	kuudelta	kuusi	kuuden	Minun vuoroni alkaa kuudelta.	My shift starts at six.	Ca của tôi bắt đầu lúc sáu giờ.	Моя смена начинается в шесть.	clock-lta
+A2-22	A2	work	gap	Mä oon ___ iltavuorossa.	tänään	tämän	täällä	Minä olen tänään iltavuorossa.	I am on the evening shift today.	Hôm nay tôi làm ca tối.	Сегодня я в вечернюю смену.	word-meaning
+A2-23	A2	work	gap	___ tehä mun vuoron?	Voisitsä	Voisin	Voitais	Voisitko sinä tehdä minun vuoroni?	Could you do my shift?	Bạn làm ca giúp tôi được không?	Ты мог бы выйти за меня?	question-ksä
+A2-24	A2	work	gap	Mä en oo ___ tänään.	töissä	töihin	töistä	Minä en ole töissä tänään.	I am not at work today.	Hôm nay tôi không đi làm.	Меня сегодня нет на работе.	in
+A2-25	A2	work	gap	Mä ___ töihin bussilla.	tuun	oon	teen	Minä tulen töihin bussilla.	I come to work by bus.	Tôi đi làm bằng xe buýt.	Я езжу на работу на автобусе.	word
+A2-26	A2	work	gap	Tauko on ___ minuuttia.	viistoista	viides	viidentoista	Tauko on viisitoista minuuttia.	The break is fifteen minutes.	Giờ nghỉ là mười lăm phút.	Перерыв пятнадцать минут.	lost-si
+A2-27	A2	work	gap	Me ___ nyt tauolle.	mennään	menen	menet	Me menemme nyt tauolle.	We are going on a break now.	Bây giờ chúng tôi đi nghỉ.	Мы сейчас идём на перерыв.	we-passive
+A2-28	A2	work	gap	Kuka ___ ton?	teki	tein	tehty	Kuka teki tuon?	Who did that?	Ai làm việc đó?	Кто это сделал?	past
+A2-29	A2	work	gap	Mä ___ myöhässä, sori.	oon	on	oot	Minä olen myöhässä, anteeksi.	I am late, sorry.	Tôi đến muộn, xin lỗi.	Я опаздываю, извини.	word
+A2-30	A2	work	gap	Ne ei ___ vielä täällä.	oo	oon	on	Ne eivät ole vielä täällä.	They are not here yet.	Họ chưa có ở đây.	Их здесь ещё нет.	negative
+A2-31	A2	work	gap	Laita nää ___.	kaappiin	kaapissa	kaapista	Laita nämä kaappiin.	Put these in the cupboard.	Cất những thứ này vào tủ.	Положи это в шкаф.	into
+A2-32	A2	work	gap	Mä tarviin ___ apua.	vähän	vähäinen	vähiten	Minä tarvitsen vähän apua.	I need a little help.	Tôi cần giúp một chút.	Мне нужна небольшая помощь.	word-meaning
+A2-33	A2	work	gap	Mun pitää ___ nyt.	lähtee	lähden	lähti	Minun pitää lähteä nyt.	I have to leave now.	Tôi phải đi bây giờ.	Мне нужно идти.	infinitive
+A2-34	A2	work	gap	Mistä mä ___ hanskat?	saan	saat	saa	Mistä minä saan käsineet?	Where do I get gloves?	Tôi lấy găng tay ở đâu?	Где мне взять перчатки?	verb-person
+A2-35	A2	work	gap	Pomo ___ tänään kipee.	on	oon	oot	Pomo on tänään kipeä.	The boss is ill today.	Hôm nay sếp bị ốm.	Начальник сегодня болеет.	verb-person
+A2-36	A2	work	gap	Sä ___ tosi hyvää työtä.	teet	teen	tekee	Sinä teet tosi hyvää työtä.	You do really good work.	Bạn làm việc rất tốt.	Ты очень хорошо работаешь.	verb-person
+A2-37	A2	work	gap	Mä ___ viime viikolla joka päivä.	tein töitä	teen töitä	tehdä töitä	Minä tein viime viikolla töitä joka päivä.	I worked every day last week.	Tuần trước ngày nào tôi cũng làm.	На прошлой неделе я работал каждый день.	past
+A2-38	A2	work	gap	Palkka tulee ___ päivä.	viidestoista	viistoista	viisi	Palkka tulee viidestoista päivä.	The pay comes on the fifteenth.	Lương về vào ngày mười lăm.	Зарплата приходит пятнадцатого.	ordinal
+A2-39	A2	work	gap	Ovi pitää laittaa ___.	kiinni	kiinnostaa	kiitti	Ovi pitää laittaa kiinni.	The door must be closed.	Phải đóng cửa lại.	Дверь нужно закрыть.	word-meaning
+A2-40	A2	work	gap	Kauanks sä oot ___ täällä?	ollu	olla	olet	Kauanko sinä olet ollut täällä?	How long have you been here?	Bạn ở đây bao lâu rồi?	Сколько ты уже здесь?	participle-t
+A2-41	A2	messages	gap	Mä ___ sulle viestin.	laitan	laittaa	laitat	Minä laitan sinulle viestin.	I will send you a message.	Tôi sẽ nhắn tin cho bạn.	Я отправлю тебе сообщение.	verb-person
+A2-42	A2	messages	gap	___ sä mun viestin?	Näitkö	Näinkö	Näkikö	Näitkö sinä minun viestini?	Did you see my message?	Bạn thấy tin nhắn của tôi chưa?	Ты видел моё сообщение?	past
+A2-43	A2	messages	gap	Mun ___ on rikki.	puhelin	puhelimen	puhelinta	Minun puhelimeni on rikki.	My phone is broken.	Điện thoại tôi bị hỏng.	Мой телефон сломан.	possessive
+A2-44	A2	messages	gap	Mä en ___ sun viestii.	saanu	sain	saat	Minä en saanut sinun viestiäsi.	I did not get your message.	Tôi không nhận được tin nhắn của bạn.	Я не получил твоё сообщение.	negative-past
+A2-45	A2	messages	gap	Soita mulle ___ viis.	ennen	ensin	eilen	Soita minulle ennen viittä.	Call me before five.	Gọi cho tôi trước năm giờ.	Позвони мне до пяти.	word-meaning
+A2-46	A2	messages	gap	Mä oon ___ matkalla.	jo	ja	joo	Minä olen jo matkalla.	I am already on my way.	Tôi đang trên đường rồi.	Я уже в пути.	word-meaning
+A2-47	A2	messages	gap	Missä sä ___?	oot	oon	on	Missä sinä olet?	Where are you?	Bạn đang ở đâu?	Где ты?	word
+A2-48	A2	messages	gap	Mä ___ kymmenen minuutin päästä.	tuun	tulin	tullu	Minä tulen kymmenen minuutin päästä.	I will come in ten minutes.	Mười phút nữa tôi đến.	Я приду через десять минут.	word
+A2-49	A2	messages	gap	Nähääks me ___ asemalla?	illalla	iltaa	illan	Näemmekö me illalla asemalla?	Shall we meet at the station in the evening?	Tối nay gặp nhau ở ga nhé?	Встретимся вечером на вокзале?	time-lla
+A2-50	A2	messages	gap	Kiitti ___.	viestistä	viestissä	viestille	Kiitos viestistä.	Thanks for the message.	Cảm ơn vì tin nhắn.	Спасибо за сообщение.	thanks-sta
+A2-51	A2	messages	gap	Voitsä ___ uudestaan?	sanoo	sanot	sanoi	Voitko sinä sanoa uudestaan?	Can you say it again?	Bạn nói lại được không?	Можешь повторить?	infinitive
+A2-52	A2	messages	gap	Puhu vähän ___.	hitaammin	hidas	hitain	Puhu vähän hitaammin.	Speak a little more slowly.	Nói chậm hơn một chút.	Говори чуть медленнее.	comparative
+A2-53	A2	messages	gap	Mikä sun ___ on?	osote	osotteen	osotteessa	Mikä sinun osoitteesi on?	What is your address?	Địa chỉ của bạn là gì?	Какой у тебя адрес?	possessive
+A2-54	A2	messages	gap	Mä ___ ton illalla.	luen	lukee	luet	Minä luen tuon illalla.	I will read that in the evening.	Tối tôi sẽ đọc cái đó.	Я прочитаю это вечером.	verb-person
+A2-55	A2	messages	gap	Sori, mä ___.	unohdin	unohti	unohtaa	Anteeksi, minä unohdin.	Sorry, I forgot.	Xin lỗi, tôi quên mất.	Извини, я забыл.	past
+A2-56	A2	messages	gap	Lähetä mulle ___.	kuva	kuvan kanssa	kuvassa	Lähetä minulle kuva.	Send me a picture.	Gửi cho tôi một tấm ảnh.	Отправь мне фото.	object
+A2-57	A2	messages	gap	Mitä sä ___ viikonloppuna?	teet	teen	tehään	Mitä sinä teet viikonloppuna?	What are you doing at the weekend?	Cuối tuần bạn làm gì?	Что ты делаешь в выходные?	verb-person
+A2-58	A2	messages	gap	Tuletsä ___ meille?	huomenna	huomiselta	huominen	Tuletko sinä huomenna meille?	Are you coming to our place tomorrow?	Mai bạn đến nhà chúng tôi chứ?	Ты придёшь к нам завтра?	word-meaning
+A2-59	A2	messages	gap	Mä ___ tulla, jos mä ehdin.	haluaisin	haluaisit	halusi	Minä haluaisin tulla, jos minä ehdin.	I would like to come if I have time.	Tôi muốn đến nếu kịp.	Я бы хотел прийти, если успею.	conditional
+A2-60	A2	messages	gap	Bussi ei ___.	tullu	tuli	tulit	Bussi ei tullut.	The bus did not come.	Xe buýt không đến.	Автобус не пришёл.	negative-past
+B1-01	B1	work	gap	Mä oon ollu täällä töissä ___ vuotta.	kolme	kolmen	kolmea	Minä olen ollut täällä töissä kolme vuotta.	I have worked here for three years.	Tôi đã làm ở đây ba năm.	Я работаю здесь три года.	duration
+B1-02	B1	work	gap	Mä hain sitä ___ viime viikolla.	paikkaa	paikka	paikassa	Minä hain sitä paikkaa viime viikolla.	I applied for that job last week.	Tuần trước tôi đã nộp đơn vào chỗ đó.	Я подал заявку на это место на прошлой неделе.	partitive-verb
+B1-03	B1	work	gap	Meidän pitäis keskustella ___.	palkasta	palkkaa	palkassa	Meidän pitäisi keskustella palkasta.	We should talk about the salary.	Chúng ta nên bàn về lương.	Нам нужно поговорить о зарплате.	about-sta
+B1-04	B1	work	gap	Mä alotin ___ tammikuussa.	työt	töistä	töihin	Minä aloitin työt tammikuussa.	I started work in January.	Tôi bắt đầu làm việc vào tháng Một.	Я начал работать в январе.	object
+B1-05	B1	work	gap	Hän lähti ___ jo kahdelta.	kotiin	kotona	kotoa päin	Hän lähti kotiin jo kahdelta.	He or she left for home already at two.	Người ấy đã về nhà từ hai giờ.	Он или она уже в два ушёл домой.	into
+B1-06	B1	work	gap	Jos mulla ___ aikaa, mä auttaisin.	olis	on	oli	Jos minulla olisi aikaa, minä auttaisin.	If I had time, I would help.	Nếu có thời gian thì tôi đã giúp.	Если бы у меня было время, я бы помог.	conditional
+B1-07	B1	work	gap	Kokous ___ ens viikolle.	siirrettiin	siirtää	siirrän	Kokous siirrettiin ensi viikolle.	The meeting was moved to next week.	Cuộc họp được dời sang tuần sau.	Собрание перенесли на следующую неделю.	passive
+B1-08	B1	work	gap	Mä opin paljon ___ muiden kanssa.	tekemällä töitä	tekemään töitä	tehnyt töitä	Minä opin paljon tekemällä töitä muiden kanssa.	I learn a lot by working with others.	Tôi học được nhiều khi làm việc cùng người khác.	Я многому учусь, работая с другими.	by-malla
+B1-09	B1	work	gap	Pomo pyysi mua ___ aikasemmin.	tulemaan	tulemassa	tulee	Pomo pyysi minua tulemaan aikaisemmin.	The boss asked me to come earlier.	Sếp bảo tôi đến sớm hơn.	Начальник попросил меня прийти пораньше.	to-maan
+B1-10	B1	work	gap	Ton työkaverin kanssa on ___ tehdä töitä.	helppo	helpon	helposti	Tuon työkaverin kanssa on helppo tehdä töitä.	It is easy to work with that colleague.	Làm việc với đồng nghiệp đó rất dễ.	С этим коллегой легко работать.	adjective
+B1-11	B1	work	gap	Mä en oo vielä saanu ___.	työtodistusta	työtodistus	työtodistuksen	Minä en ole vielä saanut työtodistusta.	I have not got the work certificate yet.	Tôi vẫn chưa nhận được giấy chứng nhận làm việc.	Я ещё не получил справку с работы.	partitive-negative
+B1-12	B1	work	gap	Hänestä tuli ___.	esimies	esimiestä	esimiehellä	Hänestä tuli esimies.	He or she became a manager.	Người ấy đã thành quản lý.	Он или она стал начальником.	become
+B1-13	B1	work	gap	Mä oon töissä ___.	sairaanhoitajana	sairaanhoitajaksi	sairaanhoitajasta	Minä olen töissä sairaanhoitajana.	I work as a nurse.	Tôi làm y tá.	Я работаю медсестрой.	as-na
+B1-14	B1	health	gap	Mulla on ollu päänsärkyä ___ lähtien.	maanantaista	maanantaina	maanantaihin	Minulla on ollut päänsärkyä maanantaista lähtien.	I have had a headache since Monday.	Tôi bị đau đầu từ thứ Hai.	У меня болит голова с понедельника.	since
+B1-15	B1	health	gap	Lääkäri käski ___ viikon.	levätä	lepäämässä	lepäsin	Lääkäri käski levätä viikon.	The doctor told me to rest for a week.	Bác sĩ bảo nghỉ ngơi một tuần.	Врач велел отдыхать неделю.	infinitive
+B1-16	B1	health	gap	Mun on vaikee ___ yöllä.	nukkua	nukkumaan	nukun	Minun on vaikea nukkua yöllä.	It is hard for me to sleep at night.	Ban đêm tôi khó ngủ.	Мне трудно спать ночью.	infinitive
+B1-17	B1	health	gap	Mä lopetin ___ viime vuonna.	tupakoinnin	tupakoinnista	tupakoida	Minä lopetin tupakoinnin viime vuonna.	I stopped smoking last year.	Năm ngoái tôi đã bỏ thuốc lá.	Я бросил курить в прошлом году.	object
+B1-18	B1	health	gap	Lääke pitää ottaa ___ syömistä.	ennen	jälkeen	aikana	Lääke pitää ottaa ennen syömistä.	The medicine must be taken before eating.	Thuốc phải uống trước khi ăn.	Лекарство нужно принимать до еды.	before-after
+B1-19	B1	health	gap	Mä oon allerginen ___.	pähkinöille	pähkinöitä	pähkinöissä	Minä olen allerginen pähkinöille.	I am allergic to nuts.	Tôi bị dị ứng các loại hạt.	У меня аллергия на орехи.	allergic-lle
+B1-20	B1	health	gap	Selkä tuli ___, kun mä nostin laatikkoo.	kipeeks	kipee	kipeen	Selkä tuli kipeäksi, kun minä nostin laatikkoa.	My back started to hurt when I lifted a box.	Lưng tôi bị đau khi nhấc cái thùng.	Спина заболела, когда я поднимал коробку.	become-ksi
+B1-21	B1	health	gap	Sun kannattais ___ enemmän vettä.	juoda	juomaan	juot	Sinun kannattaisi juoda enemmän vettä.	You should drink more water.	Bạn nên uống nhiều nước hơn.	Тебе стоит пить больше воды.	infinitive
+B1-22	B1	health	gap	Mä jouduin ___ kaks tuntia.	odottamaan	odottaa	odottamassa	Minä jouduin odottamaan kaksi tuntia.	I had to wait for two hours.	Tôi đã phải đợi hai tiếng.	Мне пришлось ждать два часа.	to-maan
+B1-23	B1	health	gap	Mitä sulle ___?	tapahtui	tapahdu	tapahtunut	Mitä sinulle tapahtui?	What happened to you?	Chuyện gì đã xảy ra với bạn?	Что с тобой случилось?	past
+B1-24	B1	health	gap	Mä voin jo paljon ___.	paremmin	parempi	hyvä	Minä voin jo paljon paremmin.	I feel much better already.	Tôi đã khỏe hơn nhiều.	Мне уже гораздо лучше.	comparative
+B1-25	B1	health	gap	Mun poika pelkää ___.	hammaslääkäriä	hammaslääkärin	hammaslääkärissä	Minun poikani pelkää hammaslääkäriä.	My son is afraid of the dentist.	Con trai tôi sợ nha sĩ.	Мой сын боится зубного врача.	partitive-verb
+B1-26	B1	health	gap	En mä ___ enää kipulääkettä.	tarvii	tarviin	tarviit	En minä tarvitse enää kipulääkettä.	I do not need painkillers any more.	Tôi không cần thuốc giảm đau nữa.	Мне больше не нужно обезболивающее.	negative
+B1-27	B1	housing	gap	Me etsitään ___ asuntoa.	isompaa	isompi	isomman	Me etsimme isompaa asuntoa.	We are looking for a bigger flat.	Chúng tôi đang tìm căn hộ lớn hơn.	Мы ищем квартиру побольше.	partitive-verb
+B1-28	B1	housing	gap	Me asutaan ___ kerroksessa.	neljännessä	neljäs	neljännen	Me asumme neljännessä kerroksessa.	We live on the fourth floor.	Chúng tôi sống ở tầng bốn.	Мы живём на четвёртом этаже.	agreement
+B1-29	B1	housing	gap	Tässä talossa ei oo ___.	hissiä	hissi	hissin	Tässä talossa ei ole hissiä.	There is no lift in this building.	Tòa nhà này không có thang máy.	В этом доме нет лифта.	partitive-negative
+B1-30	B1	housing	gap	Mä muutin Suomeen, ___ mä sain töitä täältä.	koska	vaikka	jotta	Minä muutin Suomeen, koska minä sain töitä täältä.	I moved to Finland because I got a job here.	Tôi chuyển đến Phần Lan vì có việc ở đây.	Я переехал в Финляндию, потому что нашёл здесь работу.	linking
+B1-31	B1	housing	gap	Se on se talo, ___ mä asuin ennen.	missä	mikä	mitä	Se on se talo, jossa minä asuin ennen.	That is the house where I used to live.	Đó là ngôi nhà tôi từng sống.	Это дом, где я раньше жил.	relative
+B1-32	B1	housing	gap	Vuokra pitää maksaa ___ päivä.	toinen	kaksi	toisen	Vuokra pitää maksaa toinen päivä.	The rent must be paid on the second.	Tiền nhà phải trả vào ngày mồng hai.	Аренду нужно платить второго числа.	ordinal
+B1-33	B1	housing	gap	Naapurit ___ valittanu melusta.	on	oon	ovatko	Naapurit ovat valittaneet melusta.	The neighbours have complained about the noise.	Hàng xóm đã phàn nàn về tiếng ồn.	Соседи пожаловались на шум.	perfect
+B1-34	B1	housing	gap	Ennen kuin sä ___, siivoa asunto.	muutat	muuttaa	muuttaminen	Ennen kuin sinä muutat, siivoa asunto.	Before you move out, clean the flat.	Trước khi chuyển đi, hãy dọn nhà.	Прежде чем съехать, убери квартиру.	linking
+B1-35	B1	housing	gap	Mä en löydä mun ___.	avaimia	avaimet	avaimissa	Minä en löydä minun avaimiani.	I cannot find my keys.	Tôi không tìm thấy chìa khóa.	Я не могу найти ключи.	partitive-negative
+B1-36	B1	housing	gap	Sopimus on voimassa vuoden ___.	loppuun	lopussa	lopusta	Sopimus on voimassa vuoden loppuun.	The contract is valid until the end of the year.	Hợp đồng có hiệu lực đến hết năm.	Договор действует до конца года.	into
+B1-37	B1	housing	gap	Keittiössä on ___ ikkunaa.	kaksi	kahden	kaksia	Keittiössä on kaksi ikkunaa.	There are two windows in the kitchen.	Nhà bếp có hai cửa sổ.	На кухне два окна.	partitive-number
+B1-38	B1	housing	gap	Tää huone on ___ kuin toi.	valosampi	valosa	valosin	Tämä huone on valoisampi kuin tuo.	This room is brighter than that one.	Phòng này sáng hơn phòng kia.	Эта комната светлее той.	comparative
+B1-39	B1	services	gap	Hakemus pitää lähettää ___ viikon aikana.	kahden	kaksi	kahta	Hakemus pitää lähettää kahden viikon aikana.	The application must be sent within two weeks.	Đơn phải gửi trong vòng hai tuần.	Заявление нужно отправить в течение двух недель.	genitive-post
+B1-40	B1	services	gap	Mä odotan ___ päätöstä.	Kelan	Kela	Kelassa	Minä odotan Kelan päätöstä.	I am waiting for Kela's decision.	Tôi đang đợi quyết định của Kela.	Я жду решения Kela.	owner-n
+B1-41	B1	services	gap	Tää lomake ___ täyttää netissä.	voidaan	voin	voivat	Tämä lomake voidaan täyttää netissä.	This form can be filled in online.	Mẫu này có thể điền qua mạng.	Этот бланк можно заполнить в интернете.	passive
+B1-42	B1	services	gap	Mä en tienny, että se ___ maksullista.	on	olla	oot	Minä en tiennyt, että se on maksullista.	I did not know that it costs money.	Tôi không biết là phải trả tiền.	Я не знал, что это платно.	verb-person
+B1-43	B1	services	gap	Kirjasto on auki ___ sunnuntaisin.	myös	eikä	kuin	Kirjasto on auki myös sunnuntaisin.	The library is open on Sundays too.	Thư viện cũng mở cửa vào Chủ nhật.	Библиотека открыта и по воскресеньям.	word-meaning
+B1-44	B1	services	gap	Voitko neuvoa, ___ mä täytän tämän?	miten	milloin asti	kumpi	Voitko neuvoa, miten minä täytän tämän?	Can you tell me how to fill this in?	Bạn chỉ tôi cách điền cái này được không?	Подскажете, как это заполнить?	word-meaning
+B1-45	B1	services	gap	Mun passi on ___ vanhaks.	mennyt	mennä	menee	Minun passini on mennyt vanhaksi.	My passport has expired.	Hộ chiếu của tôi đã hết hạn.	Мой паспорт просрочен.	perfect
+B1-46	B1	services	gap	Ilman ___ sä et pääse sisään.	korttia	kortti	kortilla	Ilman korttia sinä et pääse sisään.	Without the card you cannot get in.	Không có thẻ thì không vào được.	Без карты ты не войдёшь.	without
+B1-47	B1	services	gap	Mä kävin ___ toissapäivänä.	poliisilaitoksella	poliisilaitokselle	poliisilaitokselta	Minä kävin poliisilaitoksella toissapäivänä.	I went to the police station the day before yesterday.	Hôm kia tôi đã đến đồn cảnh sát.	Позавчера я ходил в полицию.	visit-lla
+B1-48	B1	services	gap	Aika pitää ___ etukäteen.	varata	varaa	varattu	Aika pitää varata etukäteen.	You have to book in advance.	Phải đặt lịch trước.	Нужно записаться заранее.	infinitive
+B1-49	B1	services	gap	Mä haluaisin ___ laskun.	maksaa	maksan	maksamassa	Minä haluaisin maksaa laskun.	I would like to pay the bill.	Tôi muốn thanh toán hóa đơn.	Я хотел бы оплатить счёт.	infinitive
+B1-50	B1	services	gap	Siellä oli niin paljon ___, että mä lähdin.	ihmisiä	ihmiset	ihminen	Siellä oli niin paljon ihmisiä, että minä lähdin.	There were so many people that I left.	Ở đó đông người quá nên tôi đã về.	Там было столько людей, что я ушёл.	partitive-amount
+B1-51	B1	work	speak	Kerro sun työpäivästä. Mitä sä teet aamusta iltaan?	Mä herään kuudelta ja meen töihin bussilla. Aamulla mä luen viestit.				Talk about your working day. What do you do from morning to evening?	Kể về một ngày làm việc của bạn. Bạn làm gì từ sáng đến tối?	Расскажите о рабочем дне. Что вы делаете с утра до вечера?	
+B1-52	B1	work	speak	Millanen ois sun unelmatyö?	Mä haluaisin tehdä töitä lasten kanssa, koska se on kivaa.				What would your dream job be like?	Công việc mơ ước của bạn như thế nào?	Какой была бы работа вашей мечты?	
+B1-53	B1	work	speak	Sä oot kipee. Soita pomolle ja kerro, miks sä et tuu töihin.	Moi, mä oon kipee. Mulla on kuumetta, enkä mä voi tulla tänään.				You are ill. Call your boss and say why you are not coming to work.	Bạn bị ốm. Hãy gọi cho sếp và nói vì sao bạn không đi làm.	Вы заболели. Позвоните начальнику и объясните, почему не придёте.	
+B1-54	B1	health	speak	Kerro lääkärille, mikä sua vaivaa ja millon se alko.	Mun selkä on ollu kipee viikon. Se alko, kun mä nostin laatikkoo.				Tell the doctor what is wrong and when it started.	Nói với bác sĩ bạn bị làm sao và bắt đầu từ khi nào.	Расскажите врачу, что вас беспокоит и когда это началось.	
+B1-55	B1	health	speak	Miten sä pidät huolta terveydestä?	Mä kävelen joka päivä ja yritän nukkua kahdeksan tuntia.				How do you look after your health?	Bạn chăm sóc sức khỏe thế nào?	Как вы заботитесь о здоровье?	
+B1-56	B1	housing	speak	Kuvaile sun kotia. Mikä siinä on hyvää ja mikä huonoo?	Mä asun kolmannessa kerroksessa. Keittiö on iso, mut kylppäri on pieni.				Describe your home. What is good and what is bad about it?	Mô tả nhà của bạn. Có gì tốt và chưa tốt?	Опишите свой дом. Что в нём хорошо, а что плохо?	
+B1-57	B1	housing	speak	Naapuri soittaa musiikkia yöllä. Mitä sä sanot sille?	Anteeks, voisitsä laittaa musiikin hiljemmalle? Mun pitää herätä aikasin.				Your neighbour plays music at night. What do you say?	Hàng xóm bật nhạc ban đêm. Bạn nói gì?	Сосед ночью включает музыку. Что вы скажете?	
+B1-58	B1	services	speak	Sä oot menettäny ajan. Soita ja varaa uus.	Hei, mä unohdin mun ajan eilen. Voisinks mä varata uuden ajan?				You missed an appointment. Call and book a new one.	Bạn lỡ lịch hẹn. Hãy gọi và đặt lịch mới.	Вы пропустили приём. Позвоните и запишитесь снова.	
+B1-59	B1	services	speak	Kerro, miten sun kotimaassa hoidetaan asioita virastossa.	Meillä pitää usein mennä paikan päälle ja odottaa jonossa.				Tell how people deal with public offices in your home country.	Kể về cách làm việc với cơ quan nhà nước ở nước bạn.	Расскажите, как в вашей стране решают дела в учреждениях.	
+B1-60	B1	services	speak	Mikä on ollu Suomessa helppoo ja mikä vaikeeta?	Bussilla on helppo kulkea, mut puhekieltä on vaikee ymmärtää.				What has been easy and what has been hard in Finland?	Ở Phần Lan điều gì dễ và điều gì khó với bạn?	Что в Финляндии было легко, а что трудно?	
+B2-01	B2	opinions	gap	Ei kannata heittää ___ kaivoon.	kirvestä	kynää	kelloo	Ei kannata heittää kirvestä kaivoon.	You should not give up yet.	Đừng vội bỏ cuộc.	Не стоит опускать руки.	idiom
+B2-02	B2	opinions	gap	Nyt mulla meni ___ nurin.	kuppi	lasi	pullo	Nyt minulla meni kuppi nurin.	Now I lost my temper.	Giờ thì tôi hết chịu nổi.	Тут моё терпение лопнуло.	idiom
+B2-03	B2	opinions	gap	Mä otan sen ___ kannalta.	huumorin	huumorilla	huumoria	Minä otan sen huumorin kannalta.	I take it with humour.	Tôi coi đó là chuyện vui.	Я отношусь к этому с юмором.	idiom
+B2-04	B2	opinions	gap	Kielitaito on vielä vähän ___ ja näin.	niin	noin	siinä	Kielitaito on vielä vähän niin ja näin.	The language skills are still so-so.	Khả năng ngôn ngữ vẫn tàm tạm.	Язык пока так себе.	idiom
+B2-05	B2	opinions	gap	Sano suoraan, puhu ___ puhtaaks.	suus	nenäs	pääs	Sano suoraan, puhu suusi puhtaaksi.	Say it directly, speak your mind.	Nói thẳng ra, có gì cứ nói hết.	Говори прямо, выскажи всё.	idiom
+B2-06	B2	opinions	gap	Älä nyt vedä ___ nenään.	hernettä	papua	riisiä	Älä nyt vedä hernettä nenään.	Don't take offence now.	Đừng giận dỗi vì chuyện đó.	Только не обижайся.	idiom
+B2-07	B2	opinions	gap	Se koe oli ihan ___ kakkua.	pala	purkki	pullo	Se koe oli ihan pala kakkua.	The exam was a piece of cake.	Bài thi đó dễ ợt.	Экзамен был проще простого.	idiom
+B2-08	B2	opinions	gap	Mä oon työpäivän jälkeen ihan ___.	poikki	pitkin	ympäri	Minä olen työpäivän jälkeen ihan poikki.	I am exhausted after the working day.	Hết ngày làm việc tôi mệt rã rời.	После рабочего дня я совсем без сил.	idiom
+B2-09	B2	opinions	gap	Mulla on nyt ___ täynnä töitä.	kädet	jalat	korvat	Minulla on nyt kädet täynnä töitä.	I have my hands full of work now.	Giờ tôi bận ngập đầu.	У меня сейчас дел по горло.	idiom
+B2-10	B2	opinions	gap	Tossa ei oo mitään ___.	järkeä	järki	järjen	Tuossa ei ole mitään järkeä.	That makes no sense.	Chuyện đó chẳng có lý gì.	В этом нет никакого смысла.	idiom
+B2-11	B2	opinions	gap	Mä oon ihan samaa ___ sun kanssa.	mieltä	mieli	mielessä	Minä olen ihan samaa mieltä sinun kanssasi.	I completely agree with you.	Tôi hoàn toàn đồng ý với bạn.	Я полностью с тобой согласен.	idiom
+B2-12	B2	opinions	gap	Koko suunnitelma meni ___.	pieleen	pielessä	pielestä	Koko suunnitelma meni pieleen.	The whole plan went wrong.	Cả kế hoạch hỏng bét.	Весь план провалился.	idiom
+B2-13	B2	opinions	gap	Mä pidän sulle ___ huomenna.	peukkuja	sormia	käsiä	Minä pidän sinulle peukkuja huomenna.	I will keep my fingers crossed for you tomorrow.	Mai tôi sẽ cầu may cho bạn.	Завтра буду держать за тебя кулаки.	idiom
+B2-14	B2	opinions	gap	Mulla jäi aamupala ___.	väliin	väliltä	välissä	Minulla jäi aamupala väliin.	I skipped breakfast.	Tôi bỏ bữa sáng.	Я пропустил завтрак.	idiom
+B2-15	B2	opinions	gap	Kyllä se ___, älä huoli.	siitä	sille	siihen	Kyllä se siitä, älä huoli.	It will work out, don't worry.	Rồi sẽ ổn thôi, đừng lo.	Всё наладится, не переживай.	tone
+B2-16	B2	opinions	gap	No joo, ___ sit.	kai	ei	vai	No joo, kai sitten.	Well, I suppose so then.	Ừ thì, chắc vậy.	Ну ладно, наверное.	tone
+B2-17	B2	opinions	gap	No ei oo ___! Voititko sä?	totta	tosi	toden	No ei ole totta! Voititko sinä?	No way! Did you win?	Không thể tin được! Bạn thắng à?	Не может быть! Ты выиграл?	tone
+B2-18	B2	opinions	gap	___ tänään kylmä!	Onpa	Onko	Eikö	Onpa tänään kylmä!	How cold it is today!	Hôm nay lạnh ghê!	Ну и холод сегодня!	tone
+B2-19	B2	opinions	gap	Tuu ___ syömään, ruoka jäähtyy.	jo	vasta	tuskin	Tule jo syömään, ruoka jäähtyy.	Come and eat now, the food is getting cold.	Vào ăn đi, đồ ăn nguội rồi.	Иди уже есть, еда остывает.	tone
+B2-20	B2	opinions	gap	___ sanoin sen sulle jo eilen.	Mähän	Mäkö	Mäkään	Minähän sanoin sen sinulle jo eilen.	I did tell you that yesterday, you know.	Tôi đã nói với bạn hôm qua rồi mà.	Я же тебе ещё вчера сказал.	tone
+B2-21	B2	opinions	gap	Sä tuut huomenna, ___?	eiks niin	onks niin	niin kai ei	Sinä tulet huomenna, eikö niin?	You are coming tomorrow, right?	Mai bạn đến, đúng không?	Ты завтра придёшь, да?	tone
+B2-22	B2	opinions	gap	___ oot kyllä tosi taitava.	Sää	Mää	Hää	Sinä olet kyllä tosi taitava.	You really are very skilful.	Bạn khéo thật đấy.	Ты и правда очень умелый.	region-west
+B2-23	B2	opinions	gap	___ oon syntyny Joensuussa.	Mie	Sie	Hyö	Minä olen syntynyt Joensuussa.	I was born in Joensuu.	Tôi sinh ra ở Joensuu.	Я родился в Йоэнсуу.	region-east
+B2-24	B2	opinions	gap	___ lähetään nyt, nähään huomenna.	Myö	Työ	Hyö	Me lähdemme nyt, nähdään huomenna.	We are leaving now, see you tomorrow.	Chúng tôi đi đây, mai gặp nhé.	Мы уходим, увидимся завтра.	region-east
+B2-25	B2	news	gap	Hinnat on ___ viime vuodesta.	noussu	nostanu	nostettu	Hinnat ovat nousseet viime vuodesta.	Prices have risen since last year.	Giá đã tăng so với năm ngoái.	Цены выросли с прошлого года.	look-alike
+B2-26	B2	news	gap	Hallitus ___ uudesta laista torstaina.	päättää	päättyy	päätyy	Hallitus päättää uudesta laista torstaina.	The government will decide on the new law on Thursday.	Chính phủ sẽ quyết định về luật mới vào thứ Năm.	Правительство примет решение о новом законе в четверг.	look-alike
+B2-27	B2	news	gap	Onnettomuudessa ___ kaks ihmistä.	loukkaantu	loukkasi	loukataan	Onnettomuudessa loukkaantui kaksi ihmistä.	Two people were injured in the accident.	Hai người bị thương trong vụ tai nạn.	В аварии пострадали два человека.	look-alike
+B2-28	B2	news	gap	Lakko ___ keskiyöllä.	päättyy	päättää	päästää	Lakko päättyy keskiyöllä.	The strike ends at midnight.	Cuộc đình công kết thúc lúc nửa đêm.	Забастовка закончится в полночь.	look-alike
+B2-29	B2	news	gap	Työttömyys on ___ hitaasti.	laskenu	laskettu	laskettanu	Työttömyys on laskenut hitaasti.	Unemployment has fallen slowly.	Tỷ lệ thất nghiệp đã giảm chậm.	Безработица медленно снизилась.	look-alike
+B2-30	B2	news	gap	Uutinen tuli kuin ___ kirkkaalta taivaalta.	salama	sade	lumi	Uutinen tuli kuin salama kirkkaalta taivaalta.	The news came like a bolt from the blue.	Tin đến như sét đánh ngang tai.	Новость была как гром среди ясного неба.	idiom
+B2-31	B2	news	summary	Helsingin kaupunki avaa keväällä kolme uutta kirjastoa. Kaupunki toivoo, että yhä useampi kävis niissä myös iltaisin.	Helsinkiin tulee uusia kirjastoja.	Kirjastot suljetaan iltaisin.	Kirjastot muuttuu maksullisiks.		Helsinki gets new libraries.	Helsinki sắp có thêm thư viện.	В Хельсинки появятся новые библиотеки.	
+B2-32	B2	news	summary	Yöllä sato lunta kakskyt senttii. Bussit on myöhässä, ja poliisi pyytää ihmisiä jättämään auton kotiin.	Lumi vaikeuttaa liikennettä.	Poliisi etsii kadonnutta autoo.	Bussit ei kulje koko viikolla.		Snow is making travel difficult.	Tuyết gây khó khăn cho giao thông.	Снег мешает движению.	
+B2-33	B2	news	summary	Sähkön hinta laski tammikuussa, mut asiantuntijat uskoo, että se nousee taas ens syksynä.	Sähkö halpeni, mut vaan hetkeks.	Sähkö kallistu tammikuussa.	Sähkön hinta pysyy samana.		Electricity got cheaper, but only for a while.	Điện rẻ hơn, nhưng chỉ tạm thời.	Электричество подешевело, но ненадолго.	
+B2-34	B2	news	summary	Junat seisoo huomenna aamusta puoleenpäivään, koska kuljettajat on lakossa. Liput voi perua ilmaseks.	Aamun junat ei kulje lakon takia.	Kuljettajat sai lisää palkkaa.	Lippujen hinta nousee huomenna.		The morning trains are not running because of a strike.	Sáng mai tàu không chạy vì đình công.	Утром поезда не ходят из-за забастовки.	
+B2-35	B2	news	summary	Yhä useempi nuori asuu yksin. Tutkijan mukaan suurin syy on se, että pieniä asuntoja on nyt enemmän.	Yksin asuminen on yleistyny.	Nuoret muuttaa takas vanhempien luo.	Pieniä asuntoja on liian vähän.		Living alone has become more common.	Ngày càng nhiều người sống một mình.	Всё больше людей живёт отдельно.	
+B2-36	B2	news	summary	Kaupunki haluaa kieltää autot keskustasta viikonloppuisin. Kauppiaat pelkää, että asiakkaat katoo.	Kauppiaat on huolissaan autokiellosta.	Kauppiaat haluaa lisää parkkipaikkoja.	Autot on jo kielletty joka päivä.		The shopkeepers are worried about the car ban.	Chủ cửa hàng lo ngại về lệnh cấm ô tô.	Владельцы магазинов обеспокоены запретом на машины.	
+B2-37	B2	news	summary	Influenssa leviää nyt nopeesti. Rokotuksen saa terveysasemalta ilman aikaa koko tän viikon.	Rokotukseen voi mennä ilman ajanvarausta.	Rokotukset on loppunu.	Influenssa on jo ohi.		You can get the vaccine without an appointment.	Có thể đi tiêm mà không cần đặt lịch.	Привиться можно без записи.	
+B2-38	B2	news	summary	Vanha koulu piti purkaa, mut asukkaat vastusti sitä. Nyt siitä tehdään asuntoja.	Koulu säästyy, mut saa uuden käytön.	Koulu puretaan ens kesänä.	Asukkaat halus purkaa koulun.		The school building stays, but gets a new use.	Ngôi trường được giữ lại nhưng dùng vào việc khác.	Школу сохранят, но используют по-новому.	
+B2-39	B2	meetings	summary	Budjetti ei riitä kaikkeen. Mä ehdotan, että tehdään eka verkkosivut ja jätetään mainos ens vuoteen.	Verkkosivut tehdään ennen mainosta.	Mainos tehdään ekana.	Kumpaakaan ei tehdä.		The website will be done before the advertisement.	Làm trang web trước, quảng cáo sau.	Сначала сайт, потом реклама.	
+B2-40	B2	meetings	summary	Asiakas oli tyytyväinen tuotteeseen, mut toimitus kesti liian kauan. Siitä meidän pitää nyt puhua.	Ongelma on toimituksen nopeus.	Asiakas ei tykänny tuotteesta.	Asiakas haluu rahat takas.		The problem is the speed of delivery.	Vấn đề là giao hàng chậm.	Проблема в скорости доставки.	
+B2-41	B2	meetings	summary	Anna jää äitiyslomalle maaliskuussa. Mikko hoitaa sen asiakkaat siihen asti, kunnes me löydetään sijainen.	Mikko auttaa, kunnes sijainen löytyy.	Anna palaa töihin maaliskuussa.	Mikko jää lomalle.		Mikko helps until a substitute is found.	Mikko làm thay cho đến khi tìm được người.	Микко помогает, пока не найдут замену.	
+B2-42	B2	meetings	summary	Mä ymmärrän ton huolen, mut mun mielestä me ei voida odottaa enää. Päätetään tästä tänään.	Puhuja haluaa päätöksen heti.	Puhuja haluaa lisää aikaa.	Puhuja vastustaa koko ideaa.		The speaker wants a decision now.	Người nói muốn quyết định ngay.	Говорящий хочет решить сейчас.	
+B2-43	B2	meetings	summary	Uus järjestelmä otettiin käyttöön maanantaina. Alussa oli vikoja, mut nyt se toimii paremmin ku vanha.	Alun ongelmien jälkeen järjestelmä toimii hyvin.	Vanha järjestelmä otetaan takas.	Uus järjestelmä ei toimi vieläkään.		After problems at first, the system works well.	Sau trục trặc ban đầu, hệ thống chạy tốt.	После первых сбоев система работает хорошо.	
+B2-44	B2	meetings	summary	Kaikki sano, että etätyö toimii, mut moni kaipaa kahvitaukoja. Sovitaan yks yhteinen päivä viikossa toimistolla.	Yhtenä päivänä viikossa tavataan toimistolla.	Etätyö loppuu kokonaan.	Kahvitauot kielletään.		They will meet at the office one day a week.	Mỗi tuần gặp nhau ở văn phòng một ngày.	Раз в неделю будут встречаться в офисе.	
+B2-45	B2	opinions	summary	Mä en oo autoo vastaan, mut mä myin omani. Bussilla pääsee, ja rahaa säästyy satasia kuussa.	Puhuja luopu autosta säästääkseen.	Puhuja haluaa ostaa auton.	Puhujan mielestä bussi on kallis.		The speaker gave up the car to save money.	Người nói bỏ ô tô để tiết kiệm tiền.	Говорящий отказался от машины ради экономии.	
+B2-46	B2	opinions	summary	Kaikki kehu sitä elokuvaa, mut mun mielestä se oli ihan liian pitkä. Näyttelijät oli kyl hyviä.	Puhuja piti näyttelijöistä, mut ei elokuvan pituudesta.	Puhuja piti kaikesta.	Puhuja ei nähny elokuvaa.		The speaker liked the actors, but not the length.	Người nói thích diễn viên nhưng chê phim dài.	Говорящему понравились актёры, но не длина фильма.	
+B2-47	B2	opinions	summary	Lapset on liikaa puhelimella, sanotaan. Mut mistä ne sen oppii? Me aikuiset tehdään ihan samaa.	Puhujan mielestä aikuiset näyttää huonoa mallia.	Puhujan mielestä lapset tarvii uudet puhelimet.	Puhujan mielestä ongelmaa ei oo.		The speaker thinks adults set a bad example.	Người nói cho rằng người lớn làm gương xấu.	Говорящий считает, что взрослые подают плохой пример.	
+B2-48	B2	opinions	summary	Suomen talvi on pitkä, mut mä oon oppinu tykkäämään siitä. Hiihtäminen muutti kaiken.	Hiihto sai puhujan pitämään talvesta.	Puhuja muuttaa pois talven takia.	Puhuja ei osaa hiihtää.		Skiing made the speaker like winter.	Nhờ trượt tuyết mà người nói thích mùa đông.	Благодаря лыжам говорящий полюбил зиму.	
+B2-49	B2	opinions	summary	Luomuruoka on parempaa, mut kenellä on siihen varaa? Mä ostan sitä vaan, kun se on tarjouksessa.	Puhujan mielestä luomu on hyvää mut kallista.	Puhuja ostaa vaan luomua.	Puhujan mielestä luomu on pahaa.		The speaker finds organic food good but expensive.	Người nói thấy thực phẩm hữu cơ ngon nhưng đắt.	Говорящий считает органическую еду хорошей, но дорогой.	
+B2-50	B2	opinions	summary	Mä epäröin pitkään, mut nyt mä oon ilonen, että mä vaihdoin alaa. Palkka on pienempi, mut mä nukun paremmin.	Puhuja on tyytyväinen alan vaihtoon.	Puhuja katuu alan vaihtoa.	Puhuja sai isomman palkan.		The speaker is happy about changing careers.	Người nói hài lòng vì đã đổi nghề.	Говорящий доволен сменой профессии.	
+B2-51	B2	opinions	speak	Pitäiskö kaupunkien keskustat rauhottaa autoilta? Perustele.	Mun mielestä kyllä, koska ilma ois puhtaampaa. Toisaalta vanhukset tarvii kyytejä.				Should city centres be free of cars? Give reasons.	Có nên cấm ô tô trong trung tâm thành phố? Hãy nêu lý do.	Нужно ли убрать машины из центра города? Обоснуйте.	
+B2-52	B2	opinions	speak	Onko etätyö hyvä vai huono asia?	Musta se on hyvä asia, kunhan työkavereita näkee joskus.				Is remote work a good thing or a bad thing?	Làm việc từ xa tốt hay không tốt?	Удалённая работа — это хорошо или плохо?	
+B2-53	B2	opinions	speak	Pitäiskö lasten saada käyttää puhelinta koulussa?	Mun mielestä ei tunnilla, mut välitunnilla se on ok.				Should children be allowed to use phones at school?	Có nên cho trẻ em dùng điện thoại ở trường?	Можно ли детям пользоваться телефоном в школе?	
+B2-54	B2	opinions	speak	Mikä Suomessa on yllättäny sut eniten?	Eniten mut yllätti hiljaisuus. Aluks se oli outoo, mut nyt mä tykkään siitä.				What has surprised you most in Finland?	Điều gì ở Phần Lan làm bạn bất ngờ nhất?	Что в Финляндии удивило вас больше всего?	
+B2-55	B2	opinions	speak	Onko raha tärkeempää ku vapaa-aika?	Riippuu tilanteesta. Kun vuokra on maksettu, mä valitsen vapaa-ajan.				Is money more important than free time?	Tiền có quan trọng hơn thời gian rảnh không?	Деньги важнее свободного времени?	
+B2-56	B2	news	speak	Kerro yks uutinen tältä viikolta ja mitä mieltä sä oot siitä.	Mä luin, että bussiliput kallistuu. Mun mielestä se on väärä suunta.				Tell about one news story from this week and what you think of it.	Kể một tin tức trong tuần này và ý kiến của bạn.	Расскажите об одной новости этой недели и своём мнении о ней.	
+B2-57	B2	news	speak	Miten ilmastonmuutos näkyy sun elämässä?	Talvet on lyhyempiä, ja mä mietin enemmän, miten mä matkustan.				How does climate change show in your life?	Biến đổi khí hậu ảnh hưởng thế nào đến cuộc sống của bạn?	Как изменение климата заметно в вашей жизни?	
+B2-58	B2	meetings	speak	Ehdota kokouksessa jotain uutta ja perustele se.	Mä ehdotan, että palaverit ois puolen tunnin mittasia. Silloin jää aikaa tehdä töitä.				Suggest something new in a meeting and give reasons.	Hãy đề xuất một ý mới trong cuộc họp và nêu lý do.	Предложите на собрании что-то новое и обоснуйте.	
+B2-59	B2	meetings	speak	Oot eri mieltä ku sun pomo. Sano se kohteliaasti.	Mä ymmärrän ton ajatuksen, mut mä näen tän vähän toisin.				You disagree with your boss. Say it politely.	Bạn không đồng ý với sếp. Hãy nói một cách lịch sự.	Вы не согласны с начальником. Скажите это вежливо.	
+B2-60	B2	meetings	speak	Selitä työkaverille, miks projekti on myöhässä.	Me saatiin tiedot asiakkaalta vasta viime viikolla, joten me alotettiin myöhässä.				Explain to a colleague why the project is late.	Giải thích cho đồng nghiệp vì sao dự án bị chậm.	Объясните коллеге, почему проект задерживается.	
