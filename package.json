@@ -12,7 +12,9 @@
     "compare": "node src/eval/compare.ts",
     "gates": "node src/gates/report.ts",
     "tokens": "node src/design/build.ts",
-    "kaista": "node src/kaista/replay.ts"
+    "kaista": "node src/kaista/replay.ts",
+    "content": "node src/study/build.ts",
+    "sheet": "node src/study/sheet.ts"
   },
   "devDependencies": {
     "@types/node": "^24.19.5",
