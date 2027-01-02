@@ -47,6 +47,17 @@ test("own words come first, in their sentence, and fill at most half", () => {
   assert.equal(first.options[first.right], "kaheksalt");
 });
 
+test("after a break, the review goes on where it stopped", () => {
+  let p = newProgress();
+  const cards = session(p, [], items, "A2", "en", today);
+  for (const c of cards.slice(0, 5)) p = answer(p, c, true, "A2", today);
+  const rest = session(p, [], items, "A2", "en", today);
+  assert.equal(rest.length, 3);
+  assert.ok(rest.every((c) => !cards.slice(0, 5).some((d) => d.id === c.id)));
+  // A finished day can be followed by a full extra round.
+  assert.equal(session(finish(p, "A2", today), [], items, "A2", "en", today).length, 8);
+});
+
 test("a right answer waits longer each time, and a wrong one comes back tomorrow", () => {
   const card = { id: "A2-01", kind: "gap" as const };
   let p = answer(newProgress(), card, true, "A2", today);

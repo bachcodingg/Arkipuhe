@@ -93,8 +93,9 @@ export function session(progress: Progress, words: SavedWord[], all: Item[], lev
     room -= take.length;
     cards.push(...take.map((i) => fromItem(i, mine, language, today)));
   }
-  // Speaking takes longest, so it comes last.
-  return cards.sort((a, b) => Number(a.kind === "speak") - Number(b.kind === "speak"));
+  // Speaking takes longest, so it comes last. After a break, only the rest of the day's cards are left.
+  const began = progress.days.find((d) => d.date === today && d.level === level && !d.finished)?.answered ?? 0;
+  return cards.sort((a, b) => Number(a.kind === "speak") - Number(b.kind === "speak")).slice(Math.min(began, cards.length - 1));
 }
 
 /** Speaking has no right or wrong, so it moves the card on but does not count in the score. */
