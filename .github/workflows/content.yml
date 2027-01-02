@@ -1,0 +1,38 @@
+# Spell-checks the Finnish content, and scores the normaliser again when its rules change.
+name: Content
+on:
+  push:
+    branches: [main]
+    paths: [content/**, .github/workflows/content.yml]
+  workflow_dispatch:
+    inputs:
+      normaliser: { description: Also score the normaliser on the corpus, type: boolean, default: false }
+
+permissions: { contents: read }
+
+jobs:
+  spelling:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq python3-libvoikko voikko-fi > /dev/null
+      - run: /usr/bin/python3 content/spelling.py
+  normaliser:
+    if: inputs.normaliser
+    runs-on: ubuntu-latest
+    env: { PYTHONUTF8: "1" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/cache@v4
+        id: cache
+        with: { path: ml/data, key: "skn-${{ hashFiles('ml/corpus.py') }}" }
+      - run: pip install -q numpy scipy onnxruntime
+      - if: steps.cache.outputs.cache-hit != 'true'
+        run: cd ml && python corpus.py data
+      - run: cd ml && python report_normaliser.py data normaliser
+      - uses: actions/upload-artifact@v4
+        with: { name: trained, path: research/normaliser/trained.md }
