@@ -12,6 +12,7 @@ interface Speech {
   downloadLanguage(language: string): Promise<void>;
   translate(text: string, language: string): Promise<string>;
   say(text: string, speed: number): boolean;
+  hasVoice(): boolean;
   read(key: string): string | null;
   write(key: string, value: string): void;
 }

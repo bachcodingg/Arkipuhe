@@ -128,6 +128,8 @@ class SpeechModule : Module() {
       voiceReady && voice?.speak(text, TextToSpeech.QUEUE_FLUSH, null, text) == TextToSpeech.SUCCESS
     }
 
+    Function("hasVoice") { voiceReady }
+
     Function("read") { key: String -> store().getString(key, null) }
 
     Function("write") { key: String, value: String -> store().edit().putString(key, value).apply() }
@@ -208,6 +210,8 @@ class SpeechModule : Module() {
       val piece = ByteArray(RATE / 10 * 2)
       while (listening) {
         val count = microphone.read(piece, 0, piece.size)
+        // The phone must not caption its own voice.
+        if (count > 0 && voice?.isSpeaking == true) piece.fill(0)
         if (count > 0) synchronized(waiting) { waiting.write(piece, 0, count) } else if (count < 0) break
       }
       listening = false
