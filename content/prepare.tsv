@@ -1,0 +1,201 @@
+situation	spoken	standard	en	vi	ru	checked_by
+dentist	Sattuuks tähän?	Sattuuko tähän?	Does it hurt here?	Chỗ này có đau không?	Здесь болит?	
+dentist	Avaaksä suun?	Avaatko sinä suun?	Will you open your mouth?	Bạn há miệng ra nhé?	Откроете рот?	
+dentist	Ooksä käyny täällä ennen?	Oletko sinä käynyt täällä ennen?	Have you been here before?	Bạn đã đến đây bao giờ chưa?	Вы были здесь раньше?	
+dentist	Mä laitan puudutuksen.	Minä laitan puudutuksen.	I will give you an anaesthetic.	Tôi sẽ tiêm thuốc tê.	Я сделаю обезболивание.	
+dentist	Nyt voi vähän vihlasta.	Nyt voi vähän vihlaista.	It may sting a little now.	Bây giờ có thể hơi buốt.	Сейчас может немного стрельнуть.	
+dentist	Voit huuhtoo suun.	Voit huuhtoa suun.	You can rinse your mouth.	Bạn có thể súc miệng.	Можете прополоскать рот.	
+dentist	Täs hampaas on reikä.	Tässä hampaassa on reikä.	There is a cavity in this tooth.	Răng này bị sâu.	В этом зубе дырка.	
+dentist	Pitäis ottaa röntgenkuva.	Pitäisi ottaa röntgenkuva.	We should take an X-ray.	Cần chụp X-quang.	Нужно сделать рентген.	
+dentist	Varataan uus aika.	Varataan uusi aika.	Let's book a new appointment.	Ta đặt lịch hẹn mới nhé.	Запишем вас на новый приём.	
+dentist	Älä syö pariin tuntiin.	Älä syö pariin tuntiin.	Don't eat for a couple of hours.	Đừng ăn trong vài tiếng tới.	Не ешьте пару часов.	
+doctor	Mikä sua vaivaa?	Mikä sinua vaivaa?	What is the problem?	Bạn bị làm sao?	Что вас беспокоит?	
+doctor	Kauanks tätä on kestäny?	Kauanko tätä on kestänyt?	How long has this been going on?	Tình trạng này kéo dài bao lâu rồi?	Как долго это продолжается?	
+doctor	Onks sulla kuumetta?	Onko sinulla kuumetta?	Do you have a fever?	Bạn có sốt không?	У вас есть температура?	
+doctor	Syöksä jotain lääkkeitä?	Syötkö sinä jotain lääkkeitä?	Are you taking any medicine?	Bạn có đang uống thuốc gì không?	Вы принимаете какие-нибудь лекарства?	
+doctor	Onks sulla allergioita?	Onko sinulla allergioita?	Do you have any allergies?	Bạn có bị dị ứng không?	У вас есть аллергия?	
+doctor	Mä kuuntelen sun keuhkot.	Minä kuuntelen sinun keuhkosi.	I will listen to your lungs.	Tôi sẽ nghe phổi của bạn.	Я послушаю ваши лёгкие.	
+doctor	Hengitä syvään.	Hengitä syvään.	Breathe in deeply.	Hãy hít thở sâu.	Дышите глубоко.	
+doctor	Mä kirjotan sulle reseptin.	Minä kirjoitan sinulle reseptin.	I will write you a prescription.	Tôi sẽ kê đơn thuốc cho bạn.	Я выпишу вам рецепт.	
+doctor	Käy labrassa huomenaamulla.	Käy laboratoriossa huomenaamulla.	Go to the laboratory tomorrow morning.	Sáng mai bạn đến phòng xét nghiệm nhé.	Сходите в лабораторию завтра утром.	
+doctor	Soita, jos se ei mee ohi.	Soita, jos se ei mene ohi.	Call us if it does not go away.	Hãy gọi nếu không thấy đỡ.	Позвоните, если не пройдёт.	
+pharmacy	Onks sulla resepti?	Onko sinulla resepti?	Do you have a prescription?	Bạn có đơn thuốc không?	У вас есть рецепт?	
+pharmacy	Saisinks mä Kela-kortin?	Saisinko minä Kela-kortin?	Could I have your Kela card?	Cho tôi xin thẻ Kela được không?	Можно вашу карту Kela?	
+pharmacy	Tuleeks tää sulle itelles?	Tuleeko tämä sinulle itsellesi?	Is this for yourself?	Thuốc này cho chính bạn à?	Это для вас самих?	
+pharmacy	Ooksä käyttäny tätä ennen?	Oletko sinä käyttänyt tätä ennen?	Have you used this before?	Bạn đã dùng thuốc này bao giờ chưa?	Вы принимали это раньше?	
+pharmacy	Ota yks tabletti kaks kertaa päivässä.	Ota yksi tabletti kaksi kertaa päivässä.	Take one tablet twice a day.	Uống một viên, hai lần một ngày.	Принимайте одну таблетку два раза в день.	
+pharmacy	Ota tää ruuan kanssa.	Ota tämä ruoan kanssa.	Take this with food.	Uống thuốc này trong bữa ăn.	Принимайте это во время еды.	
+pharmacy	Tää voi väsyttää.	Tämä voi väsyttää.	This may make you tired.	Thuốc này có thể gây mệt.	От этого может клонить в сон.	
+pharmacy	Meillä on tästä halvempi vaihtoehto.	Meillä on tästä halvempi vaihtoehto.	We have a cheaper alternative to this.	Chúng tôi có loại rẻ hơn.	У нас есть вариант подешевле.	
+pharmacy	Sitä pitää tilata, se tulee huomenna.	Sitä pitää tilata, se tulee huomenna.	It has to be ordered, it will come tomorrow.	Thuốc này phải đặt, ngày mai mới có.	Это нужно заказать, привезут завтра.	
+pharmacy	Säilytä tää jääkaapissa.	Säilytä tämä jääkaapissa.	Keep this in the fridge.	Bảo quản thuốc này trong tủ lạnh.	Храните это в холодильнике.	
+kela	Mitä asia koskee?	Mitä asia koskee?	What is this about?	Bạn cần hỏi về việc gì?	По какому вы вопросу?	
+kela	Ootsä jo täyttäny hakemuksen?	Oletko sinä jo täyttänyt hakemuksen?	Have you already filled in the application?	Bạn đã điền đơn chưa?	Вы уже заполнили заявление?	
+kela	Onks sulla henkkarit mukana?	Onko sinulla henkilöllisyystodistus mukana?	Do you have your ID with you?	Bạn có mang giấy tờ tùy thân không?	У вас с собой удостоверение личности?	
+kela	Täst puuttuu yks liite.	Tästä puuttuu yksi liite.	One attachment is missing from this.	Hồ sơ này thiếu một giấy tờ kèm theo.	Здесь не хватает одного приложения.	
+kela	Voit lähettää sen netissä.	Voit lähettää sen netissä.	You can send it online.	Bạn có thể gửi qua mạng.	Можете отправить через интернет.	
+kela	Paljonks sun vuokra on?	Paljonko sinun vuokrasi on?	How much is your rent?	Tiền thuê nhà của bạn là bao nhiêu?	Сколько вы платите за аренду?	
+kela	Asuuks sun kanssa muita?	Asuuko sinun kanssasi muita?	Does anyone else live with you?	Có ai sống cùng bạn không?	С вами ещё кто-нибудь живёт?	
+kela	Päätös tulee parissa viikossa.	Päätös tulee parissa viikossa.	The decision will come in a couple of weeks.	Khoảng hai tuần nữa sẽ có quyết định.	Решение придёт через пару недель.	
+kela	Ilmota heti, jos sun tulot muuttuu.	Ilmoita heti, jos sinun tulosi muuttuvat.	Tell us at once if your income changes.	Hãy báo ngay nếu thu nhập của bạn thay đổi.	Сразу сообщите, если ваш доход изменится.	
+kela	Voit valittaa päätöksestä.	Voit valittaa päätöksestä.	You can appeal the decision.	Bạn có thể khiếu nại quyết định này.	Вы можете обжаловать решение.	
+permit	Onks sulla aika varattuna?	Onko sinulla aika varattuna?	Do you have an appointment?	Bạn có đặt lịch hẹn không?	Вы записаны?	
+permit	Saisinks mä sun passin?	Saisinko minä sinun passisi?	Could I have your passport?	Cho tôi xin hộ chiếu của bạn?	Можно ваш паспорт?	
+permit	Kauanks sä oot asunu Suomessa?	Kauanko sinä olet asunut Suomessa?	How long have you lived in Finland?	Bạn sống ở Phần Lan bao lâu rồi?	Как давно вы живёте в Финляндии?	
+permit	Nyt otetaan sormenjäljet.	Nyt otetaan sormenjäljet.	Now we take your fingerprints.	Bây giờ ta lấy dấu vân tay.	Сейчас снимем отпечатки пальцев.	
+permit	Laita sormi tähän.	Laita sormi tähän.	Put your finger here.	Đặt ngón tay vào đây.	Приложите палец сюда.	
+permit	Onks sulla todistus kielitaidosta?	Onko sinulla todistus kielitaidosta?	Do you have a language certificate?	Bạn có chứng chỉ ngôn ngữ không?	У вас есть сертификат о знании языка?	
+permit	Missä sä oot töissä?	Missä sinä olet töissä?	Where do you work?	Bạn làm việc ở đâu?	Где вы работаете?	
+permit	Tää kuva ei kelpaa.	Tämä kuva ei kelpaa.	This photo cannot be used.	Ảnh này không dùng được.	Эта фотография не подходит.	
+permit	Kortti tulee sulle postissa.	Kortti tulee sinulle postissa.	The card will come to you by post.	Thẻ sẽ được gửi cho bạn qua bưu điện.	Карта придёт вам по почте.	
+permit	Käsittely kestää muutaman kuukauden.	Käsittely kestää muutaman kuukauden.	It takes a few months to process.	Việc xử lý mất vài tháng.	Рассмотрение займёт несколько месяцев.	
+bank	Miten mä voin auttaa?	Miten minä voin auttaa?	How can I help?	Tôi có thể giúp gì?	Чем могу помочь?	
+bank	Haluuksä avata tilin?	Haluatko sinä avata tilin?	Do you want to open an account?	Bạn muốn mở tài khoản à?	Хотите открыть счёт?	
+bank	Mä tarviin jonkun henkilötodistuksen.	Minä tarvitsen jonkin henkilötodistuksen.	I need some proof of identity.	Tôi cần một giấy tờ tùy thân.	Мне нужен какой-нибудь документ.	
+bank	Mistä sun rahat tulee?	Mistä sinun rahasi tulevat?	Where does your money come from?	Tiền của bạn từ đâu mà có?	Откуда поступают ваши деньги?	
+bank	Allekirjota tähän.	Allekirjoita tähän.	Sign here.	Ký vào đây.	Подпишите здесь.	
+bank	Tunnusluvut tulee postissa.	Tunnusluvut tulevat postissa.	The codes come by post.	Mã số sẽ được gửi qua bưu điện.	Коды придут по почте.	
+bank	Älä kerro tunnuslukua kellekään.	Älä kerro tunnuslukua kenellekään.	Do not tell anyone your code.	Đừng cho ai biết mã số.	Никому не говорите код.	
+bank	Onks sun kortti hukassa?	Onko sinun korttisi hukassa?	Have you lost your card?	Bạn bị mất thẻ à?	Вы потеряли карту?	
+bank	Mä suljen sen kortin heti.	Minä suljen sen kortin heti.	I will block that card at once.	Tôi sẽ khóa thẻ đó ngay.	Я сразу заблокирую эту карту.	
+bank	Tästä menee viis euroo kuussa.	Tästä menee viisi euroa kuussa.	This costs five euros a month.	Phí là năm euro một tháng.	Это стоит пять евро в месяц.	
+interview	Kerro vähän ittestäs.	Kerro vähän itsestäsi.	Tell me a little about yourself.	Hãy kể đôi chút về bản thân.	Расскажите немного о себе.	
+interview	Miks sä hait tätä paikkaa?	Miksi sinä hait tätä paikkaa?	Why did you apply for this job?	Vì sao bạn nộp đơn vào vị trí này?	Почему вы подали заявку на эту должность?	
+interview	Mitä sä oot tehny aikasemmin?	Mitä sinä olet tehnyt aikaisemmin?	What have you done before?	Trước đây bạn đã làm gì?	Чем вы занимались раньше?	
+interview	Missä sä oot hyvä?	Missä sinä olet hyvä?	What are you good at?	Bạn giỏi về việc gì?	В чём вы сильны?	
+interview	Pystytsä tekemään iltavuoroo?	Pystytkö sinä tekemään iltavuoroa?	Can you work evening shifts?	Bạn làm ca tối được không?	Вы можете работать в вечернюю смену?	
+interview	Millon sä voisit alottaa?	Milloin sinä voisit aloittaa?	When could you start?	Khi nào bạn có thể bắt đầu?	Когда вы могли бы начать?	
+interview	Paljonks sä haluisit palkkaa?	Paljonko sinä haluaisit palkkaa?	What salary would you like?	Bạn mong muốn mức lương bao nhiêu?	На какую зарплату вы рассчитываете?	
+interview	Onks sulla hygieniapassi?	Onko sinulla hygieniapassi?	Do you have a hygiene passport?	Bạn có chứng chỉ vệ sinh thực phẩm không?	У вас есть гигиенический паспорт?	
+interview	Onks sulla jotain kysyttävää?	Onko sinulla jotain kysyttävää?	Do you have any questions?	Bạn có câu hỏi gì không?	У вас есть вопросы?	
+interview	Me ilmotetaan ens viikolla.	Me ilmoitamme ensi viikolla.	We will let you know next week.	Tuần sau chúng tôi sẽ báo.	Мы сообщим на следующей неделе.	
+shift	Voitsä tulla huomenna töihin?	Voitko sinä tulla huomenna töihin?	Can you come to work tomorrow?	Mai bạn đi làm được không?	Ты можешь завтра выйти на работу?	
+shift	Sun vuoro alkaa kuudelta.	Sinun vuorosi alkaa kuudelta.	Your shift starts at six.	Ca của bạn bắt đầu lúc sáu giờ.	Твоя смена начинается в шесть.	
+shift	Ootko sä jo pitäny tauon?	Oletko sinä jo pitänyt tauon?	Have you had your break yet?	Bạn đã nghỉ giải lao chưa?	У тебя уже был перерыв?	
+shift	Laita hanskat käteen.	Laita käsineet käteen.	Put your gloves on.	Đeo găng tay vào.	Надень перчатки.	
+shift	Mä näytän, miten tää tehään.	Minä näytän, miten tämä tehdään.	I will show you how this is done.	Để tôi chỉ cách làm.	Я покажу, как это делается.	
+shift	Vie nää varastoon.	Vie nämä varastoon.	Take these to the storeroom.	Mang những thứ này vào kho.	Отнеси это на склад.	
+shift	Meil on tänään kiire.	Meillä on tänään kiire.	We are busy today.	Hôm nay chúng ta bận lắm.	У нас сегодня много работы.	
+shift	Soita heti, jos sä oot kipee.	Soita heti, jos sinä olet kipeä.	Call at once if you are ill.	Nếu bị ốm thì gọi ngay nhé.	Сразу позвони, если заболеешь.	
+shift	Kuka tekee viikonlopun?	Kuka tekee viikonlopun?	Who is working at the weekend?	Ai làm cuối tuần?	Кто работает в выходные?	
+shift	Muista merkata tunnit.	Muista merkitä tunnit.	Remember to mark your hours.	Nhớ ghi giờ làm.	Не забудь отметить часы.	
+daycare	Hyvin se päivä meni.	Hyvin se päivä meni.	The day went well.	Hôm nay mọi việc đều ổn.	День прошёл хорошо.	
+daycare	Se nukku vaan puol tuntii.	Hän nukkui vain puoli tuntia.	He or she slept only half an hour.	Bé chỉ ngủ nửa tiếng.	Ребёнок спал всего полчаса.	
+daycare	Ruoka maistu tosi hyvin.	Ruoka maistui tosi hyvin.	He or she ate really well.	Bé ăn rất ngon miệng.	Ребёнок очень хорошо поел.	
+daycare	Se kaatu pihalla, mut ei käyny pahasti.	Hän kaatui pihalla, mutta ei käynyt pahasti.	He or she fell in the yard, but it was not serious.	Bé bị ngã ngoài sân nhưng không sao.	Ребёнок упал во дворе, но ничего страшного.	
+daycare	Tarvittais lisää vaippoja.	Tarvitsisimme lisää vaippoja.	We would need more nappies.	Cần thêm bỉm.	Нужны ещё подгузники.	
+daycare	Huomenna lähetään retkelle.	Huomenna lähdetään retkelle.	Tomorrow we are going on a trip.	Ngày mai cả lớp đi dã ngoại.	Завтра идём на экскурсию.	
+daycare	Laittakaa kurahousut mukaan.	Laittakaa kurahousut mukaan.	Please send rain trousers.	Hãy mang theo quần đi mưa.	Положите непромокаемые штаны.	
+daycare	Kuka hakee tänään?	Kuka hakee tänään?	Who is picking up today?	Hôm nay ai đón?	Кто сегодня забирает?	
+daycare	Millon sopis vanhempainkeskustelu?	Milloin sopisi vanhempainkeskustelu?	When would a parent meeting suit you?	Khi nào gặp trao đổi với phụ huynh thì tiện?	Когда удобно провести беседу с родителями?	
+daycare	Jos on kuumetta, ni pitää olla kotona.	Jos on kuumetta, niin pitää olla kotona.	With a fever, the child must stay at home.	Nếu sốt thì phải ở nhà.	С температурой нужно оставаться дома.	
+school	Tervetuloo, istukaa alas.	Tervetuloa, istukaa alas.	Welcome, please sit down.	Xin mời ngồi.	Добро пожаловать, садитесь.	
+school	Miten teillä kotona menee?	Miten teillä kotona menee?	How are things at home?	Ở nhà mọi việc thế nào?	Как у вас дела дома?	
+school	Se on tosi reipas tunnilla.	Hän on tosi reipas tunnilla.	He or she works very well in class.	Cháu rất chăm trong lớp.	Ребёнок очень старается на уроке.	
+school	Matikassa se tarvii vähän tukee.	Matematiikassa hän tarvitsee vähän tukea.	He or she needs some help with maths.	Cháu cần hỗ trợ thêm môn toán.	По математике нужна небольшая помощь.	
+school	Läksyt pitäis tehä joka päivä.	Läksyt pitäisi tehdä joka päivä.	Homework should be done every day.	Nên làm bài tập mỗi ngày.	Домашнее задание нужно делать каждый день.	
+school	Ootteks te nähny Wilma-viestin?	Oletteko te nähneet Wilma-viestin?	Have you seen the Wilma message?	Anh chị đã xem tin nhắn Wilma chưa?	Вы видели сообщение в Wilma?	
+school	Koe on ens tiistaina.	Koe on ensi tiistaina.	The test is next Tuesday.	Bài kiểm tra vào thứ Ba tới.	Контрольная в следующий вторник.	
+school	Onks teillä jotain kysyttävää?	Onko teillä jotain kysyttävää?	Do you have any questions?	Anh chị có câu hỏi gì không?	У вас есть вопросы?	
+school	Puhutteks te kotona suomee?	Puhutteko te kotona suomea?	Do you speak Finnish at home?	Ở nhà anh chị có nói tiếng Phần Lan không?	Вы говорите дома по-фински?	
+school	Kiitos, et tulitte.	Kiitos, että tulitte.	Thank you for coming.	Cảm ơn anh chị đã đến.	Спасибо, что пришли.	
+flat	Tää on kakskyt neliöö.	Tämä on kaksikymmentä neliötä.	This is twenty square metres.	Căn này hai mươi mét vuông.	Здесь двадцать квадратных метров.	
+flat	Vuokra on seittemänsataa kuussa.	Vuokra on seitsemänsataa kuussa.	The rent is seven hundred a month.	Tiền thuê bảy trăm một tháng.	Аренда семьсот в месяц.	
+flat	Vesi maksetaan erikseen.	Vesi maksetaan erikseen.	Water is paid separately.	Tiền nước trả riêng.	Вода оплачивается отдельно.	
+flat	Takuuvuokra on kahen kuukauden vuokra.	Takuuvuokra on kahden kuukauden vuokra.	The deposit is two months' rent.	Tiền cọc là hai tháng tiền nhà.	Залог равен аренде за два месяца.	
+flat	Millon sä voisit muuttaa?	Milloin sinä voisit muuttaa?	When could you move in?	Khi nào bạn có thể chuyển vào?	Когда вы могли бы въехать?	
+flat	Onks sulla lemmikkejä?	Onko sinulla lemmikkejä?	Do you have pets?	Bạn có nuôi thú cưng không?	У вас есть домашние животные?	
+flat	Poltatsä?	Poltatko sinä?	Do you smoke?	Bạn có hút thuốc không?	Вы курите?	
+flat	Pyykkitupa on kellarissa.	Pyykkitupa on kellarissa.	The laundry room is in the basement.	Phòng giặt ở tầng hầm.	Прачечная в подвале.	
+flat	Täs on monta hakijaa.	Tässä on monta hakijaa.	There are many applicants for this.	Có nhiều người muốn thuê căn này.	Желающих на неё много.	
+flat	Mä soitan sulle huomenna.	Minä soitan sinulle huomenna.	I will call you tomorrow.	Mai tôi sẽ gọi cho bạn.	Я позвоню вам завтра.	
+repair	Moi, mä tulin kattoo sitä hanaa.	Moi, minä tulin katsomaan sitä hanaa.	Hi, I came to look at the tap.	Chào, tôi đến xem cái vòi nước.	Привет, я пришёл посмотреть кран.	
+repair	Missä se vika on?	Missä se vika on?	Where is the problem?	Hỏng ở chỗ nào?	Где неисправность?	
+repair	Millon tää alko?	Milloin tämä alkoi?	When did this start?	Bị từ khi nào?	Когда это началось?	
+repair	Vesi pitää sulkee hetkeks.	Vesi pitää sulkea hetkeksi.	The water has to be turned off for a moment.	Phải khóa nước một lát.	Воду нужно ненадолго перекрыть.	
+repair	Tää osa pitää vaihtaa.	Tämä osa pitää vaihtaa.	This part has to be changed.	Bộ phận này phải thay.	Эту деталь нужно заменить.	
+repair	Mulla ei oo sitä mukana.	Minulla ei ole sitä mukana.	I don't have it with me.	Tôi không mang theo thứ đó.	У меня её нет с собой.	
+repair	Mä tuun uudestaan torstaina.	Minä tulen uudestaan torstaina.	I will come again on Thursday.	Thứ Năm tôi sẽ quay lại.	Я приду ещё раз в четверг.	
+repair	Saaks tulla omalla avaimella?	Saako tulla omalla avaimella?	May we come in with our own key?	Chúng tôi dùng chìa riêng vào được không?	Можно войти со своим ключом?	
+repair	Älä käytä tätä ennen huomista.	Älä käytä tätä ennen huomista.	Don't use this before tomorrow.	Đừng dùng cái này trước ngày mai.	Не пользуйтесь этим до завтра.	
+repair	Nyt sen pitäis toimia.	Nyt sen pitäisi toimia.	It should work now.	Bây giờ chắc là chạy được rồi.	Теперь должно работать.	
+shop	Onks plussakorttii?	Onko Plussa-korttia?	Do you have a Plussa card?	Bạn có thẻ Plussa không?	Есть карта Plussa?	
+shop	Tuleeks muuta?	Tuleeko muuta?	Anything else?	Còn gì nữa không?	Что-нибудь ещё?	
+shop	Otaksä kuitin?	Otatko sinä kuitin?	Do you want the receipt?	Bạn lấy hóa đơn không?	Чек нужен?	
+shop	Se tekee kakskyt viis euroo.	Se tekee kaksikymmentäviisi euroa.	That is twenty-five euros.	Tổng cộng hai mươi lăm euro.	С вас двадцать пять евро.	
+shop	Maksaks sä kortilla?	Maksatko sinä kortilla?	Are you paying by card?	Bạn trả bằng thẻ à?	Вы платите картой?	
+shop	Nää on tarjouksessa.	Nämä ovat tarjouksessa.	These are on offer.	Mấy món này đang giảm giá.	Это по акции.	
+shop	Se on tuolla maitohyllyn vieressä.	Se on tuolla maitohyllyn vieressä.	It is over there next to the dairy shelf.	Nó ở đằng kia, cạnh kệ sữa.	Это там, рядом с молочной полкой.	
+shop	Se on valitettavasti loppu.	Se on valitettavasti loppu.	Unfortunately we are out of it.	Tiếc là hết hàng rồi.	К сожалению, это закончилось.	
+shop	Haluutsä kassin?	Haluatko sinä kassin?	Do you want a bag?	Bạn có lấy túi không?	Вам нужен пакет?	
+shop	Saaksä näyttää paperit?	Saatko sinä näyttää henkilöllisyystodistuksen?	Could you show your ID?	Bạn cho xem giấy tờ được không?	Можете показать документы?	
+cafe	Mitä sulle sais olla?	Mitä sinulle saisi olla?	What would you like?	Bạn dùng gì?	Что вам предложить?	
+cafe	Syöksä täällä vai otaksä mukaan?	Syötkö sinä täällä vai otatko sinä mukaan?	Are you eating here or taking it away?	Bạn ăn ở đây hay mang về?	Вы будете здесь или с собой?	
+cafe	Tuleeks siihen maitoo?	Tuleeko siihen maitoa?	Would you like milk in it?	Có thêm sữa không?	Добавить молока?	
+cafe	Lounas on kahteen asti.	Lounas on kahteen asti.	Lunch is served until two.	Bữa trưa phục vụ đến hai giờ.	Обед до двух.	
+cafe	Salaatti kuuluu hintaan.	Salaatti kuuluu hintaan.	Salad is included in the price.	Giá đã gồm salad.	Салат входит в цену.	
+cafe	Onks sulla jotain ruoka-aineallergioita?	Onko sinulla jotain ruoka-aineallergioita?	Do you have any food allergies?	Bạn có dị ứng món gì không?	У вас есть пищевая аллергия?	
+cafe	Siin menee kymmenen minuuttii.	Siinä menee kymmenen minuuttia.	It will take ten minutes.	Mất khoảng mười phút.	Это займёт десять минут.	
+cafe	Mä tuon sen pöytään.	Minä tuon sen pöytään.	I will bring it to the table.	Tôi sẽ mang ra bàn.	Я принесу за столик.	
+cafe	Maistuks ruoka?	Maistuiko ruoka?	Did you enjoy the food?	Món ăn có ngon không?	Вам понравилось?	
+cafe	Maksatteks te yhessä vai erikseen?	Maksatteko te yhdessä vai erikseen?	Are you paying together or separately?	Các bạn trả chung hay riêng?	Вы платите вместе или отдельно?	
+transport	Matkaliput, kiitos.	Matkaliput, kiitos.	Tickets, please.	Xin cho xem vé.	Ваши билеты, пожалуйста.	
+transport	Mihin sä oot menossa?	Mihin sinä olet menossa?	Where are you going?	Bạn đi đâu?	Куда вы едете?	
+transport	Tää bussi ei mee keskustaan.	Tämä bussi ei mene keskustaan.	This bus does not go to the centre.	Xe này không đi vào trung tâm.	Этот автобус не идёт в центр.	
+transport	Sun pitää vaihtaa Pasilassa.	Sinun pitää vaihtaa Pasilassa.	You have to change at Pasila.	Bạn phải đổi tàu ở Pasila.	Вам нужно пересесть в Пасиле.	
+transport	Juna on kakskyt minuuttii myöhässä.	Juna on kaksikymmentä minuuttia myöhässä.	The train is twenty minutes late.	Tàu trễ hai mươi phút.	Поезд опаздывает на двадцать минут.	
+transport	Juna lähtee raiteelta viis.	Juna lähtee raiteelta viisi.	The train leaves from track five.	Tàu chạy từ đường ray số năm.	Поезд отправляется с пятого пути.	
+transport	Jää pois seuraavalla.	Jää pois seuraavalla.	Get off at the next stop.	Xuống ở bến tiếp theo.	Выходите на следующей.	
+transport	Onks tää paikka vapaa?	Onko tämä paikka vapaa?	Is this seat free?	Chỗ này có ai ngồi chưa?	Это место свободно?	
+transport	Sulla on väärän vyöhykkeen lippu.	Sinulla on väärän vyöhykkeen lippu.	Your ticket is for the wrong zone.	Vé của bạn sai vùng.	У вас билет не той зоны.	
+transport	Korvaava bussi lähtee aseman edestä.	Korvaava bussi lähtee aseman edestä.	The replacement bus leaves from in front of the station.	Xe buýt thay thế chạy từ trước nhà ga.	Автобус на замену отходит от входа в вокзал.	
+hairdresser	Mitä tänään tehtäis?	Mitä tänään tehtäisiin?	What shall we do today?	Hôm nay làm kiểu gì?	Что будем делать сегодня?	
+hairdresser	Paljonks otetaan pois?	Paljonko otetaan pois?	How much shall I take off?	Cắt ngắn bao nhiêu?	Сколько убираем?	
+hairdresser	Otetaanks sivuilta lyhyeks?	Otetaanko sivuilta lyhyeksi?	Shall I cut the sides short?	Hai bên cắt ngắn nhé?	По бокам коротко?	
+hairdresser	Pestäänks hiukset?	Pestäänkö hiukset?	Shall I wash your hair?	Có gội đầu không?	Голову моем?	
+hairdresser	Onks vesi sopivaa?	Onko vesi sopivaa?	Is the water all right?	Nước vừa chưa?	Вода нормальная?	
+hairdresser	Pidä pää suorassa.	Pidä pää suorassa.	Keep your head straight.	Giữ thẳng đầu nhé.	Держите голову прямо.	
+hairdresser	Onks tää hyvä näin?	Onko tämä hyvä näin?	Is this good like this?	Thế này được chưa?	Так хорошо?	
+hairdresser	Haluuksä, et mä laitan vahaa?	Haluatko sinä, että minä laitan vahaa?	Do you want me to put some wax in?	Bạn muốn tôi bôi sáp không?	Хотите, я нанесу воск?	
+hairdresser	Kato peilistä takaa.	Katso peilistä takaa.	Have a look at the back in the mirror.	Bạn xem phía sau trong gương nhé.	Посмотрите в зеркало сзади.	
+hairdresser	Se ois kolkyt euroo.	Se olisi kolmekymmentä euroa.	That would be thirty euros.	Ba mươi euro nhé.	С вас тридцать евро.	
+parcel	Onks sulla saapumisilmotus?	Onko sinulla saapumisilmoitus?	Do you have the arrival notice?	Bạn có giấy báo nhận hàng không?	У вас есть извещение?	
+parcel	Mikä sen paketin koodi on?	Mikä sen paketin koodi on?	What is the code for the parcel?	Mã của bưu phẩm là gì?	Какой код у посылки?	
+parcel	Se on vielä matkalla.	Se on vielä matkalla.	It is still on its way.	Hàng vẫn đang trên đường.	Она ещё в пути.	
+parcel	Mihin tää on menossa?	Mihin tämä on menossa?	Where is this going?	Cái này gửi đi đâu?	Куда это отправляется?	
+parcel	Haluuksä seurannan?	Haluatko sinä seurannan?	Do you want tracking?	Bạn có muốn theo dõi bưu phẩm không?	Нужно отслеживание?	
+parcel	Laita se vaa'alle.	Laita se vaa'alle.	Put it on the scale.	Đặt lên cân.	Положите на весы.	
+parcel	Täytä tää lomake.	Täytä tämä lomake.	Fill in this form.	Điền vào mẫu này.	Заполните этот бланк.	
+parcel	Tullii pitää maksaa erikseen.	Tullia pitää maksaa erikseen.	Customs duty has to be paid separately.	Thuế hải quan phải trả riêng.	Пошлину нужно оплатить отдельно.	
+parcel	Se on perillä kolmessa päivässä.	Se on perillä kolmessa päivässä.	It will be there in three days.	Ba ngày nữa sẽ đến nơi.	Дойдёт за три дня.	
+parcel	Sä voit palauttaa sen ilmaseks.	Sinä voit palauttaa sen ilmaiseksi.	You can return it for free.	Bạn có thể trả hàng miễn phí.	Вы можете вернуть её бесплатно.	
+booking	Hetki, mä katon kalenterist.	Hetki, minä katson kalenterista.	One moment, I will check the calendar.	Chờ chút, tôi xem lịch.	Минутку, посмотрю в календаре.	
+booking	Sopiiks sulle ens maanantai?	Sopiiko sinulle ensi maanantai?	Does next Monday suit you?	Thứ Hai tới có tiện không?	Вам подходит следующий понедельник?	
+booking	Aamupäivällä vai iltapäivällä?	Aamupäivällä vai iltapäivällä?	In the morning or in the afternoon?	Buổi sáng hay buổi chiều?	До обеда или после?	
+booking	Kävisks puol kolme?	Kävisikö puoli kolme?	Would half past two work?	Hai rưỡi được không?	Полтретьего подойдёт?	
+booking	Mikä sun nimi on?	Mikä sinun nimesi on?	What is your name?	Tên bạn là gì?	Как вас зовут?	
+booking	Voitsä tavata sen?	Voitko sinä tavata sen?	Can you spell it?	Bạn đánh vần được không?	Можете продиктовать по буквам?	
+booking	Mikä sun puhelinnumero on?	Mikä sinun puhelinnumerosi on?	What is your phone number?	Số điện thoại của bạn là gì?	Какой у вас номер телефона?	
+booking	Saat tekstarin päivää ennen.	Saat tekstiviestin päivää ennen.	You will get a text message the day before.	Bạn sẽ nhận tin nhắn trước một ngày.	За день до этого придёт СМС.	
+booking	Peru viimestään edellisenä päivänä.	Peru viimeistään edellisenä päivänä.	Cancel at the latest the day before.	Hủy chậm nhất là một ngày trước.	Отменяйте не позднее чем за день.	
+booking	Selvä, nähään sillon.	Selvä, nähdään silloin.	All right, see you then.	Được rồi, hẹn gặp lúc đó.	Хорошо, тогда увидимся.	
+neighbour	Moi, mä asun tossa alakerrassa.	Moi, minä asun tuossa alakerrassa.	Hi, I live downstairs.	Chào, tôi sống ở tầng dưới.	Привет, я живу этажом ниже.	
+neighbour	Ootsä just muuttanu tänne?	Oletko sinä juuri muuttanut tänne?	Have you just moved here?	Bạn vừa chuyển đến à?	Ты недавно сюда переехал?	
+neighbour	Mistä sä oot kotosin?	Mistä sinä olet kotoisin?	Where are you from?	Bạn từ đâu đến?	Откуда ты родом?	
+neighbour	Meil on huomenna talkoot.	Meillä on huomenna talkoot.	We have a shared work day tomorrow.	Ngày mai cả khu cùng dọn dẹp.	Завтра у нас субботник.	
+neighbour	Voisitsä laittaa musiikin hiljemmalle?	Voisitko sinä laittaa musiikin hiljemmalle?	Could you turn the music down?	Bạn vặn nhỏ nhạc được không?	Можешь сделать музыку потише?	
+neighbour	Saunavuoro on perjantaisin.	Saunavuoro on perjantaisin.	The sauna turn is on Fridays.	Lượt xông hơi là thứ Sáu hằng tuần.	Очередь в сауну по пятницам.	
+neighbour	Älä jätä ovee auki.	Älä jätä ovea auki.	Don't leave the door open.	Đừng để cửa mở.	Не оставляй дверь открытой.	
+neighbour	Roskis on tuolla pihalla.	Roskis on tuolla pihalla.	The bin is over there in the yard.	Thùng rác ở ngoài sân.	Мусорный бак там, во дворе.	
+neighbour	Onpas tänään kylmä.	Onpas tänään kylmä.	It really is cold today.	Hôm nay lạnh thật.	Ну и холодно сегодня.	
+neighbour	Tuu joskus kahville.	Tule joskus kahville.	Come for coffee some time.	Hôm nào sang uống cà phê nhé.	Заходи как-нибудь на кофе.	
+jobs	Ootsä nyt työttömänä?	Oletko sinä nyt työttömänä?	Are you unemployed now?	Hiện bạn đang thất nghiệp à?	Вы сейчас без работы?	
+jobs	Minkälaista työtä sä etsit?	Minkälaista työtä sinä etsit?	What kind of work are you looking for?	Bạn đang tìm việc gì?	Какую работу вы ищете?	
+jobs	Mikä koulutus sulla on?	Mikä koulutus sinulla on?	What education do you have?	Trình độ học vấn của bạn là gì?	Какое у вас образование?	
+jobs	Onks sulla ansioluetteloo?	Onko sinulla ansioluetteloa?	Do you have a CV?	Bạn có sơ yếu lý lịch không?	У вас есть резюме?	
+jobs	Me tehään sulle suunnitelma.	Me teemme sinulle suunnitelman.	We will make you a plan.	Chúng tôi sẽ lập kế hoạch cho bạn.	Мы составим вам план.	
+jobs	Sun pitää hakee neljää paikkaa kuussa.	Sinun pitää hakea neljää paikkaa kuussa.	You have to apply for four jobs a month.	Mỗi tháng bạn phải nộp đơn vào bốn chỗ.	Вам нужно подавать заявки на четыре вакансии в месяц.	
+jobs	Kiinnostaisko sua suomen kurssi?	Kiinnostaisiko sinua suomen kurssi?	Would a Finnish course interest you?	Bạn có quan tâm đến khóa tiếng Phần Lan không?	Вас интересует курс финского?	
+jobs	Kurssi alkaa syyskuussa.	Kurssi alkaa syyskuussa.	The course starts in September.	Khóa học bắt đầu vào tháng Chín.	Курс начинается в сентябре.	
+jobs	Muista vastata viimestään perjantaina.	Muista vastata viimeistään perjantaina.	Remember to answer by Friday at the latest.	Nhớ trả lời chậm nhất là thứ Sáu.	Не забудьте ответить не позднее пятницы.	
+jobs	Seuraava tapaaminen on kuukauden päästä.	Seuraava tapaaminen on kuukauden päästä.	The next meeting is in a month.	Cuộc hẹn tiếp theo là một tháng nữa.	Следующая встреча через месяц.	
