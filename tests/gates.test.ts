@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { parseCsv } from "../src/gates/csv.ts";
-import { cafeGate, interviewGate, prototypeGate, sketchGate } from "../src/gates/gates.ts";
+import { cafeGate, interviewGate, prototypeGate, sketchGate, itemGate, reviewGate } from "../src/gates/gates.ts";
 
 const levels = ["A1", "A2", "B1", "B2"];
 const people = (n: number, yes: number, column: string) =>
@@ -52,4 +52,20 @@ test("the café test needs 8 of 10 sentences from 4 of 5 people", () => {
   assert.equal(cafeGate(people(["8", "9", "10", "8", "2"])).status, "pass");
   assert.equal(cafeGate(people(["8", "9", "10", "7", "2"])).status, "fail");
   assert.throws(() => cafeGate(people([""])), /0 to 10/);
+});
+
+test("the review test needs 10 people with 5 days each", () => {
+  const people = (days: number[]) => days.map((d, i) => ({ participant: `P${i}`, days_finished: String(d) }));
+  assert.equal(reviewGate(people(Array(10).fill(5))).status, "pass");
+  assert.equal(reviewGate(people([...Array(9).fill(6), 4])).status, "fail");
+  assert.equal(reviewGate(people([5, 5])).status, "not enough people yet");
+});
+
+test("the item check needs every item and 80% agreement", () => {
+  const levels = new Map(["1", "2", "3", "4", "5"].map((n) => [n, "A2"]));
+  const rows = (given: string[]) => given.map((level, i) => ({ number: String(i + 1), level, natural: "yes" }));
+  assert.equal(itemGate(rows(["A2", "A2", "A2", "A2", "B1"]), levels).status, "pass");
+  assert.equal(itemGate(rows(["A2", "A2", "A2", "B1", "B1"]), levels).status, "fail");
+  assert.equal(itemGate(rows(["A2", "A2", "A2", "A2", ""]), levels).status, "not enough items yet");
+  assert.throws(() => itemGate(rows(["C1"]), levels), /C1/);
 });
