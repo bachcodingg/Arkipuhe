@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
-import { Pressable, StyleSheet, Text as Plain, useColorScheme, type TextProps } from "react-native";
+import { Pressable, ScrollView, StyleSheet, Text as Plain, useColorScheme, View, type TextProps } from "react-native";
 import { colour, radius, space, text, touch } from "../../src/design/tokens.ts";
 
-export { colour, radius, space, text };
+export { colour, radius, space, text, touch };
 export const useCaptionColour = () => (useColorScheme() === "dark" ? colour.lakeDark : colour.lake);
 
 /** Atkinson Hyperlegible has no Cyrillic and lacks some Vietnamese letters, so those use Noto Sans. */
@@ -13,12 +13,14 @@ export function Text({ bold, style, children, ...rest }: TextProps & { bold?: bo
   return <Plain {...rest} style={[{ fontFamily: family, fontSize: text.body, color: colour.ink }, style]}>{children}</Plain>;
 }
 
-type Kind = "main" | "plain" | "white" | "outline";
+type Kind = "main" | "plain" | "white" | "outline" | "right" | "wrong";
 const looks: Record<Kind, { back: string; front: string; border: string }> = {
   main: { back: colour.lake, front: colour.white, border: colour.lake },
   plain: { back: colour.white, front: colour.ink, border: colour.outline },
   white: { back: colour.white, front: colour.lake, border: colour.white },
   outline: { back: "transparent", front: colour.white, border: colour.older },
+  right: { back: colour.white, front: colour.right, border: colour.right },
+  wrong: { back: colour.white, front: colour.wrong, border: colour.wrong },
 };
 
 export function Button({ label, onPress, kind = "plain", grow, off, name }: {
@@ -34,6 +36,14 @@ export function Button({ label, onPress, kind = "plain", grow, off, name }: {
   );
 }
 
+export const Page = ({ children }: { children: ReactNode }) => <ScrollView contentContainerStyle={styles.page}>{children}</ScrollView>;
+export const Card = ({ children }: { children: ReactNode }) => <View style={styles.card}>{children}</View>;
+export const Title = ({ children }: { children: ReactNode }) => <Text bold style={{ fontSize: text.title }} accessibilityRole="header">{children}</Text>;
+export const Heading = ({ children }: { children: ReactNode }) => <Text bold style={{ fontSize: text.heading }} accessibilityRole="header">{children}</Text>;
+export const Quiet = ({ children }: { children: ReactNode }) => <Text style={{ color: colour.quiet }}>{children}</Text>;
+
 const styles = StyleSheet.create({
+  page: { flexGrow: 1, padding: space[2], gap: space[1] },
+  card: { backgroundColor: colour.mist, borderRadius: radius.card, padding: space[1], gap: space[0] },
   button: { minHeight: touch.min, paddingHorizontal: space[1], paddingVertical: space[0], borderRadius: radius.control, borderWidth: 1, justifyContent: "center" },
 });

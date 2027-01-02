@@ -2,6 +2,22 @@ import type { Language } from "../../src/help/explain.ts";
 
 /** Interface text. Vietnamese and Russian still need a native speaker's check. */
 const en = {
+  today: "Today", listen: "Listen", words: "Words", me: "Me", back: "Back",
+  nextEvent: "Your next event", noEvent: "Do you have an appointment soon?", chooseEvent: "Choose an event", when: "When is it?", tomorrow: "Tomorrow", remove: "Remove",
+  willHear: "You will probably hear", prepare: "Prepare, 3 min", playAll: "Play all", draft: "Draft: not checked by a Finnish speaker yet.",
+  listenNow: "Listen now", review: "Daily review", reviewSize: "{n} tasks, about 5 min", start: "Start", more: "Practise more",
+  qWord: "What does it mean?", qGap: "Which word is missing?", qSummary: "What did the speaker say?", qSpeak: "Say it aloud",
+  speakHelp: "Talk for about a minute. Then compare with the example. Nothing is recorded.", example: "Show an example", said: "I said it", notNow: "Not now",
+  right: "Right.", wrong: "The answer was: {a}", play: "Play", showText: "Show the text", own: "From your own day", doneTitle: "Done for today", doneText: "{r} of {n} right. The next ones come tomorrow.",
+  savedWords: "Saved words", noWords: "An example. Tap any word while you listen to save it here.", progress: "Progress", reviewDays: "Review days: {n}", learned: "Cards learned: {n}", topics: "Topics", remembered: "Saved with its sentence, on this phone only.",
+  levelTitle: "How much Finnish do you understand?", levelCheck: "20 short questions, about 5 minutes. The level is an estimate, not a certificate.", startCheck: "Start the check", orChoose: "Or choose yourself. You can change it any time.",
+  A1: "A few words", A2: "Everyday things", B1: "Most of daily life", B2: "Nearly everything", skipCheck: "Use {l}",
+  dontKnow: "I don't know", estimateTitle: "Our estimate", useLevels: "Use these levels", noListening: "This phone has no Finnish voice, so the check used reading only.",
+  levelListening: "Captions", levelReading: "Practice", language: "Language",
+  up: "You got at least 80% right on three days. Do you want to practise at {l}?", down: "You open most translations. Captions at {l} show them at once.", changeTo: "Change to {l}",
+  backup: "Backup", backupText: "Saves your words, progress and level in a file. It holds sentences you heard, so keep it private.", saveBackup: "Save a backup", loadBackup: "Open a backup",
+  backupSaved: "The backup is saved.", backupLoaded: "The backup is open.", backupBad: "This file is not an Arkipuhe backup.", backupFailed: "It did not work. Choose another folder and try again.", replace: "Replace what is on this phone", replaceText: "The backup has {n} words.",
+  showTranslation: "Show translation", showMore: "Show help", replay: "Say it again",
   chooseLanguage: "Choose your language", languageWhy: "The app uses it for menus and translations.", next: "Continue",
   microphoneTitle: "Arkipuhe needs your microphone", microphoneWhy: "It turns the Finnish around you into text.",
   privateTitle: "Private mode is on", privateText: "Captions stay on this phone. No sound is saved.",
@@ -19,6 +35,22 @@ const en = {
 export type Words = typeof en;
 
 const vi: Words = {
+  today: "Hôm nay", listen: "Nghe", words: "Từ", me: "Tôi", back: "Quay lại",
+  nextEvent: "Cuộc hẹn sắp tới", noEvent: "Bạn sắp có cuộc hẹn nào không?", chooseEvent: "Chọn tình huống", when: "Khi nào?", tomorrow: "Ngày mai", remove: "Bỏ",
+  willHear: "Có thể bạn sẽ nghe", prepare: "Chuẩn bị, 3 phút", playAll: "Phát tất cả", draft: "Bản nháp: chưa có người Phần Lan kiểm tra.",
+  listenNow: "Nghe ngay", review: "Ôn tập hằng ngày", reviewSize: "{n} bài, khoảng 5 phút", start: "Bắt đầu", more: "Luyện thêm",
+  qWord: "Nghĩa là gì?", qGap: "Còn thiếu từ nào?", qSummary: "Người nói đã nói gì?", qSpeak: "Hãy nói to",
+  speakHelp: "Hãy nói khoảng một phút, rồi so với ví dụ. Không có gì được ghi âm.", example: "Xem ví dụ", said: "Tôi đã nói", notNow: "Để sau",
+  right: "Đúng rồi.", wrong: "Đáp án là: {a}", play: "Phát", showText: "Hiện chữ", own: "Từ ngày của chính bạn", doneTitle: "Xong cho hôm nay", doneText: "Đúng {r} trên {n}. Ngày mai sẽ có bài tiếp theo.",
+  savedWords: "Từ đã lưu", noWords: "Ví dụ. Khi nghe, chạm vào một từ để lưu vào đây.", progress: "Tiến độ", reviewDays: "Số ngày ôn tập: {n}", learned: "Thẻ đã thuộc: {n}", topics: "Chủ đề", remembered: "Đã lưu cùng câu chứa từ này, chỉ trên điện thoại này.",
+  levelTitle: "Bạn hiểu tiếng Phần Lan đến đâu?", levelCheck: "20 câu hỏi ngắn, khoảng 5 phút. Trình độ chỉ là ước lượng, không phải chứng chỉ.", startCheck: "Bắt đầu kiểm tra", orChoose: "Hoặc tự chọn. Bạn có thể đổi bất cứ lúc nào.",
+  A1: "Một vài từ", A2: "Chuyện hằng ngày", B1: "Phần lớn đời sống hằng ngày", B2: "Gần như mọi thứ", skipCheck: "Dùng {l}",
+  dontKnow: "Tôi không biết", estimateTitle: "Ước lượng của ứng dụng", useLevels: "Dùng các trình độ này", noListening: "Điện thoại này không có giọng đọc tiếng Phần Lan nên chỉ kiểm tra phần đọc.",
+  levelListening: "Phụ đề", levelReading: "Luyện tập", language: "Ngôn ngữ",
+  up: "Bạn đúng ít nhất 80% trong ba ngày. Bạn muốn luyện ở {l} không?", down: "Bạn mở hầu hết các bản dịch. Ở {l}, phụ đề hiện bản dịch ngay.", changeTo: "Chuyển sang {l}",
+  backup: "Sao lưu", backupText: "Lưu từ, tiến độ và trình độ vào một tệp. Tệp có những câu bạn đã nghe, nên hãy giữ riêng tư.", saveBackup: "Lưu bản sao", loadBackup: "Mở bản sao",
+  backupSaved: "Đã lưu bản sao.", backupLoaded: "Đã mở bản sao.", backupBad: "Tệp này không phải bản sao của Arkipuhe.", backupFailed: "Không thực hiện được. Hãy chọn thư mục khác và thử lại.", replace: "Thay dữ liệu trên điện thoại này", replaceText: "Bản sao có {n} từ.",
+  showTranslation: "Hiện bản dịch", showMore: "Hiện trợ giúp", replay: "Nói lại",
   chooseLanguage: "Chọn ngôn ngữ của bạn", languageWhy: "Ứng dụng dùng ngôn ngữ này cho menu và bản dịch.", next: "Tiếp tục",
   microphoneTitle: "Arkipuhe cần dùng micro", microphoneWhy: "Ứng dụng chuyển tiếng Phần Lan quanh bạn thành chữ.",
   privateTitle: "Chế độ riêng tư đang bật", privateText: "Phụ đề chỉ ở trên điện thoại này. Không lưu âm thanh.",
@@ -35,6 +67,22 @@ const vi: Words = {
 };
 
 const ru: Words = {
+  today: "Сегодня", listen: "Слушать", words: "Слова", me: "Я", back: "Назад",
+  nextEvent: "Ближайшая встреча", noEvent: "У вас скоро встреча или приём?", chooseEvent: "Выбрать ситуацию", when: "Когда?", tomorrow: "Завтра", remove: "Убрать",
+  willHear: "Скорее всего, вы услышите", prepare: "Подготовиться, 3 мин", playAll: "Прослушать всё", draft: "Черновик: носитель финского ещё не проверял.",
+  listenNow: "Слушать сейчас", review: "Повторение на день", reviewSize: "Заданий: {n}, около 5 мин", start: "Начать", more: "Ещё задания",
+  qWord: "Что это значит?", qGap: "Какого слова не хватает?", qSummary: "Что сказал говорящий?", qSpeak: "Скажите вслух",
+  speakHelp: "Говорите около минуты, потом сравните с примером. Ничего не записывается.", example: "Показать пример", said: "Готово, я сказал(а)", notNow: "Не сейчас",
+  right: "Верно.", wrong: "Правильный ответ: {a}", play: "Прослушать", showText: "Показать текст", own: "Из вашего дня", doneTitle: "На сегодня всё", doneText: "Верно {r} из {n}. Следующие задания завтра.",
+  savedWords: "Сохранённые слова", noWords: "Пример. Нажмите на любое слово во время прослушивания, и оно появится здесь.", progress: "Успехи", reviewDays: "Дней с повторением: {n}", learned: "Выучено карточек: {n}", topics: "Темы", remembered: "Сохранено вместе с предложением, только на этом телефоне.",
+  levelTitle: "Насколько вы понимаете финский?", levelCheck: "20 коротких вопросов, около 5 минут. Уровень приблизительный, это не сертификат.", startCheck: "Начать проверку", orChoose: "Или выберите сами. Уровень можно изменить в любой момент.",
+  A1: "Отдельные слова", A2: "Повседневные темы", B1: "Почти всё в быту", B2: "Почти всё", skipCheck: "Выбрать {l}",
+  dontKnow: "Не знаю", estimateTitle: "Наша оценка", useLevels: "Использовать эти уровни", noListening: "На телефоне нет финского голоса, поэтому проверялось только чтение.",
+  levelListening: "Субтитры", levelReading: "Задания", language: "Язык",
+  up: "В три разных дня у вас было не меньше 80% верных ответов. Перейти к заданиям {l}?", down: "Вы открываете большинство переводов. На уровне {l} они видны сразу.", changeTo: "Перейти на {l}",
+  backup: "Резервная копия", backupText: "Сохраняет слова, успехи и уровень в файл. В нём есть услышанные вами фразы, поэтому никому его не передавайте.", saveBackup: "Сохранить копию", loadBackup: "Открыть копию",
+  backupSaved: "Копия сохранена.", backupLoaded: "Копия открыта.", backupBad: "Это не копия Arkipuhe.", backupFailed: "Не получилось. Выберите другую папку и попробуйте снова.", replace: "Заменить данные на телефоне", replaceText: "Слов в копии: {n}.",
+  showTranslation: "Показать перевод", showMore: "Показать подсказку", replay: "Повторить",
   chooseLanguage: "Выберите свой язык", languageWhy: "На нём будут меню и переводы.", next: "Продолжить",
   microphoneTitle: "Arkipuhe нужен микрофон", microphoneWhy: "Приложение превращает финскую речь вокруг вас в текст.",
   privateTitle: "Приватный режим включён", privateText: "Субтитры остаются на этом телефоне. Звук не сохраняется.",
@@ -50,3 +98,6 @@ const ru: Words = {
   a11yStandard: "литературно", a11yUnsure: "неточно",
 };
 export const WORDS: Record<Language, Words> = { en, vi, ru };
+
+/** Puts values into the {places} of a text. */
+export const fill = (text: string, values: Record<string, string | number>): string => text.replace(/\{(\w+)\}/g, (_, key: string) => String(values[key] ?? ""));
