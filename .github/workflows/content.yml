@@ -30,7 +30,7 @@ jobs:
       - uses: actions/cache@v4
         id: cache
         with: { path: ml/data, key: "skn-${{ hashFiles('ml/corpus.py') }}" }
-      - run: pip install -q numpy scipy onnxruntime
+      - run: pip install -q --extra-index-url https://download.pytorch.org/whl/cpu numpy scipy onnxruntime torch
       - if: steps.cache.outputs.cache-hit != 'true'
         run: cd ml && python corpus.py data
       - run: cd ml && python report_normaliser.py data normaliser
