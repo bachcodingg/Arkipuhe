@@ -2,12 +2,15 @@ import { useEffect, useState } from "react";
 import { Modal, Pressable, ScrollView, StyleSheet, View } from "react-native";
 import { explain, type Language } from "../../src/help/explain.ts";
 import type { WordPair } from "../../src/normaliser/index.ts";
+import { day } from "../../src/study/day.ts";
 import { Speech } from "../modules/speech";
 import { addWord, hasWord } from "./saved";
 import { Button, colour, space, Text, text } from "./ui";
 import { WORDS } from "./words";
 
-export function WordSheet({ pair, language, translate, onClose }: { pair: WordPair; language: Language; translate: boolean; onClose: () => void }) {
+export function WordSheet({ pair, sentence, rules, language, translate, onClose }: {
+  pair: WordPair; sentence: string; /** A1 sees the meaning only. */ rules: boolean; language: Language; translate: boolean; onClose: () => void;
+}) {
   const t = WORDS[language];
   const [meaning, setMeaning] = useState("");
   const [saved, setSaved] = useState(() => hasWord(pair.spoken));
@@ -17,7 +20,7 @@ export function WordSheet({ pair, language, translate, onClose }: { pair: WordPa
   }, [pair, language, translate]);
   const say = (words: string) => setSilent(!Speech.say(words, 0.7));
   const save = () => {
-    addWord({ spoken: pair.spoken, standard: pair.standard, meaning, language, added: new Date().toISOString().slice(0, 10) });
+    addWord({ spoken: pair.spoken, standard: pair.standard, meaning, language, added: day(), sentence });
     setSaved(true);
   };
   return (
@@ -32,14 +35,14 @@ export function WordSheet({ pair, language, translate, onClose }: { pair: WordPa
           <Text bold style={{ fontSize: text.heading }}>{pair.standard}</Text>
           {meaning ? <Text>{meaning}</Text> : null}
         </View>
-        <Text>{explain(pair, language) ?? t.already}</Text>
+        {rules ? <Text>{explain(pair, language) ?? t.already}</Text> : null}
         {pair.unsure ? <Text style={{ color: colour.quiet }}>{t.unsure}</Text> : null}
         <View style={{ flexDirection: "row", gap: space[0] }}>
           <Button grow label={`▷ ${t.spoken}`} onPress={() => say(pair.spoken)} />
           <Button grow label={`▷ ${t.standard}`} onPress={() => say(pair.standard)} />
         </View>
         {silent ? <Text>{t.noVoice}</Text> : null}
-        {saved ? <Text bold accessibilityLiveRegion="polite" style={{ color: colour.right, textAlign: "center", padding: space[1] }}>{t.saved} ✓</Text>
+        {saved ? <Text bold accessibilityLiveRegion="polite" style={{ color: colour.right, textAlign: "center", padding: space[1] }}>{t.saved} ✓{"\n"}{t.remembered}</Text>
           : <Button kind="main" label={t.save} onPress={save} />}
         <Button label={t.close} onPress={onClose} />
       </ScrollView>
