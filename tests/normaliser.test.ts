@@ -14,6 +14,16 @@ const cases: [spoken: string, standard: string][] = [
   ["Se maksaa viiskyt.", "Se maksaa viisikymmentä."],
   ["Oisko kahella aikaa?", "Olisiko kahdella aikaa?"],
   ["Tuu illal yheksält.", "Tule illalla yhdeksältä."],
+  ["Selkä tuli kipeeks.", "Selkä tuli kipeäksi."],
+  ["Ilman korttia sä et pääse.", "Ilman korttia sinä et pääse."],
+  ["Mä luulin, et sä tuut.", "Minä luulin, että sinä tulet."],
+  ["Voiks mä tulla?", "Voinko minä tulla?"],
+  ["Sano se uudestaan.", "Sano se uudestaan."],
+  ["Jää pois täällä.", "Jää pois täällä."],
+  ["Ootsä just muuttanu?", "Oletko sinä juuri muuttanut?"],
+  ["Kauanks sä oot asunu täällä?", "Kauanko sinä olet asunut täällä?"],
+  ["Maksatteks te yhessä?", "Maksatteko te yhdessä?"],
+  ["Ootteks te valmiita?", "Oletteko te valmiita?"],
   ["Mitä jos kysyttäis?", "Mitä jos kysyttäisiin?"],
 ];
 for (const [spoken, standard] of cases) test(`${spoken} → ${standard}`, () => assert.equal(toStandard(spoken), standard));

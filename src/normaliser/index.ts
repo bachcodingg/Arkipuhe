@@ -27,7 +27,7 @@ function youForm(stem: string): string {
   return verb + harmony(verb, "ko", "kö");
 }
 
-const adjectives = /^(korke|pime|nope|vaike|tärke|selke|oike|kauhe|hirve|ruske|make|kipe|sake|kosteke)e(n|t|t[aä]|ll[aä]|ss[aä]|mpi)?$/;
+const adjectives = /^(korke|pime|nope|vaike|tärke|selke|oike|kauhe|hirve|ruske|make|kipe|sake|kosteke)e(n|t|t[aä]|ll[aä]|ss[aä]|mpi|ksi)?$/;
 
 /** Ending and sound rules. They run in order and may stack: kaheksalt → kaheksalta → kahdeksalta. */
 const soundRules: [name: string, apply: (word: string) => string][] = [
@@ -55,14 +55,26 @@ function soundChanges(word: string): Result {
   return { standard, rules };
 }
 
+const firstPerson = new Map(Object.entries({ voiks: "voinko", voinks: "voinko", saaks: "saanko", saanks: "saanko", tuunks: "tulenko", ooks: "olenko", oonks: "olenko" }));
+
 function convert(word: string, previous: string[], next: string | undefined): Result {
   const last = previous.at(-1);
 
   // Questions: -ksä, -tsä, and -ks with or without a separate "sä".
   let m = /^(.{2,})[kt]sä$/.exec(word);
   if (m?.[1] && !keep.has(word)) return { standard: `${youForm(m[1])} sinä`, rules: ["question-ksä"] };
+  // Question words stay question words before "sä": paljonks sä, kauanks sä.
+  m = /^(paljon|kauan)ks$/.exec(word);
+  if (m?.[1]) return { standard: `${m[1]}ko`, rules: ["question-ks"] };
+  m = /^(.{2,}tte)ks$/.exec(word);
+  if (m?.[1] && next === "te") {
+    const verb = m[1] === "ootte" ? "olette" : m[1];
+    return { standard: verb + harmony(verb, "ko", "kö"), rules: ["question-ks"] };
+  }
+  if (next === "mä" && firstPerson.has(word)) return { standard: firstPerson.get(word)!, rules: ["question-ks"] };
   m = /^(.*(?:[aeiouyäö]|n))ks$/.exec(word);
-  if (m?.[1] && !words.has(word)) {
+  // A question starts its clause. Later in the sentence, -ks is the ending -ksi: tuli kipeeks.
+  if (m?.[1] && !words.has(word) && (previous.length === 0 || next === "sä" || /^(mi|ku|no|ja|mut|mutta|nii)/.test(last!))) {
     const stem = m[1];
     if (next === "me" && wePassive.has(stem)) {
       const verb = wePassive.get(stem)!;
@@ -94,6 +106,8 @@ function convert(word: string, previous: string[], next: string | undefined): Re
   const weForm = wePassive.get(word);
   if (weForm && previous.slice(-2).includes("me") && !previous.slice(-2).includes("ei")) return { standard: weForm, rules: ["we-passive"] };
 
+  // "Et" is "you do not" after sinä, and "that" elsewhere. "Sano" gives an order at the start and tells the past after a subject.
+  if ((word === "et" && /^(sä|sinä)$/.test(last ?? "")) || (word === "sano" && previous.length === 0)) return { standard: word, rules: [] };
   const entry = words.get(word);
   if (entry) return { standard: entry.standard, rules: entry.standard === word ? [] : ["word"], unsure: entry.unsure };
   if (keep.has(word)) return { standard: word, rules: [] };

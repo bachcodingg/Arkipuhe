@@ -64,11 +64,14 @@ Scoring the test split showed these. They are left in on purpose: fixing them no
 and quoting the same 40 sentences again would be marking our own homework. Fix them
 when fresh `heard` sentences can serve as the new test split.
 
+In week 14 the rules were fixed from the new Prepare and practice sentences. One of those
+fixes, *kipeeks* → *kipeäksi*, also repaired the test sentence with *perjantaiks*. So the
+rules now get 6.7% of words wrong instead of 7.2%, and that small gain is not a clean result.
+
 | Said | Rules give | Should be |
 | --- | --- | --- |
 | sul | sul | sinulla |
 | mennäänks me | menemmeko me | menemmekö me |
-| perjantaiks | perjantaiko | perjantaiksi |
 
 ## Running the LLM again
 

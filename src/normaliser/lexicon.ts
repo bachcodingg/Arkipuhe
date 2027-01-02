@@ -1,5 +1,6 @@
 /** Whole-word forms. `?` at the end marks a guess that depends on context. */
 const table = `
+just juuri | kannattais kannattaisi | aikasemmin aikaisemmin | viistoista viisitoista
 # pronouns
 mä minä | sä sinä | mun minun | sun sinun | mut mutta? | mua minua | sua sinua
 mulla minulla | sulla sinulla | mulle minulle | sulle sinulle | multa minulta | sulta sinulta
@@ -65,7 +66,7 @@ export const possessed = new Map(Object.entries({
 
 /** Real standard words that the ending rules would otherwise damage. */
 export const keep = new Set([
-  "kaunis", "valmis", "kallis", "siis", "ruis", "roskis", "kiltis", "tiivis", "raitis", "altis", "aulis", "kalkkis",
+  "pois", "kaunis", "valmis", "kallis", "siis", "ruis", "roskis", "kiltis", "tiivis", "raitis", "altis", "aulis", "kalkkis",
   "tennis", "askel", "sammal", "kannel", "nivel", "taival", "kyynel", "sävel", "ommel",
   "tyyny", "vaunu", "keinu", "hullu", "hylly", "mylly", "kannu", "pannu", "messu", "possu", "metsä", "hevonen",
 ]);
