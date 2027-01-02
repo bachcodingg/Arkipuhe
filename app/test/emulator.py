@@ -56,6 +56,17 @@ def tap(pattern, wait=30):
     time.sleep(1.5)
 
 
+def scroll_to(pattern):
+    """Looks further down the page, for screens longer than the phone."""
+    for _ in range(12):
+        if any(re.search(pattern, label(n)) for n in nodes()):
+            return
+        adb("shell", "input", "swipe", "540", "1500", "540", "800", "300")
+        time.sleep(0.7)
+    shot("failed")
+    raise SystemExit(f"Not on the page: {pattern}")
+
+
 def shot(name):
     (out / f"{name}.png").write_bytes(adb("exec-out", "screencap", "-p"))
 
@@ -72,10 +83,16 @@ try:
     find("Choose your language", 90)
     shot("1-language")
     tap("^Continue$")
+    find("How much Finnish")
+    shot("2-level")
+    tap("^Use A2$")
     find("needs your microphone")
     shot("2-microphone")
     tap("Allow the microphone")
     tap("(?i)while using the app")
+    find("Daily review")
+    shot("3-today")
+    tap("^Listen now$")
     started = time.time()
     find(", standard ", 120)
     print(f"First caption on the emulator {time.time() - started:.0f} s after the permission, with the models loading")
@@ -109,6 +126,87 @@ try:
     tap("^Close$")
     tap("^Text size$")
     shot("8-larger")
+
+    # The same conversation at the other levels.
+    for level in ("A1", "B1", "B2"):
+        tap("^Me$")
+        tap(f"^Captions, {level}")
+        tap("^Listen$")
+        find("^(Show translation|Show help)$" if level != "A1" else "kuulkaa|puhutaan|laskiaise", 60)
+        time.sleep(6)
+        shot(f"9-listen-{level}")
+    if translated:
+        tap("^Me$")
+        tap("^Captions, B2")
+        tap("^Listen$")
+        tap("^Show help$", 60)
+        shot("9-listen-B2-help")
+
+    tap("^Words$")
+    find("Review days: 0")
+    shot("10-words")
+    tap("^Today$")
+    tap("^Choose an event$")
+    tap("^Dentist$")
+    tap("^Tomorrow$")
+    find("Your next event")
+    shot("11-today-event")
+    tap("^Prepare, 3 min$")
+    find("Sattuuks")
+    shot("12-prepare")
+    adb("shell", "input", "keyevent", "BACK")
+    find("Your next event")
+
+    scroll_to("^Start$")
+    tap("^Start$")
+    for card in range(1, 9):
+        find(f"^{card} / 8$")
+        seen = [label(n) for n in nodes() if label(n)]
+        options = seen[seen.index("Which word is missing?") + 1:]
+        if card == 1:
+            shot("13-review")
+        tap(f"^{re.escape(options[0])}$")
+        find("^(Right\\.|The answer was)")
+        if card == 1:
+            shot("14-answer")
+        scroll_to("^Continue$")
+        tap("^Continue$")
+    find("Done for today")
+    shot("15-done")
+    tap("^Back$")
+
+    tap("^Me$")
+    shot("16-me")
+    scroll_to("^Start the check$")
+    tap("^Start the check$")
+    find("^1 / ")
+    voice = "20" in label(find("^1 / "))
+    print(f"Finnish voice on this emulator: {voice}")
+    shot("17-check")
+    while not any("Our estimate" in label(n) for n in nodes()):
+        scroll_to("^I don't know$|Our estimate")
+        if any("I don't know" == label(n) for n in nodes()):
+            tap("^I don't know$")
+    shot("18-estimate")
+    find("Captions: A1")
+    tap("^Use these levels$")
+    scroll_to("^Save a backup$")
+    tap("^Save a backup$")
+    time.sleep(3)
+    shot("19-backup")
+    adb("shell", "input", "keyevent", "BACK")
+
+    # Everything must still be there after a restart, and readable at double text size.
+    adb("shell", "am", "force-stop", APP)
+    adb("shell", "settings", "put", "system", "font_scale", "2.0")
+    adb("shell", "am", "start", "-W", "-n", f"{APP}/.MainActivity")
+    find("Your next event", 60)
+    shot("20-today-large")
+    tap("^Words$")
+    find("Review days: 1")
+    shot("21-words-large")
+    tap("^Me$")
+    shot("22-me-large")
     if not translated:
         raise SystemExit("Everything else passed, but the translation did not download")
     print("All steps passed")
